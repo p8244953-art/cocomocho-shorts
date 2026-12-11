@@ -37,18 +37,22 @@ S = json.load(open(os.path.join(PROJ, 'script.json'))) if PROJ else None
 PH = {p['id']: p for p in S.get('photos', [])} if S else {}
 OUT = os.path.join(PROJ, 'out') if PROJ else None
 
+UA = {'User-Agent': 'cocomocho-shorts/1.0 (educational shorts; Wikimedia Commons reuse with credit)'}
+def fetch(url, tries=8):
+    import urllib.request, urllib.error
+    for k in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r: return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503) and k < tries - 1:
+                wait = int(e.headers.get('Retry-After') or 0) or 30 * (k + 1)
+                print('rate limited, waiting %ds' % wait, file=sys.stderr); time.sleep(min(wait, 180)); continue
+            raise
+    raise SystemExit('Commons rate limit: try later or use fewer photos')
+
 # ------------------------------------------------------------ photos (Commons, standard 1920 px thumbs)
 def get_photos():
-    UA = {'User-Agent': 'cocomocho-shorts/1.0 (educational shorts; Wikimedia Commons reuse with credit)'}
-    import urllib.request, urllib.parse
-    def fetch(url):
-        for k in range(8):
-            try:
-                with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r: return r.read()
-            except urllib.error.HTTPError as e:
-                if e.code == 429: time.sleep(30 * (k + 1)); continue
-                raise
-        raise SystemExit('Commons rate limit: try later or use fewer photos')
+    import urllib.parse
     os.makedirs(os.path.join(PROJ, 'photos'), exist_ok=True)
     for p in S['photos']:
         fn = os.path.join('photos', p['id'] + '.jpg')
@@ -320,12 +324,10 @@ def credits_text():
     return 'Photos via Wikimedia Commons:\n' + '\n'.join(rows) + '\nVoice: Kokoro TTS (Apache-2.0). Music & SFX: original.'
 
 def search(q, n=10):
-    import urllib.request, urllib.parse
-    UA = {'User-Agent': 'cocomocho-shorts/1.0 (educational shorts)'}
+    import urllib.parse
     qs = urllib.parse.urlencode(dict(action='query', generator='search', gsrsearch='filetype:bitmap ' + q, gsrnamespace=6, gsrlimit=n,
                                      prop='imageinfo', iiprop='size|extmetadata', format='json'))
-    with urllib.request.urlopen(urllib.request.Request('https://commons.wikimedia.org/w/api.php?' + qs, headers=UA), timeout=60) as r:
-        pages = json.loads(r.read()).get('query', {}).get('pages', {})
+    pages = json.loads(fetch('https://commons.wikimedia.org/w/api.php?' + qs)).get('query', {}).get('pages', {})
     for p in sorted(pages.values(), key=lambda p: p.get('index', 0)):
         ii = p['imageinfo'][0]; md = ii.get('extmetadata', {})
         desc = re.sub('<[^>]+>', '', md.get('ImageDescription', {}).get('value', ''))[:110].replace('\n', ' ')
