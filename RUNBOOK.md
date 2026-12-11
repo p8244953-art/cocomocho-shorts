@@ -14,11 +14,30 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
 - Voice: Kokoro `hm_omega` (Apache-2.0, fine for monetised use). Never switch to a non-commercial voice.
 - Length: 35 to 55 seconds, 9 to 12 lines, each line 6 to 16 words.
 
+## Hook rules for virality
+
+- The first 1.5 seconds decide everything: line 1 is the question, spoken fast, with the most
+  striking photo and an arrow already on screen.
+- Hook text 3 to 6 words, ends with ?!
+- A big number appears within the first 10 seconds.
+- No intro, no "नमस्ते दोस्तों". End on the payoff, then one-line subscribe.
+
 ## Steps
 
 1. **Setup.** `bash setup.sh` (must print SETUP_OK).
-2. **Pick a topic.** Read `log.json`. Never repeat a topic or a near-duplicate already logged.
-   Pick a question a curious Indian viewer would ask about a real, specific machine or structure.
+2. **Pick a VIRAL topic.** Read `log.json`. Never repeat a topic or a near-duplicate already logged.
+   Find what is going viral right now before choosing:
+   - Zapier `youtube_find_video` with order=viewCount, published_after = 30 days ago, region_code IN,
+     relevance_language hi, video_duration short, for 3 to 5 niche queries (e.g. "कैसे बना", "engineering",
+     "train", "ship", "machine", "bridge", "kyon hota hai"). Note the topics with the most views.
+   - Web search for engineering news in India this week (new bridge, tunnel, train, ship, rocket, record).
+   - Prefer topics that are (a) in the news now, or (b) proven formats from the top results, but always
+     with YOUR OWN question, script and photos, never a copy of another channel's video.
+   - Good viral questions: something everyone has seen but nobody knows ("ट्रेन के पहियों में गैप क्यों?",
+     "समुद्र में पुल के खंभे कैसे खड़े होते हैं?"), a giant number ("दुनिया की सबसे बड़ी मशीन"), or a
+     surprise ("हवाई जहाज़ के टायर में नाइट्रोजन क्यों?").
+   - Write the chosen topic and why it should do well (the evidence) into script.json as `why_viral`.
+   Then check the facts are solid enough for a Short; if not, take the next topic.
 3. **Research.** Use web search. Every number and claim needs a reliable source (official body,
    manufacturer, major newspaper, Wikipedia only as a lead). Two sources for the headline numbers.
    If a fact cannot be confirmed, drop it. No rumours, no "world's biggest" unless a source says so.
