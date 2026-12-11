@@ -1,0 +1,86 @@
+{
+ "title": "Pahaad mein train ki surang kaise khudi?!",
+ "channel": "Machine Ka Raaz",
+ "hook_text": "पहाड़ में सुरंग कैसे खोदी?!",
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "पहाड़ के अंदर से ट्रेन निकलेगी... पर ये सुरंग खोदी कैसे गई?",
+   "cap": "पहाड़ के अंदर से ट्रेन... पर सुरंग खोदी कैसे?",
+   "visual": "hook"
+  },
+  {
+   "id": 2,
+   "spoken": "देवप्रयाग से जनासू तक, साढ़े चौदह किलोमीटर। भारत की सबसे लंबी रेल सुरंग।",
+   "cap": "भारत की सबसे लंबी रेल सुरंग",
+   "big": "14.57 KM",
+   "visual": "map"
+  },
+  {
+   "id": 4,
+   "spoken": "इसे खोदने के लिए आई एक जर्मन मशीन। नाम, शक्ति।",
+   "cap": "TBM 'शक्ति'",
+   "visual": "tbm"
+  },
+  {
+   "id": 5,
+   "spoken": "इसका मुँह नौ मीटर से भी चौड़ा है। करीब तीन मंज़िला इमारत जितना।",
+   "cap": "9.11 मीटर चौड़ा",
+   "big": "9.11 M",
+   "visual": "cutterhead"
+  },
+  {
+   "id": 6,
+   "spoken": "आगे घूमता कटरहेड, स्टील के कटर से चट्टान पीसता जाता है।",
+   "cap": "घूमता कटरहेड चट्टान पीसता है",
+   "visual": "cutters"
+  },
+  {
+   "id": 7,
+   "spoken": "और पीछे पीछे, कंक्रीट के टुकड़े जोड़कर सुरंग की दीवार बनती चलती है।",
+   "cap": "कंक्रीट के टुकड़ों से दीवार",
+   "visual": "segments"
+  },
+  {
+   "id": 8,
+   "spoken": "पर हिमालय की ये चट्टान नरम है। पानी लगते ही बिखरने लगती है।",
+   "cap": "पानी लगते ही चट्टान बिखरती है",
+   "visual": "rock"
+  },
+  {
+   "id": 9,
+   "spoken": "फिर भी शक्ति ने, एक महीने में चार सौ तेरह मीटर तक खुदाई की।",
+   "cap": "एक महीने में 413 मीटर",
+   "big": "413 M",
+   "visual": "tbm"
+  },
+  {
+   "id": 10,
+   "spoken": "और अप्रैल दो हज़ार पच्चीस में, पहाड़ के उस पार रोशनी दिखी।",
+   "cap": "अप्रैल 2025: ब्रेकथ्रू!",
+   "visual": "breakthrough"
+  },
+  {
+   "id": 11,
+   "spoken": "ऋषिकेश से कर्णप्रयाग, सात घंटे का सफ़र, अब करीब दो घंटे का।",
+   "cap": "7 घंटे से बस ~2 घंटे",
+   "visual": "map"
+  },
+  {
+   "id": 12,
+   "spoken": "ऐसी ही मशीनों के राज़ जानने के लिए, सब्सक्राइब करो।",
+   "cap": "सब्सक्राइब करो!",
+   "visual": "end"
+  }
+ ],
+ "fact_notes": [
+  "Tunnel No. 8, 14.57 km, Devprayag-Janasu, India's longest railway tunnel, part of 125 km Rishikesh-Karnaprayag line (L&T press release 21 Apr 2025).",
+  "Single-shield TBM 'Shakti', 9.11 m diameter, German (Herrenknecht), largest TBM in Himalayan region (L&T; Herrenknecht).",
+  "Shakti built 10.4 km; monthly advance 413 m (Tunnels & Tunnelling).",
+  "Rock: phyllite, soft but stable, disintegrates with water (Herrenknecht press release, Aug 2025).",
+  "Segments line the inner wall behind the TBM (Herrenknecht / mining-report).",
+  "Travel time Rishikesh-Karnaprayag from ~7 h to just over 2 h (Construction Briefing; Metro Rail News).",
+  "Breakthrough witnessed by Railway Minister on 16 Apr 2025; L&T release dated 21 Apr 2025.",
+  "9.11 m ~ three-storey building: ~3 m per storey, approximate."
+ ]
+}
