@@ -47,6 +47,6 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
    - tags: 8 to 12 Hindi + English tags
    - privacy_status: public; made_for_kids: false; category: Science & Technology (resolve the id);
      default_language and default_audio_language: hi; notify_subscribers: true
-9. **Log.** Append to `log.json`: date, time, topic, title, YouTube video id/url, sources. Commit, push.
-10. **Report** in one short message: title, link, and anything skipped. If any step fails
+9. **Log.** Append to `log.json`: date, time, topic, title, Shorts link `https://www.youtube.com/shorts/<video_id>` (not watch?v=), sources. Commit, push.
+10. **Report** in one short message: title, the /shorts/ link, and anything skipped. The file must stay 1080x1920 and under 3 minutes, or YouTube will not treat it as a Short. If any step fails
     (research thin, no free photos, upload error), do not upload a weaker video: log the failure and stop.
