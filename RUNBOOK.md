@@ -1,4 +1,4 @@
-# cocomocho Shorts: one run = one Short, made and uploaded
+# cocomocho Shorts: one run = one Short, made and uploaded to YouTube (cocomocho) and Instagram (@eng_fact_)
 
 Every scheduled run follows this file exactly. One run makes ONE Short and uploads it to the
 cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
@@ -95,6 +95,18 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
    - tags: 8 to 12 Hindi + English tags
    - privacy_status: public; made_for_kids: false; category: Science & Technology (resolve the id);
      default_language and default_audio_language: hi; notify_subscribers: true
-10. **Log.** Append to `log.json`: date, time, topic, title, Shorts link `https://www.youtube.com/shorts/<video_id>` (not watch?v=), sources. Commit, push.
+9b. **Instagram Reel (same video, eng_fact_ branding).** After the YouTube upload:
+   - Build the Instagram copy: `SHORT_CHANNEL=eng_fact_ SHORT_CTA=फ़ॉलो SHORT_OUT=reel_ig.mp4 python3 engine/short.py build runs/...`
+     (same clips, voice and captions; only the sticker says "eng_fact_ • फ़ॉलो"). Commit and push `reel_ig.mp4`,
+     check its raw.githubusercontent.com link answers 200.
+   - Post with the Zapier tool `instagram_for_business_publish_video` (selected_api InstagramBusinessCLIAPI):
+     `video` = that raw link, `instagramPageId` = **17841451789891254** (this is @eng_fact_).
+     **NEVER use 17841473532226057: that is the owner's clinic account @dr.vaibhav_moghariya.**
+   - caption: line 1 the Hindi hook + one emoji; line 2-3 the payoff fact in Hindi; then "Follow @eng_fact_ for daily
+     engineering facts 🚀"; then the photo/video credits from credits.txt (licences require them); then 8 to 12
+     hashtags (#engineering #engineeringfacts #hindifacts #reels #indianrailways ... topic-specific ones).
+   - Then run `new_media` (read) with the same instagramPageId and check the newest item's `username` is `eng_fact_`
+     and note its `permalink`. If the post failed, log the error; the YouTube upload still counts.
+10. **Log.** Append to `log.json`: date, time, topic, title, Shorts link `https://www.youtube.com/shorts/<video_id>` (not watch?v=), Instagram permalink (or the Instagram error), sources. Commit, push.
 11. **Report** in one short message: title, the /shorts/ link, and anything skipped. The file must stay 1080x1920 and under 3 minutes, or YouTube will not treat it as a Short. If any step fails
     (research thin, no free photos, upload error), do not upload a weaker video: log the failure and stop.
