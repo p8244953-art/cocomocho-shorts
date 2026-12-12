@@ -45,5 +45,24 @@
    "https://www.freepressjournal.in/india/chenab-bridge-worlds-highest-railway-arch-unites-kashmir-with-engineering-marvel",
    "https://en.wikipedia.org/wiki/Chenab_Rail_Bridge"
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "time_ist": "16:00",
+  "run": "2026-12-12-s3",
+  "slot": 3,
+  "topic": "Rocket launch pad water deluge / sound suppression system (NASA Pad 39B, SLS)",
+  "title": "रॉकेट लॉन्च पर पानी क्यों बरसाते हैं?! 🚀💦 #shorts",
+  "youtube": "https://www.youtube.com/shorts/6agc5FcGYuU",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 353 credits; audio sped 1.06x to fit length",
+  "elevenlabs_credits_left_before": 29875,
+  "visuals": "3 NASA public-domain Commons video clips, no photos",
+  "sources": [
+   "https://www.nasa.gov/centers-and-facilities/kennedy/pad-39b-water-flow-test-comes-through-loud-and-clear",
+   "https://www.nasa.gov/feature/water-deluge-test-a-success-at-launch-pad-39b",
+   "https://www.nasa.gov/news-release/space-launch-systems-sound-suppression-system-final-test-at-kennedy/",
+   "https://www.foxnews.com/science/watch-nasa-releases-450000-gallons-of-water-in-one-minute",
+   "https://uk.news.yahoo.com/nasa-apos-spectacular-water-deluge-173100256.html"
+  ]
  }
 ]
