@@ -11,7 +11,9 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
   ("...कैसे बना?!", "...क्यों डालते हैं?!", "...अंदर क्या है?!"), photo full screen, red arrows on the part
   being explained, 1 to 3 big numbers, short yellow Hindi captions, end card "cocomocho / सब्सक्राइब करो".
 - Language: Hindi. `spoken` is written in Devanagari, numbers in words. Captions are short Devanagari.
-- Voice: Kokoro `hm_omega` (Apache-2.0, fine for monetised use). Never switch to a non-commercial voice.
+- Voice: ElevenLabs **Samay - Clear Social Media Explainer** (voice_id `SgjhfihPlST9xrf1Z8gG`, model `eleven_v4`),
+  the owner's paid Starter plan (commercial use allowed). Fallback when credits are short: Kokoro `hm_omega`
+  (Apache-2.0). Never use any other voice, and never a non-commercial one.
 - Length: 35 to 55 seconds, 9 to 12 lines, each line 6 to 16 words.
 
 ## Hook rules for virality
@@ -51,21 +53,33 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
    Line 1 = the hook question spoken. Last line = END shot: "ऐसी ही मज़ेदार इंजीनियरिंग के लिए, सब्सक्राइब करो।"
    Put a `sources` list (URL per fact) in script.json. Use `MAP` only for a real route or places,
    with `map.places` as [name, x, y] fractions, schematic.
-6. **Build.** `python3 engine/short.py photos runs/...` then `voice`, then `probe`.
+6. **Voice.**
+   - Text: `python3 engine/short.py el_prompt runs/...` prints every `spoken` line, one per line.
+   - Price it: ElevenLabs `creative_generate_speech` with that text, voice_id `SgjhfihPlST9xrf1Z8gG`,
+     model_id `eleven_v4`, generations_count 1, `estimate_only: true`. Then `account_get_usage`:
+     remaining = character_limit - character_count.
+   - If remaining >= 1.3 x the estimate: call it again for real (same arguments, no estimate_only, ONE call,
+     never retried), wait ~15 s, call `creative_get_flow_run_status` once (again only if not finished), and write
+     its `media[0]` object (it has `url` and `words`) to `runs/.../audio/el.json`. Then
+     `python3 engine/short.py voice_el runs/...` (downloads at once; the link expires).
+   - Otherwise, or if voice_el fails (word count mismatch, download error): `python3 engine/short.py voice runs/...`
+     (Kokoro) and note "Kokoro fallback" in the log. Do not generate a second ElevenLabs take.
+7. **Build.** `python3 engine/short.py photos runs/...` (if not done), then `probe`.
    Read `out/sheet.jpg` and fix anything wrong: arrow not on the subject (arrow x,y are fractions
    of the 9:16 frame; its tip lands there), caption cut off, big number over the subject, wrong photo.
    Re-probe until right, then `build`. Check `short.mp4` exists and lasts 35 to 58 s (ffprobe).
-7. **Publish the file.** Commit `runs/<id>/short.mp4`, `script.json`, `credits.txt` and push to the
+   The description's credits come from `credits.txt`, which names the voice used.
+8. **Publish the file.** Commit `runs/<id>/short.mp4`, `script.json`, `credits.txt` and push to the
    public repo. The video URL for Zapier is
    `https://raw.githubusercontent.com/<owner>/<repo>/main/runs/<id>/short.mp4`.
    Check it answers 200 before uploading.
-8. **Upload** with the Zapier tool `youtube_upload_video`:
+9. **Upload** with the Zapier tool `youtube_upload_video`:
    - title: the hook question + " #shorts" (under 90 chars, Hindi, no clickbait lies)
    - description: 2 to 3 Hindi lines about the video, then the photo credits from `credits.txt`
-     (CC BY/BY-SA require them), then 3 to 5 hashtags
+     (CC BY/BY-SA require them), then 3 to 5 hashtags. Log `voice` (ElevenLabs Samay or Kokoro fallback) and credits left
    - tags: 8 to 12 Hindi + English tags
    - privacy_status: public; made_for_kids: false; category: Science & Technology (resolve the id);
      default_language and default_audio_language: hi; notify_subscribers: true
-9. **Log.** Append to `log.json`: date, time, topic, title, Shorts link `https://www.youtube.com/shorts/<video_id>` (not watch?v=), sources. Commit, push.
-10. **Report** in one short message: title, the /shorts/ link, and anything skipped. The file must stay 1080x1920 and under 3 minutes, or YouTube will not treat it as a Short. If any step fails
+10. **Log.** Append to `log.json`: date, time, topic, title, Shorts link `https://www.youtube.com/shorts/<video_id>` (not watch?v=), sources. Commit, push.
+11. **Report** in one short message: title, the /shorts/ link, and anything skipped. The file must stay 1080x1920 and under 3 minutes, or YouTube will not treat it as a Short. If any step fails
     (research thin, no free photos, upload error), do not upload a weaker video: log the failure and stop.

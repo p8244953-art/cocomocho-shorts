@@ -85,6 +85,40 @@ def make_voice():
     json.dump(info, open(os.path.join(d, 'lines.json'), 'w'))
     print('voice total %.1fs' % sum(info.values()))
 
+def el_prompt():
+    """Text to send to ElevenLabs creative_generate_speech: all lines, one per line."""
+    print('\n'.join(ln['spoken'] for ln in S['lines']))
+
+def make_voice_el():
+    """Split one ElevenLabs take into per-line wavs. Needs <proj>/audio/el.json = the run-status `media[0]` object
+    (with `url` and `words`) saved by the runner."""
+    import subprocess as sp
+    from scipy.io import wavfile
+    d = os.path.join(PROJ, 'audio'); os.makedirs(d, exist_ok=True)
+    m = json.load(open(os.path.join(d, 'el.json')))
+    mp3 = os.path.join(d, 'el.mp3'); open(mp3, 'wb').write(fetch(m['url']))
+    wav = os.path.join(d, 'el.wav')
+    sp.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mp3, '-ac', '1', '-ar', '44100', wav], check=True)
+    sr, a = wavfile.read(wav); a = a.astype(np.float32) / 32768
+    words = [w for w in m['words'] if w.get('type', 'word') == 'word']
+    toks = [len(ln['spoken'].split()) for ln in S['lines']]
+    if sum(toks) != len(words):
+        raise SystemExit('word count mismatch (%d vs %d): regenerate or fall back to Kokoro' % (sum(toks), len(words)))
+    info = {}; k = 0; bounds = []
+    for n in toks:
+        bounds.append((words[k]['start'], words[k + n - 1]['end'])); k += n
+    for i, (ln, (s0, e0)) in enumerate(zip(S['lines'], bounds)):
+        nxt = bounds[i + 1][0] if i + 1 < len(bounds) else len(a) / sr
+        prv = bounds[i - 1][1] if i else 0
+        t0 = max(prv, s0 - 0.04); t1 = min(nxt, e0 + 0.10)
+        seg = a[int(t0 * sr):int(t1 * sr)]
+        wavfile.write(os.path.join(d, '%02d.wav' % ln['id']), sr, (np.clip(seg, -1, 1) * 32767).astype(np.int16))
+        info[str(ln['id'])] = len(seg) / sr
+    json.dump(info, open(os.path.join(d, 'lines.json'), 'w'))
+    S['voice'] = 'ElevenLabs: Samay - Clear Social Media Explainer'
+    json.dump(S, open(os.path.join(PROJ, 'script.json'), 'w'), ensure_ascii=False, indent=1)
+    print('voice (ElevenLabs) total %.1fs' % sum(info.values()))
+
 # ------------------------------------------------------------ timing
 LINES, TOTAL, NF = [], 0, 0
 def load_timing():
@@ -321,7 +355,8 @@ def render_part(a, b):
 
 def credits_text():
     rows = ['%s: %s, %s (%s)' % (p['commons'][5:], p.get('credit', '?'), p.get('license', '?'), p.get('source', '')) for p in S['photos'] if p.get('file')]
-    return 'Photos via Wikimedia Commons:\n' + '\n'.join(rows) + '\nVoice: Kokoro TTS (Apache-2.0). Music & SFX: original.'
+    v = S.get('voice') or 'Kokoro TTS (Apache-2.0)'
+    return 'Photos via Wikimedia Commons:\n' + '\n'.join(rows) + '\nVoice: %s. Music & SFX: original.' % v
 
 def search(q, n=10):
     import urllib.parse
@@ -338,6 +373,8 @@ if __name__ == '__main__':
     m = sys.argv[1]; os.makedirs(os.path.join(OUT, 'probe'), exist_ok=True)
     if m == 'photos': get_photos()
     elif m == 'voice': make_voice()
+    elif m == 'voice_el': make_voice_el()
+    elif m == 'el_prompt': el_prompt()
     elif m == 'part': load_timing(); render_part(int(sys.argv[3]), int(sys.argv[4]))
     elif m == 'probe':
         load_timing()
