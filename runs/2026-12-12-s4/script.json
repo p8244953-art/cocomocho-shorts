@@ -161,5 +161,31 @@
   "no pumps, gravity": "ASME ('entirely driven by gravity, filled and emptied without the use of any pumps'); Embassy ('obtained from Gatun Lake by gravity'); Wikipedia",
   "52 million gallons per transit": "ASME ('average of 52 million gallons of fresh water'); Linda Hall ('approximately 52 million gallons ... for each ship')"
  },
- "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "thumb": {
+  "shot": "c3",
+  "t": 8.6,
+  "zoom": 1.45,
+  "center": [
+   0.62,
+   0.55
+  ],
+  "top": "पनामा नहर",
+  "main": [
+   "जहाज़ पानी की",
+   "सीढ़ी कैसे चढ़ा?!"
+  ],
+  "big": "26 मीटर ऊपर!",
+  "big_xy": [
+   0.5,
+   0.79
+  ],
+  "arrows": [
+   [
+    0.4,
+    0.62,
+    120
+   ]
+  ]
+ }
 }

@@ -294,9 +294,87 @@ def cta_sprite():
     d.text((370, 60), CHANNEL + '  •  ' + CTA_WORD, font=fit_font_px(CHANNEL + '  •  ' + CTA_WORD, 44, 500), fill=WHITE, anchor='mm')
     return to_np(im)
 
+# ------------------------------------------------------------ cover / thumbnail
+MUKTA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'fonts', 'Mukta-ExtraBold.ttf')
+COVER_T = 0.30   # the cover is the first 0.3 s of the video, so Instagram/Facebook/YouTube pick it as the default cover
+
+def thumb_spec():
+    th = dict(S.get('thumb') or {})
+    if not th.get('shot'):
+        ln = next((l for l in S['lines'] if l.get('shot') in CL or l.get('shot') in PH), S['lines'][0])
+        th['shot'] = ln.get('shot'); th.setdefault('t', float(ln.get('clip_from', 0)) + 1.0)
+    if 'main' not in th:
+        th['main'] = S['hook_text']
+    if 'big' not in th:
+        b = next((l['big'] for l in S['lines'] if l.get('big')), None)
+        if b: th['big'] = b
+    return th
+
+def text_block(text, size, fill, maxw, stroke=16, path=None):
+    path = path or (MUKTA if os.path.exists(MUKTA) else POPB)
+    sp = stroked(text, F(path, size), fill, stroke, pad=24)
+    while sp.shape[1] > maxw and size > 40:
+        size -= 6; sp = stroked(text, F(path, size), fill, stroke, pad=24)
+    return sp
+
+def cover_frame():
+    def mk():
+        th = thumb_spec(); shot = th['shot']
+        if shot in CL:
+            fr = clip_frame(shot, float(th.get('t', 1.0))).copy()
+            _CAP.pop(shot, None)                     # reopen later so the video render reads from the start
+        elif shot in PH:
+            src = photo(shot); h, w = src.shape[:2]
+            fr = cv2.resize(src[(h - int(h / 1.25)) // 2:, (w - int(w / 1.25)) // 2:][:int(h / 1.25), :int(w / 1.25)], (W, H))
+        else:
+            fr = cv2.resize(base_image(), (W, H))
+        z = float(th.get('zoom', 1.08)); fx, fy = th.get('center', [0.5, 0.5])
+        fr = cv2.warpAffine(fr, np.float32([[z, 0, W / 2 - z * fx * W], [0, z, H / 2 - z * fy * H]]), (W, H), borderMode=cv2.BORDER_REFLECT)
+        hsv = cv2.cvtColor(fr, cv2.COLOR_RGB2HSV); hsv[..., 1] = cv2.convertScaleAbs(hsv[..., 1], alpha=1.35)
+        fr = cv2.convertScaleAbs(cv2.cvtColor(hsv, cv2.COLOR_HSV2RGB), alpha=1.12, beta=-10)
+        yy = np.arange(H, dtype=np.float32)[:, None]
+        g = np.clip(0.30 + 0.70 * ((yy - 180) / 700), 0.30, 1) * np.clip(0.45 + 0.55 * ((H - yy) / 600), 0.45, 1)
+        fr = cv2.multiply(fr, cv2.merge([np.repeat((g * 255).astype(np.uint8), W, 1)] * 3), scale=1 / 255)
+        im = Image.fromarray(fr).convert('RGBA'); y = 250
+        if th.get('top'):                            # white words on a slanted red band
+            sp = text_block(th['top'], 120, WHITE, W - 200, 10); bw, bh = sp.shape[1] + 30, sp.shape[0] - 20
+            band = Image.new('RGBA', (bw + 60, bh + 40), (0, 0, 0, 0))
+            ImageDraw.Draw(band).polygon([(30, 14), (bw + 50, 0), (bw + 34, bh + 34), (10, bh + 40)], fill=RED + (255,))
+            band.alpha_composite(Image.fromarray(sp), (30, 8))
+            band = band.rotate(2.5, expand=True, resample=Image.BICUBIC)
+            im.alpha_composite(band, ((W - band.width) // 2, y)); y += band.height - 10
+        lines = th['main'] if isinstance(th['main'], list) else [th['main']]
+        for i, ln in enumerate(lines):
+            sp = text_block(ln, 150 if len(lines) > 1 else 132, YEL if i == len(lines) - 1 else WHITE, W - 90, 16)
+            im.alpha_composite(Image.fromarray(sp), ((W - sp.shape[1]) // 2, y)); y += sp.shape[0] - 40
+        if th.get('big'):                            # the number, in a white-ringed red pill
+            fp = ANTON if th['big'].isascii() else (MUKTA if os.path.exists(MUKTA) else POPB)
+            f = F(fp, 200 if fp == ANTON else 150); tw = int(f.getlength(th['big']))
+            while tw > W - 260: f = F(fp, f.size - 10); tw = int(f.getlength(th['big']))
+            bx, by = th.get('big_xy', [0.5, 0.56]); cx, cy = int(bx * W), int(by * H)
+            pill = Image.new('RGBA', (tw + 120, f.size + 70), (0, 0, 0, 0)); d = ImageDraw.Draw(pill)
+            d.rounded_rectangle([6, 6, pill.width - 7, pill.height - 7], pill.height // 2, fill=RED + (255,), outline=WHITE, width=12)
+            d.text((pill.width // 2, pill.height // 2 + 4), th['big'], font=f, fill=WHITE, anchor='mm')
+            shadow = Image.new('RGBA', pill.size, (0, 0, 0, 0)); ImageDraw.Draw(shadow).rounded_rectangle([14, 20, pill.width - 1, pill.height - 1], pill.height // 2, fill=(0, 0, 0, 150))
+            im.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(10)), (cx - pill.width // 2, cy - pill.height // 2))
+            im.alpha_composite(pill.rotate(-3, expand=False, resample=Image.BICUBIC), (cx - pill.width // 2, cy - pill.height // 2))
+        out = np.array(im.convert('RGB'))
+        for ax, ay, ang in th.get('arrows', []):
+            sp = cv2.resize(arrow_rot(ang), None, fx=1.35, fy=1.35); rad = math.radians(ang)
+            blend(out, sp, int(ax * W - math.cos(rad) * 150 - sp.shape[1] / 2), int(ay * H - math.sin(rad) * 150 - sp.shape[0] / 2))
+        return out
+    return sprite('cover', mk)
+
+def write_thumb():
+    fr = cover_frame()
+    cv2.imwrite(os.path.join(PROJ, 'thumb.jpg'), cv2.cvtColor(fr, cv2.COLOR_RGB2BGR), [cv2.IMWRITE_JPEG_QUALITY, 90])
+    print('wrote', os.path.join(PROJ, 'thumb.jpg'))
+
 GRAD = None
 def render(t):
     global GRAD
+    if t < COVER_T and S.get('cover', True):
+        fr = cover_frame().copy(); fr[H - 10:H, :int(W * min(1, t / TOTAL))] = RED; return fr
     cur = LINES[0]
     for ln in LINES:
         if t >= ln['start'] - 0.06: cur = ln
@@ -473,6 +551,7 @@ if __name__ == '__main__':
     elif m == 'voice_el': make_voice_el()
     elif m == 'el_prompt': el_prompt()
     elif m == 'part': load_timing(); render_part(int(sys.argv[3]), int(sys.argv[4]))
+    elif m == 'thumb': write_thumb()
     elif m == 'probe':
         load_timing()
         for ln in LINES:
@@ -491,4 +570,5 @@ if __name__ == '__main__':
                         '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '192k', '-ac', '2',
                         '-ar', '48000', '-movflags', '+faststart', '-shortest', os.path.join(PROJ, OUT_NAME)], check=True)
         open(os.path.join(PROJ, 'credits.txt'), 'w').write(credits_text())
+        write_thumb()
         print('built', os.path.join(PROJ, OUT_NAME), '%.1fs' % TOTAL)
