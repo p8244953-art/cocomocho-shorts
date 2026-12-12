@@ -1,0 +1,171 @@
+{
+ "title": "रॉकेट लॉन्च पर पानी क्यों बरसाते हैं?! 🚀💦 #shorts",
+ "hook_text": "रॉकेट पर पानी क्यों?!",
+ "why_viral": "Top Hindi engineering Shorts of the last 30 days (YouTube search, region IN, hi, by views) are 'everyone has seen it, nobody knows why/how' questions: 'Kolkata Underwater Metro कैसे बनी?', '200–300 मीटर नीचे से पानी कैसे निकलता है?', 'Petrol Kaise Banta Hai?'. Rocket launches are watched by millions of Indians (ISRO, Artemis II in 2026) and the giant water deluge at liftoff is a visible mystery most people mistake for fire-fighting. Strong surprise payoff (it is for SOUND, not fire), giant numbers (17 lakh litres, 176 dB), and excellent public-domain NASA video. Not covered yet on the channel (previous: tunnel TBM, Pamban bridge, Chenab bridge).",
+ "description": "रॉकेट उड़ने से ठीक पहले लॉन्च पैड पर लाखों लीटर पानी क्यों छोड़ा जाता है? आग बुझाने के लिए नहीं, बल्कि आवाज़ की ताक़त दबाने के लिए! नासा के लॉन्च पैड 39B का साउंड सप्रेशन सिस्टम।",
+ "tags": [
+  "रॉकेट",
+  "रॉकेट लॉन्च",
+  "नासा",
+  "इंजीनियरिंग",
+  "विज्ञान",
+  "rocket launch",
+  "water deluge system",
+  "sound suppression",
+  "NASA",
+  "Artemis",
+  "engineering facts",
+  "shorts"
+ ],
+ "sources": [
+  "https://www.nasa.gov/centers-and-facilities/kennedy/pad-39b-water-flow-test-comes-through-loud-and-clear",
+  "https://www.nasa.gov/feature/water-deluge-test-a-success-at-launch-pad-39b",
+  "https://www.nasa.gov/news-release/space-launch-systems-sound-suppression-system-final-test-at-kennedy/",
+  "https://www.foxnews.com/science/watch-nasa-releases-450000-gallons-of-water-in-one-minute",
+  "https://uk.news.yahoo.com/nasa-apos-spectacular-water-deluge-173100256.html"
+ ],
+ "fact_notes": {
+  "450,000 gallons in ~30 s": "NASA Sept 2019 test page (30-second test, about 450,000 gallons); 450,000 gallons also NASA Dec test page, NASA advisory, Fox. 450,000 US gal x 3.785 = ~17 lakh litres",
+  "~100 feet high": "NASA water-deluge-test page; Fox News; Yahoo",
+  "176 dB": "NASA Sept 2019 page: SLS will create about 176 decibels at liftoff",
+  "purpose sound/vibration + heat": "NASA advisory: dampen sound and vibrations to keep rocket and pad safe; NASA Dec page: acoustic and temperature environment; Fox: extreme heat and energy",
+  "water starts ~20 s before T-0": "NASA Sept 2019 page"
+ },
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Launch Pad Water Deluge System Test at NASA Kennedy Space Center.webm",
+   "start": 0,
+   "dur": 99,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "Public domain",
+   "credit": "NASA",
+   "source": "https://commons.wikimedia.org/wiki/File:Launch_Pad_Water_Deluge_System_Test_at_NASA_Kennedy_Space_Center.webm"
+  },
+  {
+   "id": "c2",
+   "commons": "File:Artemis I Launch from NASA Causeway (Slo Mo) (GX010506).webm",
+   "start": 0,
+   "dur": 116,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "Public domain",
+   "credit": "NASA Marshall Space Flight Center",
+   "source": "https://commons.wikimedia.org/wiki/File:Artemis_I_Launch_from_NASA_Causeway_(Slo_Mo)_(GX010506).webm"
+  },
+  {
+   "id": "c4",
+   "commons": "File:These images show NASA’s SLS (Space Launch System) rocket Orion spacecraft at Launch Complex 39B, March 31, 2026, at NASA’s Kennedy Space Center in Florida (ART II SLS at Pad 39B Sunrise and Sunset lapse).webm",
+   "start": 0,
+   "dur": 40,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "Public domain",
+   "credit": "NASA Marshall Space Flight Center",
+   "source": "https://commons.wikimedia.org/wiki/File:These_images_show_NASA%E2%80%99s_SLS_(Space_Launch_System)_rocket_Orion_spacecraft_at_Launch_Complex_39B,_March_31,_2026,_at_NASA%E2%80%99s_Kennedy_Space_Center_in_Florida_(ART_II_SLS_at_Pad_39B_Sunrise_and_Sunset_lapse).webm"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "रॉकेट उड़ने से ठीक पहले, लॉन्च पैड पर इतना पानी क्यों बरसाते हैं?",
+   "cap": "रॉकेट पर इतना पानी क्यों?!",
+   "shot": "c1",
+   "clip_from": 5,
+   "arrows": [
+    [
+     0.62,
+     0.4,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये है अमेरिका के फ्लोरिडा में, नासा का लॉन्च पैड उनतालीस बी।",
+   "cap": "नासा लॉन्च पैड 39B, फ्लोरिडा",
+   "shot": "c4",
+   "clip_from": 31
+  },
+  {
+   "id": 3,
+   "spoken": "यहाँ सिर्फ तीस सेकंड में, करीब साढ़े चार लाख गैलन पानी छोड़ा जाता है।",
+   "cap": "30 सेकंड में 4.5 लाख गैलन!",
+   "shot": "c1",
+   "clip_from": 33,
+   "big": "450,000 GAL",
+   "big_y": 0.3
+  },
+  {
+   "id": 4,
+   "spoken": "यानी करीब सत्रह लाख लीटर, और फव्वारे सौ फ़ुट ऊपर तक उछलते हैं।",
+   "cap": "17 लाख लीटर, 100 फ़ुट ऊँचे फव्वारे",
+   "shot": "c1",
+   "clip_from": 42,
+   "big": "100 FT",
+   "big_y": 0.3,
+   "burst": true
+  },
+  {
+   "id": 5,
+   "spoken": "पर ये पानी आग बुझाने के लिए नहीं, आवाज़ दबाने के लिए है।",
+   "cap": "आग नहीं, आवाज़ के लिए!",
+   "shot": "c2",
+   "clip_from": 35
+  },
+  {
+   "id": 6,
+   "spoken": "नासा का एस एल एस रॉकेट उड़ते वक्त करीब एक सौ छिहत्तर डेसिबल का शोर करता है।",
+   "cap": "उड़ान पर 176 डेसिबल शोर",
+   "shot": "c2",
+   "clip_from": 40,
+   "big": "176 dB",
+   "big_y": 0.28
+  },
+  {
+   "id": 7,
+   "spoken": "इतनी तेज़ आवाज़ की लहरें, रॉकेट और लॉन्च पैड दोनों को हिलाकर नुकसान पहुँचा सकती हैं।",
+   "cap": "आवाज़ की लहरें = नुकसान",
+   "shot": "c2",
+   "clip_from": 52
+  },
+  {
+   "id": 8,
+   "spoken": "पानी की मोटी चादर, इस आवाज़ की ऊर्जा को सोख लेती है।",
+   "cap": "पानी सोखता है आवाज़ की ऊर्जा",
+   "shot": "c1",
+   "clip_from": 14
+  },
+  {
+   "id": 9,
+   "spoken": "साथ ही ये पानी, इंजन की भयानक गर्मी से भी पैड को बचाता है।",
+   "cap": "गर्मी से भी बचाव",
+   "shot": "c1",
+   "clip_from": 69
+  },
+  {
+   "id": 10,
+   "spoken": "और ये पानी, उड़ान से करीब बीस सेकंड पहले ही बहना शुरू हो जाता है।",
+   "cap": "उड़ान से 20 सेकंड पहले शुरू",
+   "shot": "c1",
+   "clip_from": 0,
+   "big": "T-20 SEC",
+   "big_y": 0.3
+  },
+  {
+   "id": 11,
+   "spoken": "ऐसी ही मज़ेदार इंजीनियरिंग के लिए, सब्सक्राइब करो।",
+   "cap": "सब्सक्राइब करो!",
+   "shot": "END"
+  }
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
