@@ -1,0 +1,165 @@
+{
+ "title": "Panama Canal Locks 🚢 | जहाज़ पानी की सीढ़ी कैसे चढ़ता है? #shorts",
+ "hook_text": "जहाज़ सीढ़ी कैसे चढ़ता है?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Panama Canal Timelapse- Caribbean to Pacific.webm",
+   "start": 0,
+   "dur": 146,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY 3.0",
+   "credit": "Morrison Mast",
+   "source": "https://commons.wikimedia.org/wiki/File:Panama_Canal_Timelapse-_Caribbean_to_Pacific.webm"
+  },
+  {
+   "id": "c2",
+   "commons": "File:Continuing Promise transits the Panama Canal-ZLIWzvfdisQ-248+251.webm",
+   "start": 0,
+   "dur": 69,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "Public domain",
+   "credit": "U.S. Navy",
+   "source": "https://commons.wikimedia.org/wiki/File:Continuing_Promise_transits_the_Panama_Canal-ZLIWzvfdisQ-248%2B251.webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Miraflores Locks Panama Canal 24h time lapse.webm",
+   "start": 0,
+   "dur": 120,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY-SA 3.0",
+   "credit": "Uwebart",
+   "source": "https://commons.wikimedia.org/wiki/File:Miraflores_Locks_Panama_Canal_24h_time_lapse.webm"
+  },
+  {
+   "id": "c5",
+   "commons": "File:Panama Canal - at Miraflores Locks.webm",
+   "start": 0,
+   "dur": 54,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY-SA 3.0",
+   "credit": "Aude",
+   "source": "https://commons.wikimedia.org/wiki/File:Panama_Canal_-_at_Miraflores_Locks.webm"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "समुद्र का जहाज़, छब्बीस मीटर ऊपर झील तक कैसे चढ़ता है?",
+   "cap": "बिना एक भी पंप के!",
+   "shot": "c1",
+   "clip_from": 3.6,
+   "arrows": [
+    [
+     0.5,
+     0.62,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये है पनामा नहर, जो अटलांटिक और प्रशांत महासागर को जोड़ती है।",
+   "cap": "पनामा नहर: 2 महासागर, 80 KM",
+   "shot": "c2",
+   "clip_from": 11,
+   "big": "80 KM",
+   "big_y": 0.3
+  },
+  {
+   "id": 3,
+   "spoken": "बीच में पहाड़ है, इसलिए जहाज़ पानी की सीढ़ियों से उठाए जाते हैं।",
+   "cap": "समुद्र से 26 मीटर ऊपर",
+   "shot": "c3",
+   "clip_from": 0,
+   "big": "26 M",
+   "big_y": 0.3
+  },
+  {
+   "id": 4,
+   "spoken": "हर सीढ़ी एक बंद कमरा है, करीब तीन सौ पाँच मीटर लंबा।",
+   "cap": "हर चैंबर 305 मीटर लंबा",
+   "shot": "c1",
+   "clip_from": 92,
+   "big": "305 M",
+   "big_y": 0.3
+  },
+  {
+   "id": 5,
+   "spoken": "गेट बंद होते ही, ऊपर की झील का पानी कमरे में भरता है।",
+   "cap": "पानी भरा, जहाज़ ऊपर!",
+   "shot": "c5",
+   "clip_from": 24
+  },
+  {
+   "id": 6,
+   "spoken": "कमाल ये, इसमें एक भी पंप नहीं, पानी सिर्फ़ ढलान से बहता है।",
+   "cap": "0 पंप, सिर्फ़ ग्रैविटी!",
+   "shot": "c2",
+   "clip_from": 15,
+   "big": "0 PUMPS",
+   "big_y": 0.3,
+   "burst": true
+  },
+  {
+   "id": 7,
+   "spoken": "हर जहाज़ पर, करीब पाँच करोड़ गैलन मीठा पानी खर्च होता है।",
+   "cap": "हर जहाज़: 5.2 करोड़ गैलन पानी",
+   "shot": "c3",
+   "clip_from": 10,
+   "big": "52M GAL",
+   "big_y": 0.3
+  },
+  {
+   "id": 8,
+   "spoken": "और इसी पानी की सीढ़ी से, जहाज़ पहाड़ के ऊपर चढ़ जाता है।",
+   "cap": "पानी की सीढ़ी = पनामा का जादू",
+   "shot": "c1",
+   "clip_from": 3.6
+  }
+ ],
+ "why_viral": "YouTube search (region IN, hi, last 30 days, by views) for ship/engineering Shorts shows 'jahaz' mysteries doing best (FACT RADAR ship videos, 'Dry Dock Engineering', and '1 Lakh Ton Ka Jahaaz Pahad Kaise Chadhta Hai? Panama Canal' in the top 6). The Panama Canal lock is a proven 'everyone has heard of it, nobody knows how' question with a big surprise payoff (no pumps, only gravity) and huge numbers (26 m lift, 52 million gallons per ship). Own angle and script; free Commons video of real ships rising in the locks. Not covered on the channel yet (previous: TBM tunnel, Pamban bridge, Chenab bridge, rocket water deluge).",
+ "description": "Panama Canal locks (पनामा नहर के लॉक) – समुद्र का जहाज़ 26 मीटर ऊपर झील तक कैसे चढ़ता है?",
+ "tags": [
+  "पनामा नहर",
+  "जहाज़",
+  "इंजीनियरिंग",
+  "नहर लॉक",
+  "विज्ञान",
+  "Panama Canal",
+  "Panama Canal locks",
+  "how canal locks work",
+  "ship",
+  "engineering facts",
+  "Gatun Lake",
+  "shorts"
+ ],
+ "sources": [
+  "https://www.asme.org/topics-resources/content/panama-canal-expands-to-meet-demand",
+  "https://www.embassyofpanama.org/panama-canal",
+  "https://www.lindahall.org/experience/digital-exhibitions/the-land-divided-the-world-united/08-locks",
+  "https://en.wikipedia.org/wiki/Panama_Canal_locks"
+ ],
+ "fact_notes": {
+  "26 m / 85 ft lift to Gatun Lake": "ASME ('lifted 85 feet in three steps to Gatun Lake'); Embassy of Panama ('26 meters above sea level'); Wikipedia",
+  "80 km, links Atlantic and Pacific": "Embassy of Panama ('The 80-kilometer waterway communicates the Atlantic and Pacific Oceans')",
+  "chamber 1,000 ft (305 m) long, 110 ft (33.5 m) wide": "Linda Hall ('110 feet wide by 1,000 feet long'); Wikipedia (usable length 1,000 ft / 305 m, 33.53 m wide)",
+  "no pumps, gravity": "ASME ('entirely driven by gravity, filled and emptied without the use of any pumps'); Embassy ('obtained from Gatun Lake by gravity'); Wikipedia",
+  "52 million gallons per transit": "ASME ('average of 52 million gallons of fresh water'); Linda Hall ('approximately 52 million gallons ... for each ship')"
+ },
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
