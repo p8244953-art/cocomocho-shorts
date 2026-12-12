@@ -56,7 +56,8 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
    - Use 3 to 5 clips, a new clip every 1 to 2 lines (cuts keep eyes on screen); the first clip must be the most
      striking motion you have (water blast, launch, giant machine moving), already moving in frame 1., each line's shot a clip where one fits. Licences: public domain, CC0, CC BY, CC BY-SA or
      GODL-India only (the tool refuses NC/ND). At least 720p if possible; avoid clips whose subject is a person's face,
-     slideshows, clips with burned-in text or watermarks, and news-channel footage.
+     slideshows, clips with burned-in text, titles or watermarks anywhere in the part you use (check the probe sheet),
+     and news-channel footage.
    - In script.json list them under `clips`: `{"id","commons","start","dur","focus","representative"}`, where
      `start` is the second where the good part begins and `dur` how long to take (>= the lines that use it).
      A line can start later in a clip with `"clip_from": <seconds>`.
@@ -97,10 +98,14 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
      default_language and default_audio_language: hi; notify_subscribers: true
 9b. **Instagram Reel (same video, eng_fact_ branding).** After the YouTube upload:
    - Build the Instagram copy: `SHORT_CHANNEL=eng_fact_ SHORT_CTA=फ़ॉलो SHORT_OUT=reel_ig.mp4 python3 engine/short.py build runs/...`
-     (same clips, voice and captions; only the sticker says "eng_fact_ • फ़ॉलो"). Commit and push `reel_ig.mp4`,
-     check its raw.githubusercontent.com link answers 200.
+     (same clips, voice and captions; only the sticker says "eng_fact_ • फ़ॉलो"). Then make the light copy that
+     Instagram and Facebook actually get (Instagram times out processing 1080p files through Zapier):
+     `ffmpeg -y -i runs/.../reel_ig.mp4 -vf scale=720:1280 -c:v libx264 -preset veryfast -crf 24 -maxrate 3500k -bufsize 7000k -pix_fmt yuv420p -r 30 -c:a aac -b:a 128k -ac 2 -ar 48000 -movflags +faststart runs/.../reel_ig_720.mp4`
+     Commit and push `reel_ig_720.mp4` (git add -f), check its raw.githubusercontent.com link answers 200.
    - Post with the Zapier tool `instagram_for_business_publish_video` (selected_api InstagramBusinessCLIAPI):
-     `video` = that raw link, `instagramPageId` = **17841451789891254** (this is @eng_fact_).
+     `video` = the raw link of **reel_ig_720.mp4**, `instagramPageId` = **17841451789891254** (this is @eng_fact_).
+   - If it answers "Video is still processing", do NOT send it again at once: wait 2 minutes, run `new_media`, and
+     only if the Reel is not there, send it ONE more time. Never post the same Reel twice.
      **NEVER use 17841473532226057: that is the owner's clinic account @dr.vaibhav_moghariya.**
    - caption: line 1 the Hindi hook + one emoji; line 2-3 the payoff fact in Hindi; then "Follow @eng_fact_ for daily
      engineering facts 🚀"; then the photo/video credits from credits.txt (licences require them); then 8 to 12
@@ -108,7 +113,7 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
    - Then run `new_media` (read) with the same instagramPageId and check the newest item's `username` is `eng_fact_`
      and note its `permalink`. If the post failed, log the error; the YouTube upload still counts.
 9c. **Facebook Page video (same file as Instagram).** After the Instagram post:
-   - Post `reel_ig.mp4` (its raw.githubusercontent.com link) with the Zapier tool `facebook_pages_create_page_video`
+   - Post `reel_ig_720.mp4` (its raw.githubusercontent.com link) with the Zapier tool `facebook_pages_create_page_video`
      (selected_api FacebookV2CLIAPI): `page` = **1522858324241633** (the "engfact" Page, the only Page Zapier can see;
      never any other Page), `title` = the Hindi hook, `description` = the same text as the Instagram caption.
    - If it fails, log the error; YouTube and Instagram still count.
