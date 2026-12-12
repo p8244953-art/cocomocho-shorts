@@ -47,7 +47,7 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
    actual subject. A photo of a similar machine gets `"representative": true` (shows "प्रतीकात्मक तस्वीर").
    Never use photos of people as the subject, never logos as the hero. Set `focus` so the subject
    sits in the 9:16 crop.
-5. **Write** `runs/<YYYY-MM-DD>-<n>/script.json` (schema at the top of `engine/short.py`).
+5. **Write** `runs/<YYYY-MM-DD>-s<slot>/script.json` (slot 1 to 4 from your task; if that folder already exists, add `-b`, never overwrite an existing run) (schema at the top of `engine/short.py`).
    Line 1 = the hook question spoken. Last line = END shot: "ऐसी ही मज़ेदार इंजीनियरिंग के लिए, सब्सक्राइब करो।"
    Put a `sources` list (URL per fact) in script.json. Use `MAP` only for a real route or places,
    with `map.places` as [name, x, y] fractions, schematic.
