@@ -17,7 +17,8 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
 - Length: 25 to 38 seconds, 6 to 8 lines, each line 5 to 13 words. Short Shorts get watched to the end and replayed,
   which is what the Shorts feed rewards. Cut every line that does not move the story.
 - NO separate end card. The last line is the payoff on a clip, said in a way that leads back into the first line
-  (a loop: e.g. the first line asks "...कैसे?", the last line ends "...और इसी वजह से ये...") so viewers rewatch.
+  (a loop: e.g. the first line asks "...कैसे?", the last line gives the answer) so viewers rewatch, and then closes
+  with "ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!".
   The engine shows a small "cocomocho • सब्सक्राइब" sticker over the last line by itself. Do not add an END shot.
 
 ## Hook rules for virality
@@ -26,7 +27,9 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
   striking photo and an arrow already on screen.
 - Hook text 3 to 6 words, ends with ?!
 - A big number appears within the first 10 seconds.
-- No intro, no "नमस्ते दोस्तों", no spoken "subscribe". End on the payoff.
+- No intro, no "नमस्ते दोस्तों". The owner wants EVERY video to end with this spoken line, as the last words of
+  the last line, after the payoff: "ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!" (same audio goes to YouTube, Instagram and
+  Facebook, so it says फ़ॉलो on all three). Keep the whole video within 25 to 38 seconds including it.
 - The caption under line 1 must NOT repeat the hook text on top: put the most surprising fact or number there.
 
 ## Steps
