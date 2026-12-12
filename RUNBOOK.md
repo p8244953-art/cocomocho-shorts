@@ -7,9 +7,9 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
 
 - Niche: engineering facts. Giant machines, trains, ships, planes, bridges, tunnels, dams, ports,
   factories, rockets. Indian projects often (people love them), world ones too.
-- Format (FACT RADAR style, never copied): one question hook in big Hindi text on top
+- Format (FACT RADAR style, never copied), on moving VIDEO CLIPS: one question hook in big Hindi text on top
   ("...कैसे बना?!", "...क्यों डालते हैं?!", "...अंदर क्या है?!"), photo full screen, red arrows on the part
-  being explained, 1 to 3 big numbers, short yellow Hindi captions, end card "cocomocho / सब्सक्राइब करो".
+  being explained (only where the subject stays in place), 1 to 3 big numbers, short yellow Hindi captions, end card "cocomocho / सब्सक्राइब करो".
 - Language: Hindi. `spoken` is written in Devanagari, numbers in words. Captions are short Devanagari.
 - Voice: ElevenLabs **Samay - Clear Social Media Explainer** (voice_id `SgjhfihPlST9xrf1Z8gG`, model `eleven_v4`),
   the owner's paid Starter plan (commercial use allowed). Fallback when credits are short: Kokoro `hm_omega`
@@ -44,11 +44,18 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
    manufacturer, major newspaper, Wikipedia only as a lead). Two sources for the headline numbers.
    If a fact cannot be confirmed, drop it. No rumours, no "world's biggest" unless a source says so.
    Avoid politics, religion, accidents with deaths, military weapons, and anything medical.
-4. **Photos.** `python3 engine/short.py search <words>`; pick 3 to 5 photos whose licence is
-   public domain, CC0, CC BY, CC BY-SA or GODL-India (the tool refuses NC/ND). Prefer photos of the
-   actual subject. A photo of a similar machine gets `"representative": true` (shows "प्रतीकात्मक तस्वीर").
-   Never use photos of people as the subject, never logos as the hero. Set `focus` so the subject
-   sits in the 9:16 crop.
+4. **Visuals: VIDEO CLIPS FIRST, photos only as backup.** The owner wants moving video, not still photos.
+   - `python3 engine/short.py search_video <words>` lists Commons videos with size, length and licence.
+     Try 4 to 8 searches (the subject's name, the machine type, the place, in English). Prefer clips of the actual
+     subject; a clip of a similar machine or place gets `"representative": true`.
+   - Use 3 to 6 clips, each line's shot a clip where one fits. Licences: public domain, CC0, CC BY, CC BY-SA or
+     GODL-India only (the tool refuses NC/ND). At least 720p if possible; avoid clips whose subject is a person's face,
+     slideshows, clips with burned-in text or watermarks, and news-channel footage.
+   - In script.json list them under `clips`: `{"id","commons","start","dur","focus","representative"}`, where
+     `start` is the second where the good part begins and `dur` how long to take (>= the lines that use it).
+     A line can start later in a clip with `"clip_from": <seconds>`.
+   - Only where no fitting clip exists, use a photo (`python3 engine/short.py search <words>`), same licence rules.
+   - A clip or photo of a similar machine/place is fine with `"representative": true` (shows "प्रतीकात्मक तस्वीर").
 5. **Write** `runs/<YYYY-MM-DD>-s<slot>/script.json` (slot 1 to 4 from your task; if that folder already exists, add `-b`, never overwrite an existing run) (schema at the top of `engine/short.py`).
    Line 1 = the hook question spoken. Last line = END shot: "ऐसी ही मज़ेदार इंजीनियरिंग के लिए, सब्सक्राइब करो।"
    Put a `sources` list (URL per fact) in script.json. Use `MAP` only for a real route or places,
@@ -64,7 +71,7 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
      `python3 engine/short.py voice_el runs/...` (downloads at once; the link expires).
    - Otherwise, or if voice_el fails (word count mismatch, download error): `python3 engine/short.py voice runs/...`
      (Kokoro) and note "Kokoro fallback" in the log. Do not generate a second ElevenLabs take.
-7. **Build.** `python3 engine/short.py photos runs/...` (if not done), then `probe`.
+7. **Build.** `python3 engine/short.py clips runs/...` and `photos runs/...` (if any), then `probe`.
    Read `out/sheet.jpg` and fix anything wrong: arrow not on the subject (arrow x,y are fractions
    of the 9:16 frame; its tip lands there), caption cut off, big number over the subject, wrong photo.
    Re-probe until right, then `build`. Check `short.mp4` exists and lasts 35 to 58 s (ffprobe).

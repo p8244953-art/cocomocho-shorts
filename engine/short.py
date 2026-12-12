@@ -32,7 +32,7 @@ def ease(x): x = min(1, max(0, x)); return x * x * (3 - 2 * x)
 def ease_out(x): x = min(1, max(0, x)); return 1 - (1 - x) ** 3
 def to_np(im): return np.ascontiguousarray(np.array(im.convert('RGBA')))
 
-PROJ = os.path.abspath(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[1] != 'search' else None
+PROJ = os.path.abspath(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[1] not in ('search', 'search_video') else None
 S = json.load(open(os.path.join(PROJ, 'script.json'))) if PROJ else None
 PH = {p['id']: p for p in S.get('photos', [])} if S else {}
 OUT = os.path.join(PROJ, 'out') if PROJ else None
@@ -154,6 +154,28 @@ def fit(text, path, size, color, maxw, stroke=10):
         size -= 4; sp = stroked(text, F(path, size), color, stroke)
     return sp
 
+CL = {c['id']: c for c in S.get('clips', [])} if S else {}
+_CAP = {}
+def clip_frame(cid, tsec):
+    """RGB frame of a prepared clip at tsec (loops), read sequentially when possible."""
+    path = os.path.join(PROJ, 'clips', cid + '.mp4')
+    st = _CAP.get(cid)
+    if st is None:
+        cap = cv2.VideoCapture(path); n = int(cap.get(cv2.CAP_PROP_FRAME_COUNT)) or 1
+        st = _CAP[cid] = {'cap': cap, 'n': n, 'pos': -1, 'last': None}
+    fi = int(round(tsec * FPS)) % st['n']
+    if fi != st['pos'] + 1 or st['last'] is None:
+        if fi != st['pos']:
+            st['cap'].set(cv2.CAP_PROP_POS_FRAMES, fi); ok, fr = st['cap'].read()
+            if ok: st['last'] = cv2.cvtColor(fr, cv2.COLOR_BGR2RGB)
+    else:
+        ok, fr = st['cap'].read()
+        if not ok:
+            st['cap'].set(cv2.CAP_PROP_POS_FRAMES, 0); ok, fr = st['cap'].read()
+        if ok: st['last'] = cv2.cvtColor(fr, cv2.COLOR_BGR2RGB)
+    st['pos'] = fi
+    return st['last'] if st['last'] is not None else np.zeros((H, W, 3), np.uint8)
+
 _IMG = {}
 def photo(pid):
     if pid in _IMG: return _IMG[pid]
@@ -172,10 +194,18 @@ def photo(pid):
     x0 = int(np.clip(fx * w - tw / 2, 0, w - tw)); y0 = int(np.clip(fy * h - th / 2, 0, h - th))
     _IMG[pid] = im[y0:y0 + th, x0:x0 + tw].copy(); return _IMG[pid]
 
+def base_image():
+    """A 1.25x frame to blur behind MAP and END: the first photo, else a frame of the first clip."""
+    fp = first_photo()
+    if fp: return photo(fp)
+    if CL:
+        return cv2.resize(clip_frame(next(iter(CL)), 1.0), (int(W * 1.25), int(H * 1.25)))
+    return np.full((int(H * 1.25), int(W * 1.25), 3), 40, np.uint8)
+
 def first_photo():
     for ln in S['lines']:
         if ln.get('shot') in PH: return ln['shot']
-    return next(iter(PH), None)
+    return next(iter(PH), None) if PH else None
 
 _ARR = None; _AR = {}
 def arrow_rot(deg):
@@ -212,7 +242,7 @@ def rep_sprite():
 
 def credit_sprite(pid):
     def mk():
-        p = PH[pid]; s = 'Photo: %s / %s' % ((p.get('credit') or '?')[:48], p.get('license') or '')
+        p = PH.get(pid) or CL[pid]; s = ('Video' if pid in CL else 'Photo') + ': %s / %s' % ((p.get('credit') or '?')[:48], p.get('license') or '')
         f = F(POPB, 22); w = int(f.getlength(s)) + 24
         im = Image.new('RGBA', (w, 36), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
         d.rounded_rectangle([0, 0, w - 1, 35], 10, fill=(0, 0, 0, 120)); d.text((12, 18), s, font=f, fill=(220, 220, 220), anchor='lm')
@@ -221,7 +251,7 @@ def credit_sprite(pid):
 
 def map_frame():
     def mk():
-        base = cv2.convertScaleAbs(cv2.GaussianBlur(photo(first_photo()), (0, 0), 18), alpha=0.45)
+        base = cv2.convertScaleAbs(cv2.GaussianBlur(base_image(), (0, 0), 18), alpha=0.45)
         im = Image.fromarray(base).convert('RGBA'); d = ImageDraw.Draw(im)
         ox, oy = (im.width - W) // 2, (im.height - H) // 2
         P = [(n, ox + 120 + x * (W - 240), oy + 520 + y * 1000) for n, x, y in S['map']['places']]
@@ -239,7 +269,7 @@ def map_frame():
 
 def end_frame():
     def mk():
-        base = cv2.convertScaleAbs(cv2.GaussianBlur(photo(first_photo()), (0, 0), 22), alpha=0.5)
+        base = cv2.convertScaleAbs(cv2.GaussianBlur(base_image(), (0, 0), 22), alpha=0.5)
         im = Image.fromarray(base).convert('RGBA'); d = ImageDraw.Draw(im); cx, cy = im.width // 2, im.height // 2
         d.ellipse([cx - 150, cy - 420, cx + 150, cy - 120], fill=RED, outline=WHITE, width=10)
         d.polygon([(cx - 40, cy - 330), (cx - 40, cy - 210), (cx + 70, cy - 270)], fill=WHITE)
@@ -256,12 +286,18 @@ def render(t):
     for ln in LINES:
         if t >= ln['start'] - 0.06: cur = ln
     shot = cur.get('shot', first_photo()); lt = t - cur['start']; sid = cur['id']
-    src = map_frame() if shot == 'MAP' else end_frame() if shot == 'END' else photo(shot)
-    sh_h, sh_w = src.shape[:2]
-    z = 1.0 if shot == 'END' else 1.0 + 0.10 * lt / max(1, cur['dur']) + 0.10 * (1 - ease_out(lt / 0.3))
-    cw, ch = sh_w / 1.25 / z, sh_h / 1.25 / z; cx, cy = sh_w / 2, sh_h / 2
-    M = np.float32([[W / cw, 0, W / 2 - cx * W / cw], [0, H / ch, H / 2 - cy * H / ch]])
-    fr = cv2.warpAffine(src, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    if shot in CL:
+        fr = clip_frame(shot, lt + float(cur.get('clip_from', 0))).copy()
+        k = 1 + 0.08 * (1 - ease_out(lt / 0.3))
+        if k > 1.002:
+            fr = cv2.warpAffine(fr, np.float32([[k, 0, W / 2 * (1 - k)], [0, k, H / 2 * (1 - k)]]), (W, H), flags=cv2.INTER_LINEAR)
+    else:
+        src = map_frame() if shot == 'MAP' else end_frame() if shot == 'END' else photo(shot)
+        sh_h, sh_w = src.shape[:2]
+        z = 1.0 if shot == 'END' else 1.0 + 0.10 * lt / max(1, cur['dur']) + 0.10 * (1 - ease_out(lt / 0.3))
+        cw, ch = sh_w / 1.25 / z, sh_h / 1.25 / z; cx, cy = sh_w / 2, sh_h / 2
+        M = np.float32([[W / cw, 0, W / 2 - cx * W / cw], [0, H / ch, H / 2 - cy * H / ch]])
+        fr = cv2.warpAffine(src, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
     if GRAD is None:
         yy = np.arange(H, dtype=np.float32)[:, None]
         g = np.clip(0.35 + 0.65 * (yy / 520), 0, 1) * np.clip(0.55 + 0.45 * ((H - yy) / 700), 0, 1)
@@ -297,12 +333,12 @@ def render(t):
             blend(fr, sp2, W // 2 - sp2.shape[1] // 2, int(H * cur.get('big_y', 0.52)) - sp2.shape[0] // 2, min(1, bt * 5))
     if shot != 'END':
         hs = hook_sprite(); blend(fr, hs, W // 2 - hs.shape[1] // 2, 150)
-        if PH.get(shot, {}).get('representative'): blend(fr, rep_sprite(), W - 380, 150 + hs.shape[0] + 6, 0.9)
+        if (PH.get(shot) or CL.get(shot) or {}).get('representative'): blend(fr, rep_sprite(), W - 380, 150 + hs.shape[0] + 6, 0.9)
         if cur.get('cap'):
             cs = sprite('cap%d' % sid, lambda: fit(cur['cap'], POPB, 76, YEL, W - 40, 10))
             s = 0.85 + 0.15 * ease_out(lt / 0.18); cs2 = cv2.resize(cs, (int(cs.shape[1] * s), int(cs.shape[0] * s)))
             blend(fr, cs2, W // 2 - cs2.shape[1] // 2, int(H * 0.73), min(1, lt * 8))
-        if shot in PH and PH[shot].get('file'): blend(fr, credit_sprite(shot), 20, H - 60)
+        if (shot in PH and PH[shot].get('file')) or (shot in CL and CL[shot].get('license')): blend(fr, credit_sprite(shot), 20, H - 60)
     fr[H - 10:H, :int(W * min(1, t / TOTAL))] = RED
     return fr
 
@@ -354,9 +390,49 @@ def render_part(a, b):
     p.stdin.close(); p.wait()
 
 def credits_text():
-    rows = ['%s: %s, %s (%s)' % (p['commons'][5:], p.get('credit', '?'), p.get('license', '?'), p.get('source', '')) for p in S['photos'] if p.get('file')]
+    rows = ['%s: %s, %s (%s)' % (p['commons'][5:], p.get('credit', '?'), p.get('license', '?'), p.get('source', '')) for p in S.get('photos', []) + S.get('clips', []) if p.get('file') or p.get('license')]
     v = S.get('voice') or 'Kokoro TTS (Apache-2.0)'
-    return 'Photos via Wikimedia Commons:\n' + '\n'.join(rows) + '\nVoice: %s. Music & SFX: original.' % v
+    return 'Photos and videos via Wikimedia Commons:\n' + '\n'.join(rows) + '\nVoice: %s. Music & SFX: original.' % v
+
+def search_video(q, n=10):
+    import urllib.parse
+    qs = urllib.parse.urlencode(dict(action='query', generator='search', gsrsearch='filetype:video ' + q, gsrnamespace=6, gsrlimit=n,
+                                     prop='videoinfo', viprop='size|extmetadata', format='json'))
+    pages = json.loads(fetch('https://commons.wikimedia.org/w/api.php?' + qs)).get('query', {}).get('pages', {})
+    for p in sorted(pages.values(), key=lambda p: p.get('index', 0)):
+        vi = (p.get('videoinfo') or [{}])[0]; md = vi.get('extmetadata', {})
+        desc = re.sub('<[^>]+>', '', md.get('ImageDescription', {}).get('value', ''))[:100].replace('\n', ' ')
+        print('%s | %sx%s | %.0fs | %s | %s' % (p['title'], vi.get('width'), vi.get('height'), float(vi.get('duration') or 0),
+                                             md.get('LicenseShortName', {}).get('value', ''), desc))
+
+def get_clips():
+    """Download each clip (Commons video) at <=720p and cut it to a 1080x1920 30fps silent mp4: clips/<id>.mp4"""
+    import urllib.parse, subprocess as sp
+    os.makedirs(os.path.join(PROJ, 'clips'), exist_ok=True)
+    for c in S.get('clips', []):
+        out = os.path.join(PROJ, 'clips', c['id'] + '.mp4')
+        if os.path.exists(out) and c.get('license'): continue
+        q = urllib.parse.urlencode(dict(action='query', titles=c['commons'], prop='videoinfo', viprop='url|size|extmetadata|derivatives', format='json'))
+        page = next(iter(json.loads(fetch('https://commons.wikimedia.org/w/api.php?' + q))['query']['pages'].values()))
+        if 'videoinfo' not in page: print('MISSING', c['commons']); continue
+        vi = page['videoinfo'][0]; md = vi['extmetadata']; lic = md.get('LicenseShortName', {}).get('value', '')
+        if not re.match(r'(?i)(public domain|pd|cc0|cc by|godl)', lic.strip()) or re.search(r'(?i)\bnc\b|\bnd\b|-nc|-nd', lic):
+            print('SKIP non-free', c['id'], lic); continue
+        ders = [d for d in vi.get('derivatives', []) if d.get('height') and int(d['height']) <= 1080
+                and re.search(r'\.(webm|mp4|ogv)$', d.get('src', '').split('?')[0])]
+        ders.sort(key=lambda d: -int(d['height']))
+        src_url = (ders[0]['src'] if ders else vi['url'])
+        raw = os.path.join(PROJ, 'clips', c['id'] + '.src'); open(raw, 'wb').write(fetch(src_url))
+        fx, fy = c.get('focus', [0.5, 0.5]); st = float(c.get('start', 0)); dur = float(c.get('dur', 12))
+        # cover-crop to 9:16 around focus, 1080x1920, 30fps, loop if short, no audio
+        vf = ("scale=w='if(gt(iw/ih,1080/1920),-2,1080)':h='if(gt(iw/ih,1080/1920),1920,-2)',"
+              "crop=1080:1920:'(iw-1080)*%.3f':'(ih-1920)*%.3f',fps=30,eq=saturation=1.2:contrast=1.06" % (fx, fy))
+        sp.run(['ffmpeg', '-y', '-loglevel', 'error', '-stream_loop', '-1', '-ss', str(st), '-i', raw, '-t', str(dur), '-an',
+                '-vf', vf, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-g', '15', '-pix_fmt', 'yuv420p', out], check=True)
+        os.remove(raw)
+        c.update(license=lic, credit=re.sub('<[^>]+>', '', md.get('Artist', {}).get('value', '')).strip()[:80], source=vi['descriptionurl'])
+        json.dump(S, open(os.path.join(PROJ, 'script.json'), 'w'), ensure_ascii=False, indent=1)
+        print('clip ok', c['id'], lic); time.sleep(4)
 
 def search(q, n=10):
     import urllib.parse
@@ -370,8 +446,10 @@ def search(q, n=10):
 
 if __name__ == '__main__':
     if sys.argv[1] == 'search': search(' '.join(sys.argv[2:])); sys.exit()
+    if sys.argv[1] == 'search_video': search_video(' '.join(sys.argv[2:])); sys.exit()
     m = sys.argv[1]; os.makedirs(os.path.join(OUT, 'probe'), exist_ok=True)
     if m == 'photos': get_photos()
+    elif m == 'clips': get_clips()
     elif m == 'voice': make_voice()
     elif m == 'voice_el': make_voice_el()
     elif m == 'el_prompt': el_prompt()

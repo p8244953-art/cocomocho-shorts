@@ -2,3 +2,5 @@ test/
 **/out/
 **/audio/
 **/photos/
+runs/*/clips/
+runs/*/photos/
