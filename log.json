@@ -64,5 +64,24 @@
    "https://www.foxnews.com/science/watch-nasa-releases-450000-gallons-of-water-in-one-minute",
    "https://uk.news.yahoo.com/nasa-apos-spectacular-water-deluge-173100256.html"
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "time_ist": "22:58",
+  "run": "2026-12-12-s4",
+  "slot": 4,
+  "topic": "Panama Canal locks: how ships are lifted 26 m to Gatun Lake by gravity (no pumps)",
+  "title": "Panama Canal Locks 🚢 | जहाज़ पानी की सीढ़ी कैसे चढ़ता है? #shorts",
+  "youtube": "https://www.youtube.com/shorts/A9rO0Tj6HEU",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 232 credits; audio sped 1.06x to fit length",
+  "elevenlabs_credits_left_before": 29522,
+  "visuals": "4 Wikimedia Commons video clips (CC BY 3.0, CC BY-SA 3.0, public domain), no photos",
+  "length_s": 37.6,
+  "sources": [
+   "https://www.asme.org/topics-resources/content/panama-canal-expands-to-meet-demand",
+   "https://www.embassyofpanama.org/panama-canal",
+   "https://www.lindahall.org/experience/digital-exhibitions/the-land-divided-the-world-united/08-locks",
+   "https://en.wikipedia.org/wiki/Panama_Canal_locks"
+  ]
  }
 ]
