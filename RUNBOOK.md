@@ -67,7 +67,17 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
    - Only where no fitting clip exists, use a photo (`python3 engine/short.py search <words>`), same licence rules.
    - A clip or photo of a similar machine/place is fine with `"representative": true` (shows "प्रतीकात्मक तस्वीर").
 5. **Write** `runs/<YYYY-MM-DD>-s<slot>/script.json` (slot 1 to 4 from your task; if that folder already exists, add `-b`, never overwrite an existing run) (schema at the top of `engine/short.py`).
-   Line 1 = the hook question spoken. Last line = END shot: "ऐसी ही मज़ेदार इंजीनियरिंग के लिए, सब्सक्राइब करो।"
+   Line 1 = the hook question spoken. No END shot: the last line is a normal clip shot whose `spoken` ends with the
+   payoff and then "ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!" (see Channel style).
+   **Thumbnail / cover (`thumb` in script.json).** The owner wants strong thumbnails. The engine makes `thumb.jpg`
+   AND uses it as the first 0.3 s of the video, so Instagram, Facebook and the Shorts feed pick it as the cover.
+   `"thumb": {"shot": "<clip or photo id>", "t": <sec in that clip>, "zoom": 1.0-1.6, "center": [x, y],
+   "top": "<2-3 word tag, e.g. place/name>", "main": ["<line 1, 2-4 words>", "<line 2, 2-4 words, ends ?! >"],
+   "big": "<number + unit in Hindi, e.g. 26 मीटर ऊपर!>", "big_xy": [0.5, 0.62-0.70], "arrows": [[x, y, angle]]}`
+   Rules: the most dramatic frame of the subject (huge machine, ship, rocket, bridge), filling the frame (use zoom and
+   center); no burned-in text, faces or watermarks in that frame; main text is a curiosity question, not the answer;
+   max 8 words in `main`; one big number; one arrow pointing AT the subject; keep `big` above 0.72 of the height
+   (the app's buttons and caption cover the bottom and the right edge).
    Put a `sources` list (URL per fact) in script.json. Use `MAP` only for a real route or places,
    with `map.places` as [name, x, y] fractions, schematic.
 6. **Voice.**
@@ -85,8 +95,11 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
    Read `out/sheet.jpg` and fix anything wrong: arrow not on the subject (arrow x,y are fractions
    of the 9:16 frame; its tip lands there), caption cut off, big number over the subject, wrong photo.
    Re-probe until right, then `build`. Check `short.mp4` exists and lasts 25 to 40 s (ffprobe).
+   `build` also writes `thumb.jpg` (or run `python3 engine/short.py thumb runs/...` alone). Read thumb.jpg and fix it
+   until a stranger would stop scrolling: subject big and sharp, text readable at phone size, arrow on the subject,
+   nothing important under the bottom 25%. Rebuild after any change (the cover is the video's first frame too).
    The description's credits come from `credits.txt`, which names the voice used.
-8. **Publish the file.** Commit `runs/<id>/short.mp4`, `script.json`, `credits.txt` and push to the
+8. **Publish the file.** Commit `runs/<id>/short.mp4`, `thumb.jpg` (git add -f), `script.json`, `credits.txt` and push to the
    public repo. The video URL for Zapier is
    `https://raw.githubusercontent.com/<owner>/<repo>/main/runs/<id>/short.mp4`.
    Check it answers 200 before uploading.
@@ -99,6 +112,8 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
    - tags: 8 to 12 Hindi + English tags
    - privacy_status: public; made_for_kids: false; category: Science & Technology (resolve the id);
      default_language and default_audio_language: hi; notify_subscribers: true
+   - Then set the custom thumbnail: Zapier `youtube_update_video_thumbnail` with video_id and `thumbnail` = the raw
+     link of `runs/<id>/thumb.jpg` (under 2 MB). Worked on 2026-12-13. If it fails, log the error and go on.
 9b. **Instagram Reel (same video, eng_fact_ branding).** After the YouTube upload:
    - Build the Instagram copy: `SHORT_CHANNEL=eng_fact_ SHORT_CTA=फ़ॉलो SHORT_OUT=reel_ig.mp4 python3 engine/short.py build runs/...`
      (same clips, voice and captions; only the sticker says "eng_fact_ • फ़ॉलो"). Then make the light copy that
