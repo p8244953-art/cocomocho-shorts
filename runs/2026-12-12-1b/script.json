@@ -1,0 +1,200 @@
+{
+ "title": "समुद्र में ट्रेन का पुल ऊपर कैसे उठता है?! 🚆🌊 #shorts",
+ "hook_text": "समुद्र में पुल ऊपर कैसे उठता है?!",
+ "why_viral": "'समुद्र में पुल का खंभा कैसे बनता है?' and 'हावड़ा ब्रिज कैसे बना?' style bridge Shorts are among the top Hindi engineering Shorts of the last 30 days (YouTube search, region IN, by views); Pamban is India's first vertical-lift railway sea bridge, a famous Rameswaram landmark, and the 'a bridge that lifts up' surprise is visual and shareable.",
+ "photos": [
+  {
+   "id": "p1",
+   "commons": "File:The New Pamban Bridge.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "photos/p1.jpg",
+   "license": "GODL-India",
+   "credit": "Prime Minister's Office",
+   "source": "https://commons.wikimedia.org/wiki/File:The_New_Pamban_Bridge.jpg"
+  },
+  {
+   "id": "p1L",
+   "commons": "File:The New Pamban Bridge.jpg",
+   "focus": [
+    0.17,
+    0.45
+   ],
+   "file": "photos/p1.jpg",
+   "license": "GODL-India",
+   "credit": "Prime Minister's Office",
+   "source": "https://commons.wikimedia.org/wiki/File:The_New_Pamban_Bridge.jpg"
+  },
+  {
+   "id": "p3",
+   "commons": "File:Indian Railways New Pamban Bridge View.jpg",
+   "file": "photos/p3.jpg",
+   "license": "CC0",
+   "credit": "Vijaya nanthini",
+   "source": "https://commons.wikimedia.org/wiki/File:Indian_Railways_New_Pamban_Bridge_View.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "id": "p3R",
+   "commons": "File:Indian Railways New Pamban Bridge View.jpg",
+   "file": "photos/p3.jpg",
+   "license": "CC0",
+   "credit": "Vijaya nanthini",
+   "source": "https://commons.wikimedia.org/wiki/File:Indian_Railways_New_Pamban_Bridge_View.jpg",
+   "focus": [
+    0.84,
+    0.45
+   ]
+  },
+  {
+   "id": "p5",
+   "commons": "File:Pamban Bridge connecting Mandapam and Rameswaram Island.jpg",
+   "file": "photos/p5.jpg",
+   "license": "CC BY-SA 4.0",
+   "credit": "N. Vivekananthamoorthy",
+   "source": "https://commons.wikimedia.org/wiki/File:Pamban_Bridge_connecting_Mandapam_and_Rameswaram_Island.jpg",
+   "focus": [
+    0.55,
+    0.6
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "समुद्र में ट्रेन का पुल, ऊपर कैसे उठ जाता है?",
+   "cap": "ट्रेन का पुल... हवा में?!",
+   "shot": "p1",
+   "arrows": [
+    [
+     0.5,
+     0.47,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये है रामेश्वरम का नया पंबन पुल। समुद्र के ऊपर, करीब दो किलोमीटर लंबा।",
+   "cap": "नया पंबन पुल, रामेश्वरम",
+   "shot": "p3",
+   "big": "2.07 KM",
+   "big_y": 0.3
+  },
+  {
+   "id": 3,
+   "spoken": "ये भारत का पहला वर्टिकल लिफ्ट रेलवे समुद्री पुल है।",
+   "cap": "भारत का पहला ऐसा समुद्री पुल!",
+   "shot": "p1L",
+   "burst": true
+  },
+  {
+   "id": 4,
+   "spoken": "बीच का ये हिस्सा, बहत्तर दशमलव पाँच मीटर लंबा है।",
+   "cap": "बीच का हिस्सा: 72.5 मीटर",
+   "shot": "p3",
+   "big": "72.5 M",
+   "big_y": 0.3,
+   "measure": true
+  },
+  {
+   "id": 5,
+   "spoken": "जब बड़ी नाव या जहाज़ आता है, ये पूरा हिस्सा सीधा ऊपर उठता है।",
+   "cap": "जहाज़ आया, पुल ऊपर!",
+   "shot": "p1",
+   "arrows": [
+    [
+     0.5,
+     0.4,
+     -90
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "spoken": "पूरे सत्रह मीटर ऊपर। करीब पाँच-छह मंज़िल जितना।",
+   "cap": "17 मीटर ऊपर",
+   "shot": "p1",
+   "big": "17 M",
+   "big_y": 0.28
+  },
+  {
+   "id": 7,
+   "spoken": "दोनों तरफ़ के टावरों के ऊपर, बिजली की मोटरें और स्टील के रस्से लगे हैं।",
+   "cap": "टावर के ऊपर मोटर और रस्से",
+   "shot": "p1L",
+   "arrows": [
+    [
+     0.5,
+     0.32,
+     180
+    ]
+   ]
+  },
+  {
+   "id": 8,
+   "spoken": "रस्सों के दूसरे सिरे पर, तीन सौ टन से भारी काउंटरवेट लटके हैं।",
+   "cap": "300 टन से भारी काउंटरवेट",
+   "shot": "p3R",
+   "big": "300+ T",
+   "big_y": 0.25,
+   "arrows": [
+    [
+     0.55,
+     0.5,
+     180
+    ]
+   ]
+  },
+  {
+   "id": 9,
+   "spoken": "ये वज़न पुल को बैलेंस करते हैं, इसलिए कम ताकत की मोटर भी इसे उठा लेती है।",
+   "cap": "वज़न बैलेंस, उठाना आसान",
+   "shot": "p1L"
+  },
+  {
+   "id": 10,
+   "spoken": "और पूरा हिस्सा, करीब पाँच मिनट में ऊपर पहुँच जाता है।",
+   "cap": "करीब 5 मिनट में ऊपर",
+   "shot": "p1",
+   "big": "~5 MIN",
+   "big_y": 0.28
+  },
+  {
+   "id": 11,
+   "spoken": "बगल वाला पुराना पुल, उन्नीस सौ चौदह का है। उसे हाथ से खोला जाता था।",
+   "cap": "1914 का पुल: हाथ से खुलता था",
+   "shot": "p5"
+  },
+  {
+   "id": 12,
+   "spoken": "ऐसी ही मज़ेदार इंजीनियरिंग के लिए, सब्सक्राइब करो।",
+   "cap": "सब्सक्राइब करो!",
+   "shot": "END"
+  }
+ ],
+ "sources": [
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2118895",
+  "https://www.tribuneindia.com/news/india/explainer-why-is-new-pamban-bridge-special",
+  "https://thesouthfirst.com/tamilnadu/faster-resilient-the-high-tech-successor-to-the-iconic-century-old-pamban-rail-bridge",
+  "https://www.typsa.com/en/new-vertical-lift-bridge-at-pamban-island-in-india/",
+  "https://www.dtnext.in/amp/story/news/tamilnadu/new-pamban-railway-bridge-completed-in-five-years-time-poised-for-inauguration-by-pm-soon-822209",
+  "https://en.wikipedia.org/wiki/Pamban_Bridge",
+  "https://www.dnaindia.com/india/report-iconic-rail-bridge-that-opens-up-for-ships-completes-a-centenary-1958044/amp"
+ ],
+ "fact_notes": [
+  "2.07 km long (PIB; South First); Tribune 2.08 km, DT Next 2.1 km.",
+  "India's first vertical lift railway sea bridge (PIB).",
+  "72.5 m lift span rises 17 m (PIB; Tribune; South First).",
+  "Tower-drive lift: electric motors, sheaves, cables, counterweights at tower tops; low-power motors (TYPSA; DT Next electro-mechanical).",
+  "Counterweights 315 MT each (PIB) / 310 MT each (DT Next) -> '300+ टन'.",
+  "Lift under 5 min (TYPSA; South First), 5 min 30 s (DT Next) -> 'करीब पाँच मिनट'.",
+  "Old bridge opened 24 Feb 1914 (Wikipedia; DNA; DT Next); opened manually with levers/cranks (Wikipedia; TYPSA; DT Next).",
+  "17 m ~ 5-6 storeys is an illustrative comparison at ~3 m per storey."
+ ]
+}
