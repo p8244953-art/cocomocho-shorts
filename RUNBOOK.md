@@ -120,6 +120,8 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
      (selected_api FacebookV2CLIAPI): `page` = **1522858324241633** (the "engfact" Page, the only Page Zapier can see;
      never any other Page), `title` = the Hindi hook, `description` = the same text as the Instagram caption.
    - If it fails, log the error; YouTube and Instagram still count.
-10. **Log.** Append to `log.json`: date, time, topic, title, Shorts link `https://www.youtube.com/shorts/<video_id>` (not watch?v=), Instagram permalink (or the Instagram error), Facebook post id (or the Facebook error), sources. Commit, push.
+10. **Log.** Append to `log.json`: date, time, topic, title, Shorts link `https://www.youtube.com/shorts/<video_id>` (not watch?v=), Instagram permalink (or the Instagram error), Facebook post id (or the Facebook error), sources, plus `slot` (1-4) and `ig_media_id` if known. Commit, push.
+    Then add this video's row to the owner's Sheet tab "Views Report" as STATS.md describes (links, YT views 0), and set
+    this slot's row in tab "Aaj ke Shorts" to Live with the /shorts/ link (or Fail). Views are refreshed by the daily STATS run.
 11. **Report** in one short message: title, the /shorts/ link, and anything skipped. The file must stay 1080x1920 and under 3 minutes, or YouTube will not treat it as a Short. If any step fails
     (research thin, no free photos, upload error), do not upload a weaker video: log the failure and stop.
