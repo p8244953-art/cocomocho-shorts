@@ -488,7 +488,7 @@ if __name__ == '__main__':
         lst = os.path.join(OUT, 'list.txt')
         open(lst, 'w').write("file 'part_%05d.mp4'\nfile 'part_%05d.mp4'\n" % (0, half))
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', os.path.join(OUT, 'soundtrack.wav'),
-                        '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '192k',
+                        '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '192k', '-ac', '2',
                         '-ar', '48000', '-movflags', '+faststart', '-shortest', os.path.join(PROJ, OUT_NAME)], check=True)
         open(os.path.join(PROJ, 'credits.txt'), 'w').write(credits_text())
         print('built', os.path.join(PROJ, OUT_NAME), '%.1fs' % TOTAL)
