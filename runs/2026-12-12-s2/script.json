@@ -1,0 +1,189 @@
+{
+ "title": "एफिल टावर से ऊँचा रेल पुल कैसे बना?! 🚆🏔️ #shorts",
+ "hook_text": "एफिल से ऊँचा पुल कैसे बना?!",
+ "why_viral": "Bridge 'कैसे बना?' Shorts dominate the top Hindi engineering Shorts of the last 30 days (YouTube search, region IN, hi, by views): 'India Ka 359 Meter Uncha Chenab Railway Bridge Kaise Bana?', 'हावड़ा ब्रिज कैसे बना?', 'समुद्र में पुल का खंभा कैसे बनता है?', 'Kolkata Underwater Metro कैसे बनी?'. Chenab is the world's highest railway bridge, 35 m taller than the Eiffel Tower — a giant-number hook every Indian viewer recognises; not covered yet on the channel.",
+ "photos": [
+  {
+   "id": "p1",
+   "commons": "File:Chenab Rail Bridge, Reasi district, Jammu and Kashmir, India.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "file": "photos/p1.jpg",
+   "license": "GODL-India",
+   "credit": "Konkan Railway Corporation Limited",
+   "source": "https://commons.wikimedia.org/wiki/File:Chenab_Rail_Bridge,_Reasi_district,_Jammu_and_Kashmir,_India.jpg"
+  },
+  {
+   "id": "p1L",
+   "commons": "File:Chenab Rail Bridge, Reasi district, Jammu and Kashmir, India.jpg",
+   "focus": [
+    0.12,
+    0.45
+   ],
+   "file": "photos/p1.jpg",
+   "license": "GODL-India",
+   "credit": "Konkan Railway Corporation Limited",
+   "source": "https://commons.wikimedia.org/wiki/File:Chenab_Rail_Bridge,_Reasi_district,_Jammu_and_Kashmir,_India.jpg"
+  },
+  {
+   "id": "p2",
+   "commons": "File:Aerial view of Chenab Bridge in 2017 2.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "file": "photos/p2.jpg",
+   "license": "CC BY-SA 4.0",
+   "credit": "Ojhayogesh",
+   "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Chenab_Bridge_in_2017_2.jpg"
+  },
+  {
+   "id": "p4",
+   "commons": "File:View of Kauri side, Chenab Bridge in 2013 - (9307817273).jpg",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "file": "photos/p4.jpg",
+   "license": "CC BY-SA 2.0",
+   "credit": "bhisham pratap padha from Jammu, India",
+   "source": "https://commons.wikimedia.org/wiki/File:View_of_Kauri_side,_Chenab_Bridge_in_2013_-_(9307817273).jpg"
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "एफिल टावर से भी ऊँचा, ये रेल का पुल आखिर बना कैसे?",
+   "cap": "एफिल टावर से ऊँचा रेल पुल?!",
+   "shot": "p1",
+   "arrows": [
+    [
+     0.5,
+     0.46,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये है जम्मू-कश्मीर का चिनाब पुल। नदी से पूरे तीन सौ उनसठ मीटर ऊपर।",
+   "cap": "चिनाब पुल: नदी से 359 मीटर ऊपर",
+   "shot": "p1",
+   "big": "359 M",
+   "big_y": 0.31,
+   "measure": false
+  },
+  {
+   "id": 3,
+   "spoken": "यानी पेरिस के एफिल टावर से भी पैंतीस मीटर ज़्यादा ऊँचा।",
+   "cap": "एफिल टावर से 35 मीटर ऊँचा!",
+   "shot": "p1",
+   "big": "+35 M",
+   "big_y": 0.31,
+   "burst": true
+  },
+  {
+   "id": 4,
+   "spoken": "नदी के बीच कोई खंभा नहीं, बस एक विशाल स्टील का आर्च।",
+   "cap": "बीच में बस एक स्टील आर्च",
+   "shot": "p1",
+   "arrows": [
+    [
+     0.5,
+     0.52,
+     -90
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "spoken": "ये आर्च चार सौ सड़सठ मीटर लंबा है, एक ही छलांग में पूरी घाटी पार।",
+   "cap": "एक छलांग: 467 मीटर",
+   "shot": "p1",
+   "big": "467 M",
+   "big_y": 0.31
+  },
+  {
+   "id": 6,
+   "spoken": "पर इतनी ऊँचाई पर इसे जोड़ा कैसे? भारतीय रेल में पहली बार, केबल क्रेन से।",
+   "cap": "जवाब: केबल क्रेन!",
+   "shot": "p1L",
+   "arrows": [
+    [
+     0.36,
+     0.36,
+     180
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "spoken": "दोनों किनारों पर ऊँचे टावर, बीच में स्टील के रस्से, और उन पर चलती क्रेन।",
+   "cap": "टावर + रस्से + चलती क्रेन",
+   "shot": "p2",
+   "arrows": [
+    [
+     0.5,
+     0.39,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 8,
+   "spoken": "श्रीनगर की तरफ़ वाला टावर, एक सौ सत्ताईस मीटर ऊँचा था।",
+   "cap": "टावर: 127 मीटर ऊँचा",
+   "shot": "p1L",
+   "big": "127 M",
+   "big_y": 0.62,
+   "arrows": [
+    [
+     0.36,
+     0.4,
+     180
+    ]
+   ]
+  },
+  {
+   "id": 9,
+   "spoken": "पूरे पुल में, अट्ठाईस हज़ार टन से ज़्यादा स्टील लगा है।",
+   "cap": "28,000+ टन स्टील",
+   "shot": "p4",
+   "big": "28,660 T",
+   "big_y": 0.62
+  },
+  {
+   "id": 10,
+   "spoken": "और ये दो सौ छियासठ किलोमीटर प्रति घंटे की आँधी भी झेल सकता है।",
+   "cap": "266 km/h की आँधी भी झेले",
+   "shot": "p1",
+   "big": "266 KM/H",
+   "big_y": 0.31
+  },
+  {
+   "id": 11,
+   "spoken": "ऐसी ही मज़ेदार इंजीनियरिंग के लिए, सब्सक्राइब करो।",
+   "cap": "सब्सक्राइब करो!",
+   "shot": "END"
+  }
+ ],
+ "sources": [
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=1709652",
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=1910926",
+  "https://www.tribuneindia.com/news/j-k/here-are-top-10-beyond-the-track-facts-of-worlds-highest-railway-bridge-on-jks-chenab-river",
+  "https://www.freepressjournal.in/india/chenab-bridge-worlds-highest-railway-arch-unites-kashmir-with-engineering-marvel",
+  "https://en.wikipedia.org/wiki/Chenab_Rail_Bridge"
+ ],
+ "fact_notes": [
+  "359 m above river bed (PIB 1709652; PIB 1910926; Tribune; Wikipedia; FPJ).",
+  "35 m taller than the Eiffel Tower (PIB 1709652; PIB 1910926; Tribune).",
+  "Main arch span 467 m linear, single arch across the Chenab (PIB 1709652; Wikipedia; Tribune; FPJ).",
+  "Arch members erected by overhead cable cranes, first time on Indian Railways (PIB 1709652); two cable cranes on both banks, Kauri and Bakkal ends (PIB 1910926); cable crane system with pylons over 100 m (FPJ).",
+  "Cable crane pylon at Srinagar end 127 m, taller than Qutub Minar 72 m (PIB 1709652); Wikipedia gives pylons 130 m and 100 m.",
+  "Total steel 28,660 MT (PIB 1709652; Wikipedia); FPJ 'over 28,000 metric tonnes'.",
+  "Design wind speed 266 km/h (PIB 1709652; Wikipedia; FPJ); PIB 1910926 rounds to 260.",
+  "Arch closure 5 Apr 2021 (PIB 1709652); opened to rail traffic 6 Jun 2025 (Wikipedia; Commons GODL photos dated 6 Jun 2025)."
+ ]
+}
