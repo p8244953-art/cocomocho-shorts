@@ -25,6 +25,8 @@ POPB = '/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'
 ANTON = '/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf'
 RED = (235, 30, 35); YEL = (255, 214, 0); WHITE = (255, 255, 255); BLACK = (0, 0, 0)
 CHANNEL = os.environ.get('SHORT_CHANNEL', 'cocomocho')
+CTA_WORD = os.environ.get('SHORT_CTA', 'सब्सक्राइब')
+OUT_NAME = os.environ.get('SHORT_OUT', 'short.mp4')
 KOKORO = os.environ.get('KOKORO_DIR', '/home/claude/kokoro')
 VOICE, SPEED = os.environ.get('SHORT_VOICE', 'hm_omega'), float(os.environ.get('SHORT_SPEED', '1.1'))
 def F(p, s): return ImageFont.truetype(p, int(s), layout_engine=ImageFont.Layout.RAQM)
@@ -275,15 +277,21 @@ def end_frame():
         d.polygon([(cx - 40, cy - 330), (cx - 40, cy - 210), (cx + 70, cy - 270)], fill=WHITE)
         sp = fit(CHANNEL, POPB, 150, WHITE, W - 80, 10); im.alpha_composite(Image.fromarray(sp), (cx - sp.shape[1] // 2, cy - 70))
         d = ImageDraw.Draw(im); d.rounded_rectangle([cx - 280, cy + 170, cx + 280, cy + 300], 65, fill=RED)
-        d.text((cx, cy + 235), 'सब्सक्राइब करो', font=F(POPB, 64), fill=WHITE, anchor='mm')
+        d.text((cx, cy + 235), CTA_WORD + ' करो', font=F(POPB, 64), fill=WHITE, anchor='mm')
         return np.array(im.convert('RGB'))
     return sprite('end', mk)
+
+def fit_font_px(text, size, maxw):
+    f = F(POPB, size)
+    while f.getlength(text) > maxw and size > 20:
+        size -= 2; f = F(POPB, size)
+    return f
 
 def cta_sprite():
     im = Image.new('RGBA', (640, 120), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([0, 0, 639, 119], 60, fill=RED)
     d.ellipse([22, 22, 98, 98], fill=WHITE); d.polygon([(50, 40), (50, 80), (82, 60)], fill=RED)
-    d.text((370, 60), CHANNEL + '  •  सब्सक्राइब', font=F(POPB, 44), fill=WHITE, anchor='mm')
+    d.text((370, 60), CHANNEL + '  •  ' + CTA_WORD, font=fit_font_px(CHANNEL + '  •  ' + CTA_WORD, 44, 500), fill=WHITE, anchor='mm')
     return to_np(im)
 
 GRAD = None
@@ -481,6 +489,6 @@ if __name__ == '__main__':
         open(lst, 'w').write("file 'part_%05d.mp4'\nfile 'part_%05d.mp4'\n" % (0, half))
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', os.path.join(OUT, 'soundtrack.wav'),
                         '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '192k',
-                        '-ar', '48000', '-movflags', '+faststart', '-shortest', os.path.join(PROJ, 'short.mp4')], check=True)
+                        '-ar', '48000', '-movflags', '+faststart', '-shortest', os.path.join(PROJ, OUT_NAME)], check=True)
         open(os.path.join(PROJ, 'credits.txt'), 'w').write(credits_text())
-        print('built', os.path.join(PROJ, 'short.mp4'), '%.1fs' % TOTAL)
+        print('built', os.path.join(PROJ, OUT_NAME), '%.1fs' % TOTAL)
