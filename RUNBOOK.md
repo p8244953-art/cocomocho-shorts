@@ -1,4 +1,4 @@
-# cocomocho Shorts: one run = one Short, made and uploaded to YouTube (cocomocho) and Instagram (@eng_fact_)
+# cocomocho Shorts: one run = one Short, made and uploaded to YouTube (cocomocho), Instagram (@eng_fact_) and the Facebook Page engfact
 
 Every scheduled run follows this file exactly. One run makes ONE Short and uploads it to the
 cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
@@ -107,6 +107,11 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
      hashtags (#engineering #engineeringfacts #hindifacts #reels #indianrailways ... topic-specific ones).
    - Then run `new_media` (read) with the same instagramPageId and check the newest item's `username` is `eng_fact_`
      and note its `permalink`. If the post failed, log the error; the YouTube upload still counts.
-10. **Log.** Append to `log.json`: date, time, topic, title, Shorts link `https://www.youtube.com/shorts/<video_id>` (not watch?v=), Instagram permalink (or the Instagram error), sources. Commit, push.
+9c. **Facebook Page video (same file as Instagram).** After the Instagram post:
+   - Post `reel_ig.mp4` (its raw.githubusercontent.com link) with the Zapier tool `facebook_pages_create_page_video`
+     (selected_api FacebookV2CLIAPI): `page` = **1522858324241633** (the "engfact" Page, the only Page Zapier can see;
+     never any other Page), `title` = the Hindi hook, `description` = the same text as the Instagram caption.
+   - If it fails, log the error; YouTube and Instagram still count.
+10. **Log.** Append to `log.json`: date, time, topic, title, Shorts link `https://www.youtube.com/shorts/<video_id>` (not watch?v=), Instagram permalink (or the Instagram error), Facebook post id (or the Facebook error), sources. Commit, push.
 11. **Report** in one short message: title, the /shorts/ link, and anything skipped. The file must stay 1080x1920 and under 3 minutes, or YouTube will not treat it as a Short. If any step fails
     (research thin, no free photos, upload error), do not upload a weaker video: log the failure and stop.
