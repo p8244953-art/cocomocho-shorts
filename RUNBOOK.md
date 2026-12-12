@@ -14,7 +14,11 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
 - Voice: ElevenLabs **Samay - Clear Social Media Explainer** (voice_id `SgjhfihPlST9xrf1Z8gG`, model `eleven_v4`),
   the owner's paid Starter plan (commercial use allowed). Fallback when credits are short: Kokoro `hm_omega`
   (Apache-2.0). Never use any other voice, and never a non-commercial one.
-- Length: 35 to 55 seconds, 9 to 12 lines, each line 6 to 16 words.
+- Length: 25 to 38 seconds, 6 to 8 lines, each line 5 to 13 words. Short Shorts get watched to the end and replayed,
+  which is what the Shorts feed rewards. Cut every line that does not move the story.
+- NO separate end card. The last line is the payoff on a clip, said in a way that leads back into the first line
+  (a loop: e.g. the first line asks "...कैसे?", the last line ends "...और इसी वजह से ये...") so viewers rewatch.
+  The engine shows a small "cocomocho • सब्सक्राइब" sticker over the last line by itself. Do not add an END shot.
 
 ## Hook rules for virality
 
@@ -22,7 +26,8 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
   striking photo and an arrow already on screen.
 - Hook text 3 to 6 words, ends with ?!
 - A big number appears within the first 10 seconds.
-- No intro, no "नमस्ते दोस्तों". End on the payoff, then one-line subscribe.
+- No intro, no "नमस्ते दोस्तों", no spoken "subscribe". End on the payoff.
+- The caption under line 1 must NOT repeat the hook text on top: put the most surprising fact or number there.
 
 ## Steps
 
@@ -48,7 +53,8 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
    - `python3 engine/short.py search_video <words>` lists Commons videos with size, length and licence.
      Try 4 to 8 searches (the subject's name, the machine type, the place, in English). Prefer clips of the actual
      subject; a clip of a similar machine or place gets `"representative": true`.
-   - Use 3 to 6 clips, each line's shot a clip where one fits. Licences: public domain, CC0, CC BY, CC BY-SA or
+   - Use 3 to 5 clips, a new clip every 1 to 2 lines (cuts keep eyes on screen); the first clip must be the most
+     striking motion you have (water blast, launch, giant machine moving), already moving in frame 1., each line's shot a clip where one fits. Licences: public domain, CC0, CC BY, CC BY-SA or
      GODL-India only (the tool refuses NC/ND). At least 720p if possible; avoid clips whose subject is a person's face,
      slideshows, clips with burned-in text or watermarks, and news-channel footage.
    - In script.json list them under `clips`: `{"id","commons","start","dur","focus","representative"}`, where
@@ -74,14 +80,16 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
 7. **Build.** `python3 engine/short.py clips runs/...` and `photos runs/...` (if any), then `probe`.
    Read `out/sheet.jpg` and fix anything wrong: arrow not on the subject (arrow x,y are fractions
    of the 9:16 frame; its tip lands there), caption cut off, big number over the subject, wrong photo.
-   Re-probe until right, then `build`. Check `short.mp4` exists and lasts 35 to 58 s (ffprobe).
+   Re-probe until right, then `build`. Check `short.mp4` exists and lasts 25 to 40 s (ffprobe).
    The description's credits come from `credits.txt`, which names the voice used.
 8. **Publish the file.** Commit `runs/<id>/short.mp4`, `script.json`, `credits.txt` and push to the
    public repo. The video URL for Zapier is
    `https://raw.githubusercontent.com/<owner>/<repo>/main/runs/<id>/short.mp4`.
    Check it answers 200 before uploading.
 9. **Upload** with the Zapier tool `youtube_upload_video`:
-   - title: the hook question + " #shorts" (under 90 chars, Hindi, no clickbait lies)
+   - title: what people search, in English words they type, then the Hindi hook, then #shorts, under 90 chars,
+     no clickbait lies. Example: "Rocket Launch Water Secret 🚀 | रॉकेट पर पानी क्यों? #shorts"
+   - description line 1: one sentence with the searchable names (machine, place, project) in English and Hindi
    - description: 2 to 3 Hindi lines about the video, then the photo credits from `credits.txt`
      (CC BY/BY-SA require them), then 3 to 5 hashtags. Log `voice` (ElevenLabs Samay or Kokoro fallback) and credits left
    - tags: 8 to 12 Hindi + English tags

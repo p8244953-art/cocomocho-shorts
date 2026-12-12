@@ -127,7 +127,7 @@ def load_timing():
     LINES = S['lines']; t = 0.25
     for ln in LINES:
         ln['start'] = t; ln['dur'] = VO[str(ln['id'])]; t += ln['dur'] + 0.14
-    TOTAL = t + 1.4; NF = int(TOTAL * FPS)
+    TOTAL = t + (1.4 if LINES[-1].get('shot') == 'END' else 0.35); NF = int(TOTAL * FPS)
 
 # ------------------------------------------------------------ drawing helpers
 def blend(dst, src, x, y, alpha=1.0):
@@ -279,6 +279,13 @@ def end_frame():
         return np.array(im.convert('RGB'))
     return sprite('end', mk)
 
+def cta_sprite():
+    im = Image.new('RGBA', (640, 120), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, 639, 119], 60, fill=RED)
+    d.ellipse([22, 22, 98, 98], fill=WHITE); d.polygon([(50, 40), (50, 80), (82, 60)], fill=RED)
+    d.text((370, 60), CHANNEL + '  •  सब्सक्राइब', font=F(POPB, 44), fill=WHITE, anchor='mm')
+    return to_np(im)
+
 GRAD = None
 def render(t):
     global GRAD
@@ -339,6 +346,10 @@ def render(t):
             s = 0.85 + 0.15 * ease_out(lt / 0.18); cs2 = cv2.resize(cs, (int(cs.shape[1] * s), int(cs.shape[0] * s)))
             blend(fr, cs2, W // 2 - cs2.shape[1] // 2, int(H * 0.73), min(1, lt * 8))
         if (shot in PH and PH[shot].get('file')) or (shot in CL and CL[shot].get('license')): blend(fr, credit_sprite(shot), 20, H - 60)
+    if cur is LINES[-1] and shot != 'END':
+        st = sprite('cta', lambda: cta_sprite())
+        a_ = min(1, lt * 4)
+        blend(fr, st, W // 2 - st.shape[1] // 2, int(H * 0.60), a_)
     fr[H - 10:H, :int(W * min(1, t / TOTAL))] = RED
     return fr
 
