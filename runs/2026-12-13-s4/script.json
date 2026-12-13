@@ -1,0 +1,181 @@
+{
+ "title": "Why Stones on Railway Tracks? 🚆 | पटरी पर नुकीले पत्थर क्यों? #shorts",
+ "hook_text": "पटरी पर पत्थर क्यों?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:WAP4 with train at kochuveli.webm",
+   "start": 0,
+   "dur": 31,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY 4.0",
+   "credit": "4-RAZOR 01",
+   "source": "https://commons.wikimedia.org/wiki/File:WAP4_with_train_at_kochuveli.webm"
+  },
+  {
+   "id": "c2",
+   "commons": "File:Проезд рельсового стыка грузовым поездом v05.webm",
+   "start": 0,
+   "dur": 15,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY-SA 4.0",
+   "credit": "Ural-66",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%BE%D0%B5%D0%B7%D0%B4_%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D1%81%D1%82%D1%8B%D0%BA%D0%B0_%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%B2%D1%8B%D0%BC_%D0%BF%D0%BE%D0%B5%D0%B7%D0%B4%D0%BE%D0%BC_v05.webm",
+   "representative": true
+  },
+  {
+   "id": "c3",
+   "commons": "File:WAP-7 & WAG-5 pulling an Indian freight train at DDJ.webm",
+   "start": 0,
+   "dur": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC0",
+   "credit": "Projjalm",
+   "source": "https://commons.wikimedia.org/wiki/File:WAP-7_%26_WAG-5_pulling_an_Indian_freight_train_at_DDJ.webm"
+  },
+  {
+   "id": "c4",
+   "commons": "File:Remscheid - Garschager Straße - Bettungsreinigung 11 (1) ies.webm",
+   "start": 0,
+   "dur": 78,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY-SA 3.0",
+   "credit": "Frank Vincentz",
+   "source": "https://commons.wikimedia.org/wiki/File:Remscheid_-_Garschager_Stra%C3%9Fe_-_Bettungsreinigung_11_(1)_ies.webm",
+   "representative": true
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "ट्रेन की पटरी के नीचे, ये नुकीले पत्थर क्यों बिछाते हैं?",
+   "cap": "इनका नाम है: बैलास्ट",
+   "shot": "c1",
+   "clip_from": 2.0
+  },
+  {
+   "id": 2,
+   "spoken": "स्लीपर के नीचे, पच्चीस से तीस सेंटीमीटर मोटी पत्थरों की परत होती है।",
+   "cap": "स्लीपर के नीचे मोटी परत",
+   "shot": "c2",
+   "big": "25-30 CM",
+   "big_y": 0.3,
+   "clip_from": 0.0
+  },
+  {
+   "id": 3,
+   "spoken": "ये परत, भारी ट्रेन का पूरा वज़न ज़मीन पर फैला देती है।",
+   "cap": "वज़न ज़मीन पर फैलता है",
+   "shot": "c3",
+   "clip_from": 4.0
+  },
+  {
+   "id": 4,
+   "spoken": "यही पत्थर स्लीपर को जकड़ कर रखते हैं, ताकि पटरी खिसके नहीं।",
+   "cap": "पटरी नहीं खिसकती",
+   "shot": "c2",
+   "clip_from": 5.0
+  },
+  {
+   "id": 5,
+   "spoken": "बारिश का पानी, पत्थरों के बीच से तुरंत बह जाता है।",
+   "cap": "पानी रुकता नहीं",
+   "shot": "c1",
+   "clip_from": 12.0
+  },
+  {
+   "id": 6,
+   "spoken": "और पटरी पर घास और पौधे भी आसानी से नहीं उगते।",
+   "cap": "घास कम उगती है",
+   "shot": "c1",
+   "clip_from": 20.0
+  },
+  {
+   "id": 7,
+   "spoken": "पर पत्थर नुकीले ही क्यों? गोल पत्थर तो ट्रेन गुज़रते ही लुढ़क जाते।",
+   "cap": "गोल पत्थर = लुढ़कते",
+   "shot": "c4",
+   "clip_from": 24.0
+  },
+  {
+   "id": 8,
+   "spoken": "नुकीले किनारे आपस में फँसकर लॉक हो जाते हैं, इसलिए पटरी टिकी रहती है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "नुकीले = आपस में लॉक",
+   "shot": "c2",
+   "clip_from": 0.5
+  }
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "why_viral": "YouTube search (region IN, hi, last 30 days, by views) for 'ट्रेन पटरी पत्थर क्यों' returns 10 recent Hindi Shorts on exactly this question ('पटरी के नीचे नुकीले पत्थर क्यों', '5000 टन की ट्रेन धँसती क्यों नहीं'), so the question is proven and trending. Everyone in India has seen ballast; few know why it is sharp. Own angle: four jobs (spread load, lock sleepers, drainage, no weeds) plus the payoff that sharp stones interlock while round ones roll. Not covered before (previous: TBM tunnel, Pamban, Chenab, rocket deluge, Panama locks, bullet train nose, bulbous bow, aircraft tyre nitrogen).",
+ "description": "Why are sharp stones (track ballast) laid under railway tracks? Indian Railways ballast spreads the train's weight, locks the sleepers, drains rain and stops weeds – ट्रेन की पटरी के नीचे नुकीले पत्थर क्यों बिछाते हैं?",
+ "tags": [
+  "रेलवे ट्रैक",
+  "पटरी पर पत्थर",
+  "बैलास्ट",
+  "ट्रेन की पटरी",
+  "भारतीय रेलवे",
+  "इंजीनियरिंग",
+  "railway track ballast",
+  "why stones on railway tracks",
+  "track ballast",
+  "Indian Railways",
+  "engineering facts",
+  "railway facts"
+ ],
+ "sources": [
+  "https://www.trains.com/?p=39320",
+  "https://www.mentalfloss.com/transportation/trains/why-train-tracks-are-built-on-rocks",
+  "https://www.scienceabc.com/pure-sciences/why-are-there-stones-train-ballast-alongside-railway-tracks",
+  "https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/railway-gk/track-engineering/ballast-types",
+  "https://www.txdot.gov/manuals/rrd/rho/exhibit_a_and_pse_design/track_design-i1005639/ballast-i1005789.html",
+  "https://emsd.gov.hk/railway_city/faq_con12.html",
+  "https://www.brainkart.com/article/Specifications-for-Track-Ballast_4196/"
+ ],
+ "fact_notes": {
+  "25-30 cm ballast layer below sleepers": "sathee (IIT Kanpur, Indian Railways BG cushion 250 mm, 300 mm for >20 t axle); TxDOT manual (9 to 12 inches below the ties)",
+  "spreads the weight to the ground": "trains.com ('It distributes weight'); EMSD Hong Kong ('distribute the load ... to the track bed'); TxDOT",
+  "holds sleepers so track does not shift": "TxDOT ('restrains the movement of crossties'); trains.com ('keeps the ties in place'); EMSD",
+  "drains rainwater": "trains.com, EMSD, TxDOT",
+  "stops weeds/vegetation": "trains.com ('retards the growth of vegetation'); ScienceABC",
+  "sharp stones interlock, round ones roll/slide": "Mental Floss; ScienceABC; sathee ('Round shape -> poor interlocking'); brainkart IS-based spec (angular, cubical)"
+ },
+ "thumb": {
+  "shot": "c1",
+  "t": 4.0,
+  "zoom": 1.2,
+  "center": [
+   0.4,
+   0.55
+  ],
+  "top": "भारतीय रेल",
+  "main": [
+   "पटरी पर नुकीले",
+   "पत्थर क्यों?!"
+  ],
+  "big": "25-30 सेमी मोटी परत!",
+  "big_xy": [
+   0.5,
+   0.66
+  ],
+  "arrows": [
+   [
+    0.45,
+    0.86,
+    100
+   ]
+  ]
+ }
+}
