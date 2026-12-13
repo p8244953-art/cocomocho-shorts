@@ -138,5 +138,6 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
 10. **Log.** Append to `log.json`: date, time, topic, title, Shorts link `https://www.youtube.com/shorts/<video_id>` (not watch?v=), Instagram permalink (or the Instagram error), Facebook post id (or the Facebook error), sources, plus `slot` (1-4) and `ig_media_id` if known. Commit, push.
     Then add this video's row to the owner's Sheet tab "Views Report" as STATS.md describes (links, YT views 0), and set
     this slot's row in tab "Aaj ke Shorts" to Live with the /shorts/ link (or Fail). Views are refreshed by the daily STATS run.
+    In the slot 1 (subah) run only, first reset rows 3-5 of "Aaj ke Shorts" (Dopahar, Shaam, Raat): D = "Aane wala", E = empty, since they still hold yesterday's status.
 11. **Report** in one short message: title, the /shorts/ link, and anything skipped. The file must stay 1080x1920 and under 3 minutes, or YouTube will not treat it as a Short. If any step fails
     (research thin, no free photos, upload error), do not upload a weaker video: log the failure and stop.
