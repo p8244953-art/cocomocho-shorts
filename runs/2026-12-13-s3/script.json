@@ -1,0 +1,181 @@
+{
+ "title": "Airplane Tyre Nitrogen Secret ✈️ | जहाज़ के टायर में हवा क्यों नहीं? #shorts",
+ "hook_text": "टायर में हवा क्यों नहीं?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Landing aircraft - Haneda - 2021 3 31.webm",
+   "start": 0,
+   "dur": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY-SA 4.0",
+   "credit": "Nesnad",
+   "source": "https://commons.wikimedia.org/wiki/File:Landing_aircraft_-_Haneda_-_2021_3_31.webm",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "commons": "File:TREM DE POUSO DO BOEING 777 BIGFOOT.webm",
+   "start": 0,
+   "dur": 421,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY 3.0",
+   "credit": "Aviões e Músicas",
+   "source": "https://commons.wikimedia.org/wiki/File:TREM_DE_POUSO_DO_BOEING_777_BIGFOOT.webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Airplane wheel during landing.webm",
+   "start": 0,
+   "dur": 94,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY-SA 2.0",
+   "credit": "Binary Koala",
+   "source": "https://commons.wikimedia.org/wiki/File:Airplane_wheel_during_landing.webm",
+   "representative": true
+  },
+  {
+   "id": "c4",
+   "commons": "File:Airbus A380 of Emirates landing at Zurich International Airport.webm",
+   "start": 0,
+   "dur": 44,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY-SA 4.0",
+   "credit": "Pechristener",
+   "source": "https://commons.wikimedia.org/wiki/File:Airbus_A380_of_Emirates_landing_at_Zurich_International_Airport.webm",
+   "representative": true
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "हवाई जहाज़ के टायर में, हवा की जगह नाइट्रोजन क्यों भरते हैं?",
+   "cap": "नियम: ऑक्सीजन 5% से कम!",
+   "shot": "c4",
+   "clip_from": 12.0
+  },
+  {
+   "id": 2,
+   "spoken": "इन टायरों में, कार से छह गुना ज़्यादा दबाव होता है।",
+   "cap": "कार 35 PSI, जहाज़ ~200 PSI",
+   "shot": "c2",
+   "clip_from": 33.0,
+   "big": "200 PSI",
+   "big_y": 0.3
+  },
+  {
+   "id": 3,
+   "spoken": "लैंडिंग पर ब्रेक इतने गरम होते हैं, कि टायर अंदर से तपता है।",
+   "cap": "गरम ब्रेक = तपता टायर",
+   "shot": "c3",
+   "clip_from": 57.0
+  },
+  {
+   "id": 4,
+   "spoken": "गर्मी से टायर की अंदरूनी परत, एक गैस छोड़ सकती है।",
+   "cap": "अंदर बनती है गैस",
+   "shot": "c2",
+   "clip_from": 85.0
+  },
+  {
+   "id": 5,
+   "spoken": "हवा की ऑक्सीजन उस गैस से मिले, तो टायर फट सकता है।",
+   "cap": "ऑक्सीजन + गैस = धमाका",
+   "shot": "c1",
+   "clip_from": 6.0
+  },
+  {
+   "id": 6,
+   "spoken": "नाइट्रोजन आग नहीं पकड़ती, और सूखी होती है, तो दबाव नहीं बिगड़ता।",
+   "cap": "न आग, न नमी",
+   "shot": "c2",
+   "clip_from": 366.0
+  },
+  {
+   "id": 7,
+   "spoken": "इसलिए नियम है: बड़े जहाज़ों के टायर में, ऑक्सीजन पाँच प्रतिशत से कम!",
+   "cap": "अमेरिकी FAA का नियम",
+   "shot": "c4",
+   "clip_from": 31.0,
+   "big": "5%",
+   "big_y": 0.3
+  },
+  {
+   "id": 8,
+   "spoken": "यानी हवा नहीं, नाइट्रोजन ही जहाज़ के टायर को बचाती है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "नाइट्रोजन = सुरक्षित टायर",
+   "shot": "c3",
+   "clip_from": 66.0
+  }
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "thumb": {
+  "shot": "c2",
+  "t": 36.0,
+  "zoom": 1.1,
+  "center": [
+   0.55,
+   0.55
+  ],
+  "top": "हवाई जहाज़",
+  "main": [
+   "टायर में हवा",
+   "क्यों नहीं?!"
+  ],
+  "big": "कार से 6 गुना दबाव!",
+  "big_xy": [
+   0.5,
+   0.68
+  ],
+  "arrows": [
+   [
+    0.8,
+    0.55,
+    200
+   ]
+  ]
+ },
+ "description": "Why are airplane tyres filled with nitrogen, not air? Hot brakes, 200 psi tyres and the FAA 5% oxygen rule (14 CFR 25.733) – हवाई जहाज़ के टायर में हवा की जगह नाइट्रोजन क्यों भरते हैं?",
+ "tags": [
+  "हवाई जहाज़",
+  "जहाज़ का टायर",
+  "नाइट्रोजन",
+  "टायर में नाइट्रोजन",
+  "विज्ञान",
+  "इंजीनियरिंग",
+  "aircraft tyre",
+  "airplane tire nitrogen",
+  "why nitrogen in aircraft tires",
+  "aviation facts",
+  "engineering facts",
+  "Boeing 777 landing gear"
+ ],
+ "why_viral": "YouTube search (region IN, hi, last 30 days, by views) is full of 'हवाई जहाज़ के टायर फटते क्यों नहीं / टायर में नाइट्रोजन क्यों' Shorts (10 recent hits for one query), so the question is proven and trending. Everyone has flown or seen planes land; few know why air is not allowed. Own angle: hot brakes + liner gas + oxygen = explosion risk, and the FAA 5% oxygen rule. Not covered before (previous: TBM tunnel, Pamban, Chenab, rocket deluge, Panama locks, bullet train nose, bulbous bow).",
+ "sources": [
+  "https://www.law.cornell.edu/cfr/text/14/25.733",
+  "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_20-97B_CHG_1.pdf",
+  "https://goodyearaviation.com/resources/pdf/aviation-tire-care-2024.pdf",
+  "https://thepointsguy.com/news/all-about-aircraft-tires/"
+ ],
+ "fact_notes": {
+  "tyres ~200 psi, six to seven times a car tyre (35 psi)": "The Points Guy (787 main tyres); Goodyear tire care manual worked example 'cold tire specification = 200 psi'",
+  "brakes heat the tyre on landing": "The Points Guy (hot brakes, thermal relief plugs); Goodyear (tyre temps >200F above ambient)",
+  "liner can give off volatile gas when heated; oxygen + volatile gas = explosive reaction": "14 CFR 25.733(e) ('tire liner material will not produce a volatile gas when heated'); FAA AC 20-97B para 5d ('potential explosive chemical reactions in tires caused by the mixture of atmospheric oxygen and volatile gases')",
+  "nitrogen does not sustain combustion": "Goodyear aviation tire care manual",
+  "air has moisture that vaporizes when hot, changing pressure": "The Points Guy",
+  "rule: dry nitrogen/inert gas, max 5% oxygen, airplanes >75,000 lb, braked wheels": "14 CFR 25.733(e); FAA AC 20-97B CHG 1"
+ }
+}
