@@ -1,0 +1,204 @@
+{
+ "title": "Ship Bulbous Bow Secret 🚢 | जहाज़ के आगे ये गोला क्यों? #shorts",
+ "hook_text": "पानी के नीचे ये गोला क्यों?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Launch of NUSHIP Stalwart at Ferrol Shipyard in Spain.webm",
+   "start": 0,
+   "dur": 71,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY 3.0",
+   "credit": "Royal Australian Navy",
+   "source": "https://commons.wikimedia.org/wiki/File:Launch_of_NUSHIP_Stalwart_at_Ferrol_Shipyard_in_Spain.webm",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "commons": "File:Vague d'étrave lors d'une tempête à bord du Tethys II (Ifremer 00749-86105).webm",
+   "start": 0,
+   "dur": 120,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY 4.0",
+   "credit": "Olivier Dugornay (Ifremer)",
+   "source": "https://commons.wikimedia.org/wiki/File:Vague_d%27%C3%A9trave_lors_d%27une_temp%C3%AAte_%C3%A0_bord_du_Tethys_II_(Ifremer_00749-86105).webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Cargo ship Telmo departs the Port of Cork, Ireland.webm",
+   "start": 0,
+   "dur": 221,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY 3.0",
+   "credit": "FILMING CORK",
+   "source": "https://commons.wikimedia.org/wiki/File:Cargo_ship_Telmo_departs_the_Port_of_Cork,_Ireland.webm",
+   "representative": true
+  },
+  {
+   "id": "c4",
+   "commons": "File:Effet bulbe etrave.ogv",
+   "start": 0,
+   "dur": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC0",
+   "credit": "Goélette Cardabela",
+   "source": "https://commons.wikimedia.org/wiki/File:Effet_bulbe_etrave.ogv"
+  }
+ ],
+ "photos": [
+  {
+   "id": "p1",
+   "commons": "File:Bulbous bow container feeder.jpg",
+   "focus": [
+    0.27,
+    0.5
+   ],
+   "file": "photos/p1.jpg",
+   "license": "CC BY-SA 4.0",
+   "credit": "Niels Johannes",
+   "source": "https://commons.wikimedia.org/wiki/File:Bulbous_bow_container_feeder.jpg"
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "बड़े जहाज़ों के आगे, पानी के नीचे ये गोला क्यों होता है?",
+   "cap": "इससे बचता है 15% तक ईंधन!",
+   "shot": "p1",
+   "arrows": [
+    [
+     0.42,
+     0.52,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "चलते जहाज़ की नोक, पानी में एक भारी लहर बनाती है।",
+   "cap": "इसे कहते हैं बो वेव",
+   "shot": "c2",
+   "clip_from": 30.0
+  },
+  {
+   "id": 3,
+   "spoken": "इस लहर को धकेलने में, इंजन का ढेर सारा ईंधन जलता है।",
+   "cap": "लहर = बर्बाद ताक़त",
+   "shot": "c3",
+   "clip_from": 95.0
+  },
+  {
+   "id": 4,
+   "spoken": "ये गोला पानी के नीचे, अपनी अलग लहर बनाता है।",
+   "cap": "गोले की अपनी लहर",
+   "shot": "c4",
+   "clip_from": 0.5
+  },
+  {
+   "id": 5,
+   "spoken": "उसका गड्ढा, नोक की लहर से मिलकर उसे काट देता है।",
+   "cap": "लहर + गड्ढा = शांत पानी",
+   "shot": "c4",
+   "clip_from": 7.0
+  },
+  {
+   "id": 6,
+   "spoken": "इससे बड़े जहाज़ों का, बारह से पंद्रह प्रतिशत ईंधन बचता है।",
+   "cap": "12 से 15% कम ईंधन",
+   "shot": "c3",
+   "clip_from": 185.0,
+   "big": "15%",
+   "big_y": 0.3
+  },
+  {
+   "id": 7,
+   "spoken": "ये आइडिया पहली बार, उन्नीस सौ दस के एक अमेरिकी जहाज़ में आया।",
+   "cap": "डिज़ाइनर: डेविड टेलर",
+   "shot": "c1",
+   "clip_from": 33.0,
+   "big": "1910",
+   "big_y": 0.3
+  },
+  {
+   "id": 8,
+   "spoken": "यानी ये गोला, लहर से ही लहर को काटता है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "गोला = लहर का कटर",
+   "shot": "p1",
+   "arrows": [
+    [
+     0.42,
+     0.52,
+     90
+    ]
+   ]
+  }
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "thumb": {
+  "shot": "p1",
+  "t": 0,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "बल्बस बो",
+  "main": [
+   "जहाज़ के आगे",
+   "ये गोला क्यों?!"
+  ],
+  "big": "15% तक ईंधन बचत!",
+  "big_xy": [
+   0.5,
+   0.66
+  ],
+  "arrows": [
+   [
+    0.27,
+    0.55,
+    180
+   ]
+  ]
+ },
+ "description": "Why do big ships have a bulbous bow (a ball under the bow)? Wave cancellation, 12-15% fuel saving, David W. Taylor 1910 – जहाज़ के आगे पानी के नीचे गोला क्यों होता है?",
+ "tags": [
+  "जहाज़",
+  "बल्बस बो",
+  "जहाज़ का गोला",
+  "इंजीनियरिंग",
+  "विज्ञान",
+  "bulbous bow",
+  "ship bulb",
+  "ship design",
+  "naval architecture",
+  "cargo ship",
+  "engineering facts",
+  "ship facts"
+ ],
+ "why_viral": "YouTube search (region IN, hi, last 30 days, by views) for ship Shorts is full of 'जहाज़ ... क्यों?' mysteries (why ships don't capsize, why they don't rust, anchor) and 'Why Ships Have a Bulb Under Their Nose' is among the top results, so the question is proven. Everyone has seen the red ball at a ship's bow in photos, few know why. Own angle: wave-cancels-wave + 12-15% fuel number + 1910 origin. Not covered before (previous: TBM tunnel, Pamban, Chenab, rocket deluge, Panama locks, bullet train nose).",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bulbous_bow",
+  "https://engines.egr.uh.edu/episode/2715",
+  "https://www.marineinsight.com/naval-architecture/why-do-ships-have-bulbous-bow/",
+  "https://news.engin.umich.edu/2017/03/ship-shape-the-design-that-shook-the-world/",
+  "https://boattest.com/article/tech-talk-bulbous-bows.md"
+ ],
+ "fact_notes": {
+  "bulb makes its own wave whose trough cancels the bow wave crest": "Wikipedia; UH Engines ep 2715; Marine Insight (destructive interference); Boattest",
+  "12-15% better fuel efficiency on large ships": "Wikipedia ('twelve to fifteen percent better fuel efficiency'); UH ('fuel savings of about fifteen percent')",
+  "concept credited to David W. Taylor, USS Delaware, entered service 1910": "Wikipedia; Marine Insight (UH says 1909 for the ship)",
+  "bow wave costs engine energy": "UH ('A smaller wave means less energy lost to the water'); Michigan"
+ }
+}
