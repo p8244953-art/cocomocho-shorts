@@ -156,5 +156,30 @@
    "https://goodyearaviation.com/resources/pdf/aviation-tire-care-2024.pdf",
    "https://thepointsguy.com/news/all-about-aircraft-tires/"
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "time_ist": "23:20",
+  "run": "2026-12-13-s4",
+  "slot": 4,
+  "topic": "Why sharp stones (track ballast) under railway tracks: 25-30 cm layer under sleepers, spreads load, locks sleepers, drains rain, slows weeds; angular stones interlock, round ones roll",
+  "title": "Why Stones on Railway Tracks? 🚆 | पटरी पर नुकीले पत्थर क्यों? #shorts",
+  "length_s": 37.8,
+  "visuals": "4 Wikimedia Commons video clips (CC BY 4.0, CC BY-SA 4.0, CC0, CC BY-SA 3.0), no photos",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 256 credits (~28,000 left); take was 39.9 s so lines were sped up 10% (atempo 1.10) to fit 38 s",
+  "youtube": "https://www.youtube.com/shorts/x5H5PHJiS38",
+  "youtube_thumbnail": "custom thumb.jpg set",
+  "instagram": "https://www.instagram.com/reel/Dg5cbgiBPwL/ (first try 'still processing', not posted after 2.5 min; second try posted; one Reel only)",
+  "ig_media_id": "18138119278665191",
+  "facebook": "engfact Page video 1651328442670066",
+  "sources": [
+   "https://www.trains.com/?p=39320",
+   "https://www.mentalfloss.com/transportation/trains/why-train-tracks-are-built-on-rocks",
+   "https://www.scienceabc.com/pure-sciences/why-are-there-stones-train-ballast-alongside-railway-tracks",
+   "https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/railway-gk/track-engineering/ballast-types",
+   "https://www.txdot.gov/manuals/rrd/rho/exhibit_a_and_pse_design/track_design-i1005639/ballast-i1005789.html",
+   "https://emsd.gov.hk/railway_city/faq_con12.html",
+   "https://www.brainkart.com/article/Specifications-for-Track-Ballast_4196/"
+  ]
  }
 ]
