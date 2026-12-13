@@ -1,0 +1,192 @@
+{
+ "title": "Bullet Train Long Nose Secret 🚄 | बुलेट ट्रेन की नाक लंबी क्यों? #shorts",
+ "hook_text": "नाक इतनी लंबी क्यों?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:⁴ᴷ【東北・山形新幹線】 福島駅 2020-2-21 【高速通過！連結！】.webm",
+   "start": 0,
+   "dur": 60,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY 3.0",
+   "credit": "@tamaina",
+   "source": "https://commons.wikimedia.org/wiki/File:%E2%81%B4%E1%B4%B7%E3%80%90%E6%9D%B1%E5%8C%97%E3%83%BB%E5%B1%B1%E5%BD%A2%E6%96%B0%E5%B9%B9%E7%B7%9A%E3%80%91_%E7%A6%8F%E5%B3%B6%E9%A7%85_2020-2-21_%E3%80%90%E9%AB%98%E9%80%9F%E9%80%9A%E9%81%8E%EF%BC%81%E9%80%A3%E7%B5%90%EF%BC%81%E3%80%91.webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:ICE3 Schellenberg.ogv",
+   "start": 0,
+   "dur": 31,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY-SA 2.5",
+   "credit": "Sebastian Terfloth User:Sese_Ingolstadt",
+   "source": "https://commons.wikimedia.org/wiki/File:ICE3_Schellenberg.ogv",
+   "representative": true
+  },
+  {
+   "id": "c4",
+   "commons": "File:Kingfisher catching fish, eating, defecating and flying in Kõrvemaa, Estonia (October 2022).webm",
+   "start": 0,
+   "dur": 56,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY-SA 4.0",
+   "credit": "Sillerkiil",
+   "source": "https://commons.wikimedia.org/wiki/File:Kingfisher_catching_fish,_eating,_defecating_and_flying_in_K%C3%B5rvemaa,_Estonia_(October_2022).webm"
+  },
+  {
+   "id": "c6",
+   "commons": "File:Shinkansen und Tunnelknall.webm",
+   "start": 0,
+   "dur": 96,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY 4.0",
+   "credit": "ZDF/Terra X/Björn Raddatz/Anna Krämer/Maximilian Heß",
+   "source": "https://commons.wikimedia.org/wiki/File:Shinkansen_und_Tunnelknall.webm",
+   "representative": true
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "बुलेट ट्रेन की नाक, इतनी लंबी क्यों होती है?",
+   "cap": "ये स्टाइल नहीं, मजबूरी थी!",
+   "shot": "c1",
+   "clip_from": 17.3
+  },
+  {
+   "id": 2,
+   "spoken": "जापान में बुलेट ट्रेन को, तीन सौ की रफ़्तार से दौड़ाना था।",
+   "cap": "लक्ष्य: 300 km/h",
+   "shot": "c1",
+   "clip_from": 4.0,
+   "big": "300 KM/H",
+   "big_y": 0.3
+  },
+  {
+   "id": 3,
+   "spoken": "पर सुरंग में घुसते ही, ट्रेन पिस्टन की तरह हवा दबा देती।",
+   "cap": "ट्रेन = पिस्टन, सुरंग = सिलेंडर",
+   "shot": "c6",
+   "clip_from": 19.5
+  },
+  {
+   "id": 4,
+   "spoken": "और सुरंग के दूसरे सिरे पर, बम जैसा धमाका होता!",
+   "cap": "इसे कहते हैं टनल बूम",
+   "shot": "c3",
+   "clip_from": 8.0,
+   "big": "BOOM!",
+   "big_y": 0.3,
+   "burst": true
+  },
+  {
+   "id": 5,
+   "spoken": "ये धमाका चार सौ मीटर दूर, घरों तक सुनाई देता था।",
+   "cap": "400 मीटर दूर तक आवाज़",
+   "shot": "c6",
+   "clip_from": 74.5,
+   "big": "400 M",
+   "big_y": 0.3
+  },
+  {
+   "id": 6,
+   "spoken": "तब इंजीनियर एजी नकात्सु ने, किंगफ़िशर पक्षी की चोंच देखी।",
+   "cap": "इंजीनियर एजी नकात्सु का आइडिया",
+   "shot": "c4",
+   "clip_from": 0.5,
+   "arrows": [
+    [
+     0.44,
+     0.6,
+     60
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "spoken": "ये पक्षी हवा से पानी में, बिना छींटे के गोता लगाता है।",
+   "cap": "पानी, हवा से 800 गुना घना",
+   "shot": "c4",
+   "clip_from": 44.5
+  },
+  {
+   "id": 8,
+   "spoken": "इसीलिए नाक बनी चोंच जैसी लंबी, और धमाका काबू में! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "चोंच जैसी नाक = शांत सुरंग",
+   "shot": "c1",
+   "clip_from": 17.3
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 18.05,
+  "zoom": 1.25,
+  "center": [
+   0.45,
+   0.68
+  ],
+  "top": "जापान बुलेट ट्रेन",
+  "main": [
+   "इतनी लंबी",
+   "नाक क्यों?!"
+  ],
+  "big": "400 मीटर तक धमाका!",
+  "big_xy": [
+   0.5,
+   0.66
+  ],
+  "arrows": [
+   [
+    0.28,
+    0.54,
+    0
+   ]
+  ]
+ },
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "why_viral": "YouTube search (region IN, hi, last 30 days, by views) for train/engineering Shorts is dominated by 'Train ... kyon?' mysteries (FACT RADAR-style 25,000V wire, rail gap, wheel shape) and a 'Bullet Train की नाक इतनी लंबी क्यों होती है?' Short is among the top train results, so the question is proven. India's Mumbai-Ahmedabad bullet train keeps the topic in the news. Own angle: tunnel boom heard 400 m away + kingfisher-beak fix by engineer Eiji Nakatsu (surprise payoff). Real Shinkansen E5 footage + kingfisher clip from Commons. Not covered before (previous: TBM tunnel, Pamban, Chenab, rocket deluge, Panama locks).",
+ "description": "Why do Japan's Shinkansen bullet trains have such long noses? Tunnel boom, kingfisher beak and Eiji Nakatsu – बुलेट ट्रेन की नाक लंबी क्यों होती है?",
+ "tags": [
+  "बुलेट ट्रेन",
+  "बुलेट ट्रेन की नाक",
+  "जापान",
+  "इंजीनियरिंग",
+  "विज्ञान",
+  "bullet train",
+  "Shinkansen",
+  "bullet train nose",
+  "tunnel boom",
+  "kingfisher bullet train",
+  "biomimicry",
+  "engineering facts"
+ ],
+ "sources": [
+  "https://trellis.net/article/how-one-engineers-birdwatching-made-japans-bullet-train-better",
+  "https://www.jreast.co.jp/e/environment/pdf_2010/p38.pdf",
+  "https://scribe.usc.edu/how-a-bird-revolutionized-japans-bullet-train-design",
+  "https://earthsky.org/earth/sunni-robertson-on-how-a-kingfisher-inspired-a-bullet-train/",
+  "https://www.jrpass.com/blog/why-do-shinkansen-have-such-long-noses-the-design-story",
+  "https://www.railwaygazette.com/news/2009/06/26/jr-east-unveils-series-e5-trainset/"
+ ],
+ "fact_notes": {
+  "tunnel boom = compressed air forced out at tunnel exit, piston effect": "JR East 2010 report p38 ('explosive sound caused by compressed air being forced out of a tunnel when a Shinkansen train enters it at a high speed'); Trellis ('Like a piston in a cylinder'); JRPass",
+  "heard 400 m away": "Trellis ('heard by residents 400 meters away'); USC Scribe; JRPass",
+  "500 series target/run 300 km/h": "Trellis ('able to run at 300km/h at its maximum'); EarthSky ('300 kilometers an hour')",
+  "Eiji Nakatsu, kingfisher beak inspired nose": "Trellis; USC Scribe; JRPass; EarthSky (kingfisher)",
+  "water ~800x denser than air, kingfisher dives with little splash": "Trellis ('800 times denser'); USC ('splash-free diving beak')",
+  "boom brought under control / met noise rules": "USC ('met all residential noise regulations'); Railway Gazette (E5 long nose 'to minimise noise and micro-pressure waves')"
+ }
+}
