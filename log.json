@@ -227,5 +227,27 @@
    "https://heritage.lrfoundation.org.uk/what-is-the-plimsoll-line"
   ],
   "note": "Earlier draft runs/2026-12-14-s2 (train wheels conical, 1:20 taper) was built and voiced (ElevenLabs 239 credits) but NOT uploaded: the RUNBOOK saturation rule added today found 10+ Hindi Shorts on that question. Also rejected as saturated: OHE zig-zag wire, bridge expansion gaps, escalator steps, RAPP-8 criticality. Plimsoll question had ~4 Hindi Shorts."
+ },
+ {
+  "date": "2026-12-14",
+  "time_ist": "16:05",
+  "run": "2026-12-14-s3",
+  "slot": 3,
+  "topic": "Why sparks fly under a rocket's engines before launch: hydrogen burn-off igniters (NASA SLS has 12, fire ~10 s before liftoff) burn leftover hydrogen that collects at the aft during engine start, before it can mix with air and cause a blast that could damage rocket and pad",
+  "title": "Rocket Launch Sparks Explained 🚀 | रॉकेट के नीचे चिंगारियाँ क्यों? #shorts",
+  "length_s": 35.0,
+  "visuals": "4 segments of one NASA public-domain Commons video (Artemis I Isolated Launch Views: engine sparklers, core-stage view, mobile launcher ignition, wide liftoff) + 2 INFO graphics (counter, steps)",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 223 credits (~27,035 left)",
+  "youtube": "https://www.youtube.com/shorts/37oLoFJ1zn0",
+  "youtube_thumbnail": "custom thumb.jpg set",
+  "instagram": "https://www.instagram.com/reel/Dg7PUvMBchp/ (first try 'still processing', not posted after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "17919994050516543",
+  "facebook": "engfact Page video 1537839665069389",
+  "sources": [
+   "https://www.nasa.gov/technology/space-travel-tech/nasas-flair-for-flare-engineers-test-hydrogen-burn-off-igniters-for-space-launch-system",
+   "https://www.nasaspaceflight.com/2015/06/heritage-hardware-hydrogen-burn-off-system-sls/",
+   "https://www.planetary.org/articles/20141126-ula-burning-questions"
+  ],
+  "note": "Saturation check: only 1 Hindi Short asks this question. Rejected: colored balls on power lines (17+ Hindi Shorts), Stockbridge dampers (no usable free video)."
  }
 ]
