@@ -244,7 +244,7 @@ def rep_sprite():
 
 def credit_sprite(pid):
     def mk():
-        p = PH.get(pid) or CL[pid]; s = ('Video' if pid in CL else 'Photo') + ': %s / %s' % ((p.get('credit') or '?')[:48], p.get('license') or '')
+        p = PH.get(pid) or CL[pid]; s = ('Video' if pid in CL else 'Photo') + ': %s / %s' % ((p.get('credit_latin') or p.get('credit') or '?')[:48], p.get('license') or '')
         f = F(POPB, 22); w = int(f.getlength(s)) + 24
         im = Image.new('RGBA', (w, 36), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
         d.rounded_rectangle([0, 0, w - 1, 35], 10, fill=(0, 0, 0, 120)); d.text((12, 18), s, font=f, fill=(220, 220, 220), anchor='lm')

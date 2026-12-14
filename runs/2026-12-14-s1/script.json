@@ -1,0 +1,172 @@
+{
+ "title": "Why Concrete Mixer Drum Keeps Rotating? 🚛 | मिक्सर का ड्रम क्यों घूमता है? #shorts",
+ "hook_text": "ड्रम घूमता क्यों रहता है?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Cement mixer truck rotating and mixing.webm",
+   "start": 0,
+   "dur": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY 4.0",
+   "credit": "驭龙飞车手",
+   "source": "https://commons.wikimedia.org/wiki/File:Cement_mixer_truck_rotating_and_mixing.webm",
+   "credit_latin": "Yulong Feicheshou (Commons)"
+  },
+  {
+   "id": "c2",
+   "commons": "File:Cement mixer truck in Bangalore (2025).webm",
+   "start": 0,
+   "dur": 31,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY-SA 4.0",
+   "credit": "Gpkp",
+   "source": "https://commons.wikimedia.org/wiki/File:Cement_mixer_truck_in_Bangalore_(2025).webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Concrete mixer truck - Tokyo - 292692.webm",
+   "start": 0,
+   "dur": 23,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY-SA 4.0",
+   "credit": "Nesnad",
+   "source": "https://commons.wikimedia.org/wiki/File:Concrete_mixer_truck_-_Tokyo_-_292692.webm"
+  },
+  {
+   "id": "c5",
+   "commons": "File:Bétonneuse à l'EPHAD Les Mimosas (Saint-Maurice-de-Beynost, Ain, France) - mars 2018.webm",
+   "start": 0,
+   "dur": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC0",
+   "credit": "Benoît Prieur",
+   "source": "https://commons.wikimedia.org/wiki/File:B%C3%A9tonneuse_%C3%A0_l%27EPHAD_Les_Mimosas_(Saint-Maurice-de-Beynost,_Ain,_France)_-_mars_2018.webm"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "सीमेंट मिक्सर ट्रक का ड्रम, हर वक़्त घूमता क्यों रहता है?",
+   "cap": "रुका तो अंदर ही जम जाएगा!",
+   "shot": "c1",
+   "clip_from": 0.0
+  },
+  {
+   "id": 2,
+   "spoken": "क्योंकि अंदर गीला कंक्रीट है, जो ट्रक में भरते ही जमना शुरू कर देता है।",
+   "cap": "भरते ही जमना शुरू",
+   "shot": "c2",
+   "clip_from": 2.0
+  },
+  {
+   "id": 3,
+   "spoken": "रास्ते में ड्रम धीरे घूमता है, मिनट में सिर्फ़ दो से चार चक्कर।",
+   "cap": "धीमे चक्कर, मसाला गीला",
+   "shot": "c3",
+   "big": "2-4 RPM",
+   "big_y": 0.3,
+   "clip_from": 1.0
+  },
+  {
+   "id": 4,
+   "spoken": "इससे गिट्टी नीचे नहीं बैठती, और पूरा मसाला एक जैसा बना रहता है।",
+   "cap": "गिट्टी नीचे नहीं बैठती",
+   "shot": "c1",
+   "clip_from": 7.0
+  },
+  {
+   "id": 5,
+   "spoken": "पर ये भी हमेशा नहीं चलता: नब्बे मिनट या तीन सौ चक्कर के अंदर कंक्रीट डालना होता है।",
+   "cap": "90 मिनट या 300 चक्कर",
+   "shot": "c3",
+   "big": "90 MIN",
+   "big_y": 0.3,
+   "clip_from": 12.0
+  },
+  {
+   "id": 6,
+   "spoken": "ड्रम के अंदर, पेंच जैसी घुमावदार पत्ती लगी होती है।",
+   "cap": "अंदर स्पाइरल ब्लेड",
+   "shot": "c2",
+   "clip_from": 14.0
+  },
+  {
+   "id": 7,
+   "spoken": "एक तरफ़ घूमे तो कंक्रीट अंदर जाता है, उल्टा घूमे तो बाहर निकल आता है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "उल्टा घूमा = कंक्रीट बाहर",
+   "shot": "c5",
+   "clip_from": 0.0
+  }
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "why_viral": "YouTube search (region IN, hi, last 90 days, by views) for 'सीमेंट मिक्सर ट्रक घूमता क्यों है' returns 10 recent Shorts on exactly this question (e.g. 'मिक्सर ट्रक का ड्रम क्यों घूमता रहता है? 14 टन कंक्रीट', 'कंक्रीट मिक्सर ट्रक का ड्रम लगातार क्यों घूमता रहता है?'), so it is a proven, trending question. Everyone in India sees these trucks on every road; few know why. Own angle: slow 2-4 rpm agitation, the 90-minute / 300-revolution rule, and the payoff that the spiral blade pushes concrete in one way and out the other way. Not covered before.",
+ "description": "Why does a concrete mixer truck (transit mixer) drum keep rotating? Wet ready-mix concrete starts setting in the truck, so the drum turns slowly to keep it mixed, must be poured within 90 minutes or 300 revolutions, and reverses to push concrete out – सीमेंट मिक्सर ट्रक का ड्रम हर वक़्त घूमता क्यों रहता है?",
+ "tags": [
+  "सीमेंट मिक्सर",
+  "मिक्सर ट्रक",
+  "कंक्रीट",
+  "ड्रम क्यों घूमता है",
+  "इंजीनियरिंग",
+  "concrete mixer truck",
+  "why mixer drum rotates",
+  "transit mixer",
+  "ready mix concrete",
+  "engineering facts",
+  "construction facts",
+  "hindi facts"
+ ],
+ "sources": [
+  "https://cdn.standards.iteh.ai/samples/26992/5a1626ea2a9b4c06b1e1e1bf8b50022c/ASTM-C94-C94M-03.pdf",
+  "https://concrete.org/frequentlyaskedquestions.aspx?faqid=770",
+  "https://pavementinteractive.org/reference-desk/construction/transportation/pcc-truck-mixer/",
+  "https://en.wikipedia.org/wiki/Concrete_mixer",
+  "https://www.slashgear.com/1768496/cement-truck-reason-why-spin-continously-explained"
+ ],
+ "fact_notes": {
+  "concrete starts setting in the truck; drum turns to keep it fluid": "Wikipedia ('the concrete begins to set as soon as it is in the truck'; 'maintains the material's liquid state through agitation'); SlashGear ('brief window of time before all of the cement and water sets within the drum')",
+  "agitating speed 2-4 rpm": "ACI FAQ 770 ('Agitating speed during travel ... in the range of 2 to 4 rpm'); Pavement Interactive ('about 2 rpm')",
+  "keeps mix uniform, stops settling": "ACI ('prevent settlement'); Pavement Interactive ('maintain its homogeneity and prevent slump loss')",
+  "90 minutes or 300 revolutions": "ASTM C94 sec 11.7 ('within 1 1/2 h, or before the drum has revolved 300 revolutions, whichever comes first'); Pavement Interactive ('typically around 300'); Wikipedia ('within 90 minutes after loading')",
+  "spiral blade; one direction in, reverse out": "Wikipedia (spiral blade, Archimedes screw, charging vs discharging); Pavement Interactive (helical blades, mixing vs discharge direction)"
+ },
+ "thumb": {
+  "shot": "c1",
+  "t": 3.0,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "मिक्सर ट्रक",
+  "main": [
+   "ये ड्रम हर वक़्त",
+   "घूमता क्यों है?!"
+  ],
+  "big": "90 मिनट की रेस!",
+  "big_xy": [
+   0.5,
+   0.68
+  ],
+  "arrows": [
+   [
+    0.72,
+    0.56,
+    180
+   ]
+  ]
+ }
+}
