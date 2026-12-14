@@ -181,5 +181,28 @@
    "https://emsd.gov.hk/railway_city/faq_con12.html",
    "https://www.brainkart.com/article/Specifications-for-Track-Ballast_4196/"
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "time_ist": "08:00",
+  "run": "2026-12-14-s1",
+  "slot": 1,
+  "topic": "Why a concrete mixer truck drum keeps rotating: wet concrete starts setting in the truck, slow 2-4 rpm agitation keeps it mixed, pour within 90 min / 300 revolutions (ASTM C94), spiral blade pushes concrete in one way and out when reversed",
+  "title": "Why Concrete Mixer Drum Keeps Rotating? 🚛 | मिक्सर का ड्रम क्यों घूमता है? #shorts",
+  "length_s": 36.7,
+  "visuals": "4 Wikimedia Commons video clips (CC BY 4.0, CC BY-SA 4.0 x2, CC0), no photos",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 250 credits (~27,700 left); take was 37.7 s so lines sped up 7% (atempo 1.07)",
+  "youtube": "https://www.youtube.com/shorts/1zv6AeyQRL0",
+  "youtube_thumbnail": "custom thumb.jpg set",
+  "instagram": "https://www.instagram.com/reel/Dg6YGK5IB1P/ (first try 'still processing', not posted after 2 min; second try posted; one Reel only)",
+  "ig_media_id": "17883229491563539",
+  "facebook": "engfact Page video 1669803271360585",
+  "sources": [
+   "https://cdn.standards.iteh.ai/samples/26992/5a1626ea2a9b4c06b1e1e1bf8b50022c/ASTM-C94-C94M-03.pdf",
+   "https://concrete.org/frequentlyaskedquestions.aspx?faqid=770",
+   "https://pavementinteractive.org/reference-desk/construction/transportation/pcc-truck-mixer/",
+   "https://en.wikipedia.org/wiki/Concrete_mixer",
+   "https://www.slashgear.com/1768496/cement-truck-reason-why-spin-continously-explained"
+  ]
  }
 ]
