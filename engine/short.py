@@ -11,7 +11,8 @@ script.json:
  "photos": [{"id": "p1", "commons": "File:....jpg", "focus": [0.5, 0.5], "representative": true}],
  "map": {"places": [["दिल्ली", 0.3, 0.6], ["मुंबई", 0.2, 0.8]]},          # optional, schematic
  "lines": [{"id": 1, "spoken": "देवनागरी में बोली जाने वाली लाइन", "cap": "स्क्रीन पर छोटा कैप्शन",
-            "shot": "p1" | "MAP" | "END", "arrows": [[x, y, angle_deg]], "big": "14.57 KM",
+            "shot": "p1" | "c1" | "INFO" | "MAP" | "END", "arrows": [[x, y, angle_deg]], "big": "14.57 KM",
+            "info": {"kind": "counter"|"compare"|"steps", ...},   # INFO only: our own animated graphics
             "big_y": 0.52, "measure": false, "burst": false}]
 }
 Arrow x,y are fractions of the 9:16 frame (0..1); angle is the direction the arrow points (0 = right, 90 = down).
@@ -370,6 +371,68 @@ def write_thumb():
     cv2.imwrite(os.path.join(PROJ, 'thumb.jpg'), cv2.cvtColor(fr, cv2.COLOR_RGB2BGR), [cv2.IMWRITE_JPEG_QUALITY, 90])
     print('wrote', os.path.join(PROJ, 'thumb.jpg'))
 
+# ------------------------------------------------------------ INFO shots: our own animated graphics (original visuals)
+NAVY = (10, 24, 48)
+def blueprint_bg():
+    def mk():
+        im = np.zeros((H + 120, W + 120, 3), np.uint8); im[:] = NAVY
+        yy, xx = np.mgrid[0:H + 120, 0:W + 120]
+        glow = np.exp(-(((xx - (W + 120) / 2) / 700) ** 2 + ((yy - (H + 120) * 0.45) / 900) ** 2))
+        im = np.clip(im + (glow[..., None] * np.array([18, 40, 70])), 0, 255).astype(np.uint8)
+        for x in range(0, W + 120, 60): cv2.line(im, (x, 0), (x, H + 120), (28, 58, 100) if x % 240 else (40, 82, 140), 2 if x % 240 else 3)
+        for y in range(0, H + 120, 60): cv2.line(im, (0, y), (W + 120, y), (28, 58, 100) if y % 240 else (40, 82, 140), 2 if y % 240 else 3)
+        return im
+    return sprite('bp', mk)
+
+def mfont(): return MUKTA if os.path.exists(MUKTA) else POPB
+
+def fmt_num(v, dec):
+    s = ('{:,.%df}' % dec).format(v)
+    return s
+
+def info_frame(cur, lt):
+    info = cur.get('info', {}); kind = info.get('kind', 'counter'); dur = max(1.0, cur['dur'])
+    bg = blueprint_bg(); off = int(60 * (lt / dur)) % 60
+    fr = bg[off:off + H, off:off + W].copy()
+    if kind == 'counter':
+        v = float(info.get('value', 0)); dec = int(info.get('decimals', 0)); k = ease_out((lt - 0.15) / 1.2)
+        num = fmt_num(v * k, dec) + info.get('suffix', '')
+        sp = fit(num, ANTON, 330, YEL, W - 80, 16)
+        blend(fr, sp, W // 2 - sp.shape[1] // 2, int(H * 0.40) - sp.shape[0] // 2)
+        if info.get('unit'):
+            us = sprite('iu' + info['unit'], lambda: text_block(info['unit'], 120, WHITE, W - 120, 12))
+            blend(fr, us, W // 2 - us.shape[1] // 2, int(H * 0.40) + sp.shape[0] // 2 - 30, min(1, lt * 4))
+        if info.get('label'):
+            ls = sprite('il' + info['label'], lambda: text_block(info['label'], 70, (170, 210, 255), W - 120, 8))
+            blend(fr, ls, W // 2 - ls.shape[1] // 2, int(H * 0.235) - ls.shape[0] // 2, min(1, max(0, lt - 0.1) * 4))
+        r = int(300 + 12 * math.sin(lt * 3)); cv2.circle(fr, (W // 2, int(H * 0.44)), r, (60, 120, 200), 4, cv2.LINE_AA)
+        a = int(360 * k); cv2.ellipse(fr, (W // 2, int(H * 0.44)), (r + 24, r + 24), -90, 0, a, YEL, 12, cv2.LINE_AA)
+    elif kind == 'compare':
+        items = [info['a'], info['b']] + ([info['c']] if info.get('c') else [])
+        mx = max(float(i[1]) for i in items) or 1; top = int(H * 0.30); unit = info.get('unit', '')
+        for n, (name, val) in enumerate(items):
+            y = top + n * 330; k = ease_out((lt - 0.2 - 0.35 * n) / 0.9)
+            ns = sprite('cn%s' % name, lambda name=name: text_block(name, 72, WHITE, W - 600, 8))
+            blend(fr, ns, 80, y, min(1, max(0, lt - 0.15 * n) * 4))
+            bw = int((W - 160) * float(val) / mx * max(0, k)); col = YEL if n == len(items) - 1 else (230, 70, 60)
+            if bw > 4:
+                cv2.rectangle(fr, (80, y + 120), (80 + bw, y + 230), col, -1, cv2.LINE_AA)
+            vs = fit(fmt_num(float(val) * max(0, k), int(info.get('decimals', 0))) + (' ' + unit if unit else ''), mfont(), 66, WHITE, 420, 8)
+            blend(fr, vs, W - 80 - vs.shape[1], y + 10, min(1, max(0, k) * 3))
+    elif kind == 'steps':
+        items = info.get('items', []); n = max(1, len(items)); gap = min(0.9, (dur - 0.4) / n)
+        for i, txt in enumerate(items):
+            at = lt - 0.2 - i * gap
+            if at < 0: continue
+            y = int(H * 0.27) + i * 210; x = 90 + int(160 * (1 - ease_out(at / 0.35)))
+            cv2.circle(fr, (x + 60, y + 70), 62, RED, -1, cv2.LINE_AA); cv2.circle(fr, (x + 60, y + 70), 62, WHITE, 6, cv2.LINE_AA)
+            ds = sprite('sd%d' % i, lambda i=i: fit(str(i + 1), ANTON, 90, WHITE, 120, 0))
+            blend(fr, ds, x + 60 - ds.shape[1] // 2, y + 70 - ds.shape[0] // 2)
+            ts = sprite('st' + txt, lambda txt=txt: text_block(txt, 74, WHITE, W - 330, 8))
+            blend(fr, ts, x + 150, y + 70 - ts.shape[0] // 2, min(1, at * 5))
+            if i < n - 1 and lt - 0.2 - (i + 1) * gap > 0: cv2.line(fr, (x + 60, y + 135), (x + 60, y + 205), (120, 170, 240), 6, cv2.LINE_AA)
+    return fr
+
 GRAD = None
 def render(t):
     global GRAD
@@ -379,7 +442,9 @@ def render(t):
     for ln in LINES:
         if t >= ln['start'] - 0.06: cur = ln
     shot = cur.get('shot', first_photo()); lt = t - cur['start']; sid = cur['id']
-    if shot in CL:
+    if shot == 'INFO':
+        fr = info_frame(cur, lt)
+    elif shot in CL:
         fr = clip_frame(shot, lt + float(cur.get('clip_from', 0))).copy()
         k = 1 + 0.08 * (1 - ease_out(lt / 0.3))
         if k > 1.002:

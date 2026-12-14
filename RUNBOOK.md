@@ -46,17 +46,36 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
    - Good viral questions: something everyone has seen but nobody knows ("ट्रेन के पहियों में गैप क्यों?",
      "समुद्र में पुल के खंभे कैसे खड़े होते हैं?"), a giant number ("दुनिया की सबसे बड़ी मशीन"), or a
      surprise ("हवाई जहाज़ के टायर में नाइट्रोजन क्यों?").
-   - Write the chosen topic and why it should do well (the evidence) into script.json as `why_viral`.
+   - **SATURATION CHECK (owner's #1 rule since 2026-12-14: our Shorts got ~0 views from the Shorts feed).**
+     For the topic you picked, run `youtube_find_video` (or the YouTube API search) with the plain Hindi question,
+     region IN, short videos. If 8 or more Hindi Shorts already ask the same question (e.g. "bullet train ki naak
+     lambi kyun" had 25+), DROP it and pick another. Viewers have seen it and swipe away.
+   - **Prefer fresh, India-first topics nobody has explained yet**: a new Indian project or record in the news this
+     month (Vande Bharat sleeper, Sudarshan Setu, Chenab, Atal Tunnel, Mumbai Coastal Road, Navi Mumbai airport,
+     ISRO missions, Pamban, bullet train corridor progress), or a daily-life Indian thing ("रेलवे क्रॉसिंग का गेट",
+     "ट्रक के पीछे Horn OK Please", "मेट्रो के दरवाज़े"). A unique angle on a known topic is fine if the question is new.
+   - Write the chosen topic and why it should do well (the evidence, incl. the saturation count) into script.json as `why_viral`.
    Then check the facts are solid enough for a Short; if not, take the next topic.
 3. **Research.** Use web search. Every number and claim needs a reliable source (official body,
    manufacturer, major newspaper, Wikipedia only as a lead). Two sources for the headline numbers.
    If a fact cannot be confirmed, drop it. No rumours, no "world's biggest" unless a source says so.
    Avoid politics, religion, accidents with deaths, military weapons, and anything medical.
-4. **Visuals: VIDEO CLIPS FIRST, photos only as backup.** The owner wants moving video, not still photos.
+4. **Visuals: OUR OWN GRAPHICS + VIDEO CLIPS.** The owner wants moving video, not still photos. YouTube limits
+   reach for "reused content", so every Short must also carry visuals that exist nowhere else:
+   - **2 or 3 lines per video use `"shot": "INFO"`** (engine-drawn animated blueprint graphics, original to us).
+     Put the line's numbers in an `info` block instead of `big`:
+     `{"kind": "counter", "value": 400, "unit": "मीटर", "label": "<short Hindi label>", "decimals": 0}` (a number counts up),
+     `{"kind": "compare", "a": ["<thing>", 73], "b": ["<our subject>", 366], "unit": "मीटर"}` (bars; the last is yellow;
+     compare with something Indians know: कुतुब मीनार 73 m, एफिल टावर 330 m, क्रिकेट पिच 20 m, बस 12 m, हाथी 6 टन),
+     `{"kind": "steps", "items": ["<2-4 words>", "...", "..."]}` (how it works, 3-4 steps).
+     Never two INFO lines in a row; never INFO for line 1 (the hook needs real motion). Check them on the probe sheet.
+   - Avoid clips from TV channels or studios even if CC-licensed (ZDF/Terra X, BBC, DW, news): they are also on
+     YouTube and get matched as reused content. Prefer clips filmed by individuals, agencies (NASA, ISRO, US Navy,
+     Indian Railways/PIB) and Wikimedia contributors.
    - `python3 engine/short.py search_video <words>` lists Commons videos with size, length and licence.
      Try 4 to 8 searches (the subject's name, the machine type, the place, in English). Prefer clips of the actual
      subject; a clip of a similar machine or place gets `"representative": true`.
-   - Use 3 to 5 clips, a new clip every 1 to 2 lines (cuts keep eyes on screen); the first clip must be the most
+   - Use 2 to 4 clips for the other lines, a new clip every 1 to 2 lines (cuts keep eyes on screen); the first clip must be the most
      striking motion you have (water blast, launch, giant machine moving), already moving in frame 1., each line's shot a clip where one fits. Licences: public domain, CC0, CC BY, CC BY-SA or
      GODL-India only (the tool refuses NC/ND). At least 720p if possible; avoid clips whose subject is a person's face,
      slideshows, clips with burned-in text, titles or watermarks anywhere in the part you use (check the probe sheet),
