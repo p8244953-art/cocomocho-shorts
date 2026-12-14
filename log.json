@@ -249,5 +249,28 @@
    "https://www.planetary.org/articles/20141126-ula-burning-questions"
   ],
   "note": "Saturation check: only 1 Hindi Short asks this question. Rejected: colored balls on power lines (17+ Hindi Shorts), Stockbridge dampers (no usable free video)."
+ },
+ {
+  "date": "2026-12-14",
+  "time_ist": "23:20",
+  "run": "2026-12-14-s4",
+  "slot": 4,
+  "topic": "Why power-plant cooling towers are narrow in the middle (hyperboloid): plume is water vapour not smoke; thin concrete shell kept as thin as possible, double curvature stiffens it against wind and self-weight; wide base draws air in, narrow waist speeds it up, wide top mixes - natural draft, no fans; India's Kalisindh (Jhalawar, Rajasthan) towers are 202 m",
+  "title": "Cooling Tower Shape Explained 🏭 | ये टावर बीच से पतले क्यों? #shorts",
+  "length_s": 37.1,
+  "visuals": "4 crops of one CC BY-SA 4.0 Commons drone timelapse (Temelin.ogv by Rkocman, Temelín NPP cooling towers) + 2 INFO graphics (compare Qutub Minar 73 m vs Kalisindh 202 m, steps)",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 219 credits (~26,800 left), no speed-up",
+  "youtube": "https://www.youtube.com/shorts/4NoHpR801hY",
+  "youtube_thumbnail": "custom thumb.jpg set",
+  "instagram": "https://www.instagram.com/reel/Dg8BaR3TQrF/ (first try 'still processing', not posted after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "17921109993519303",
+  "facebook": "engfact Page video 1146566645048601",
+  "sources": [
+   "https://practical.engineering/blog/2024/11/5/why-are-cooling-towers-shaped-like-that",
+   "https://www.designingbuildings.co.uk/wiki/Cooling%20tower%20design%20and%20construction",
+   "https://constructionmanagement.co.uk/pictures-worlds-biggest-cooling-towers-take-shape/",
+   "https://en.wikipedia.org/wiki/Kalisindh_Thermal_Power_Station"
+  ],
+  "note": "Saturation check: 1 Hindi Short on the shape question. Rejected as saturated: NASA crawler-transporter, runway numbers, icebreakers, sand in train engines, Falkirk Wheel. Commons search API was 'too busy' all run; clips found via category listing."
  }
 ]
