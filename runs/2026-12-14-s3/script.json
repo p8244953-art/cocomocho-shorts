@@ -1,0 +1,194 @@
+{
+ "title": "Rocket Launch Sparks Explained 🚀 | रॉकेट के नीचे चिंगारियाँ क्यों? #shorts",
+ "hook_text": "रॉकेट के नीचे चिंगारियाँ क्यों?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Artemis I Isolated Launch Views (KSC-20221116-MH-AJN01-0001-Artemis I Isolated Launch Views-3314595).webm",
+   "start": 826,
+   "dur": 12,
+   "focus": [
+    0.41,
+    0.5
+   ],
+   "representative": false,
+   "license": "Public domain",
+   "credit": "NASA",
+   "source": "https://commons.wikimedia.org/wiki/File:Artemis_I_Isolated_Launch_Views_(KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595).webm",
+   "note": "pre-cut from the 1080p derivative at source second 826"
+  },
+  {
+   "id": "c2",
+   "commons": "File:Artemis I Isolated Launch Views (KSC-20221116-MH-AJN01-0001-Artemis I Isolated Launch Views-3314595).webm",
+   "start": 869,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "Public domain",
+   "credit": "NASA",
+   "source": "https://commons.wikimedia.org/wiki/File:Artemis_I_Isolated_Launch_Views_(KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595).webm",
+   "note": "pre-cut from the 1080p derivative at source second 869"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Artemis I Isolated Launch Views (KSC-20221116-MH-AJN01-0001-Artemis I Isolated Launch Views-3314595).webm",
+   "start": 1029,
+   "dur": 12,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "representative": false,
+   "license": "Public domain",
+   "credit": "NASA",
+   "source": "https://commons.wikimedia.org/wiki/File:Artemis_I_Isolated_Launch_Views_(KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595).webm",
+   "note": "pre-cut from the 1080p derivative at source second 1029"
+  },
+  {
+   "id": "c4",
+   "commons": "File:Artemis I Isolated Launch Views (KSC-20221116-MH-AJN01-0001-Artemis I Isolated Launch Views-3314595).webm",
+   "start": 1088,
+   "dur": 15,
+   "focus": [
+    0.57,
+    0.5
+   ],
+   "representative": false,
+   "license": "Public domain",
+   "credit": "NASA",
+   "source": "https://commons.wikimedia.org/wiki/File:Artemis_I_Isolated_Launch_Views_(KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595).webm",
+   "note": "pre-cut from the 1080p derivative at source second 1088"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "रॉकेट उड़ने से ठीक पहले, इंजन के नीचे ये चिंगारियाँ क्यों?",
+   "cap": "लॉन्च से दस सेकंड पहले!",
+   "shot": "c1",
+   "big": "T-10 SEC",
+   "big_y": 0.3,
+   "arrows": [
+    [
+     0.42,
+     0.66,
+     70
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये पटाखे नहीं, हाइड्रोजन जलाने वाले इग्नाइटर हैं।",
+   "cap": "हाइड्रोजन बर्न-ऑफ़ इग्नाइटर",
+   "shot": "c1",
+   "clip_from": 3.5
+  },
+  {
+   "id": 3,
+   "spoken": "नासा के एस एल एस रॉकेट में ऐसे बारह इग्नाइटर लगते हैं।",
+   "cap": "हर लॉन्च में 12",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 12,
+    "unit": "इग्नाइटर",
+    "label": "SLS रॉकेट, हर लॉन्च",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "इंजन चालू होते समय, थोड़ी हाइड्रोजन गैस नीचे जमा हो सकती है।",
+   "cap": "बची हुई हाइड्रोजन गैस",
+   "shot": "c2"
+  },
+  {
+   "id": 5,
+   "spoken": "ये हवा से मिल जाए, तो धमाका रॉकेट और लॉन्च पैड को नुकसान पहुँचा सकता है।",
+   "cap": "धमाके का ख़तरा",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "हाइड्रोजन जमा",
+     "हवा से मिली",
+     "धमाका!"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "इसलिए चिंगारियाँ उस गैस को पहले ही, काबू में जला देती हैं।",
+   "cap": "पहले ही जला दो",
+   "shot": "c3",
+   "clip_from": 4.5
+  },
+  {
+   "id": 7,
+   "spoken": "यानी ये चिंगारियाँ ख़तरा नहीं, रॉकेट की सुरक्षा हैं! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "चिंगारी = सुरक्षा",
+   "shot": "c4",
+   "clip_from": 3.0
+  }
+ ],
+ "why_viral": "Saturation check (YouTube search, region IN, Hindi, short): 'रॉकेट लॉन्च से पहले चिंगारियां क्यों' returned only 1 Hindi Short on this exact question (FACTUDY, 2021); a Hinglish query found 1. Far under the 8 limit. Rejected first: colored balls on power lines (17+ Hindi Shorts), Stockbridge dumbbells on power lines (few Shorts but no usable free video). Rocket launches are among the most-watched engineering visuals; almost everyone who has watched an Artemis/Shuttle launch has seen the sparklers and few know why. Real NASA engine-level footage (public domain), not TV footage. Different question from our 2026-12-12 water-deluge Short.",
+ "description": "Why do sparks fly under a rocket's engines right before launch? NASA's SLS (Artemis) uses 12 hydrogen burn-off igniters about 10 seconds before liftoff to burn leftover hydrogen gas before it can mix with air and explode – रॉकेट लॉन्च से पहले इंजन के नीचे चिंगारियाँ क्यों?",
+ "tags": [
+  "रॉकेट लॉन्च",
+  "रॉकेट",
+  "चिंगारियाँ",
+  "नासा",
+  "इंजीनियरिंग",
+  "rocket launch sparks",
+  "hydrogen burn off igniters",
+  "SLS rocket",
+  "Artemis launch",
+  "NASA",
+  "engineering facts",
+  "hindi facts"
+ ],
+ "sources": [
+  "https://www.nasa.gov/technology/space-travel-tech/nasas-flair-for-flare-engineers-test-hydrogen-burn-off-igniters-for-space-launch-system",
+  "https://www.nasaspaceflight.com/2015/06/heritage-hardware-hydrogen-burn-off-system-sls/",
+  "https://www.planetary.org/articles/20141126-ula-burning-questions"
+ ],
+ "fact_notes": {
+  "sparks are hydrogen burn-off igniters": "NASA (burn off excess hydrogen at the aft); NSF (safe ignition source for free hydrogen during start)",
+  "about 10 seconds before liftoff": "NASA ('About 10 seconds before liftoff'); NSF ('approximately 10 seconds before lift-off')",
+  "12 igniters on SLS": "NASA ('12 hydrogen burn-off igniters per launch attempt'); NSF (12 for four core-stage engines)",
+  "free hydrogen collects at the aft during engine start": "NASA; NSF",
+  "if mixed with air -> blast that could damage rocket and pad": "NASA ('blast wave could potentially damage the vehicle and the surrounding structure'); NSF ('overpressure blast wave ... launch vehicle and surrounding pad structures'); ULA via Planetary Society (mix with air -> detonation)",
+  "burned in a controlled way": "ULA via Planetary Society ('burn in a controlled manner')"
+ },
+ "thumb": {
+  "shot": "c1",
+  "t": 1.5,
+  "zoom": 1.15,
+  "center": [
+   0.5,
+   0.62
+  ],
+  "top": "NASA रॉकेट",
+  "main": [
+   "लॉन्च से पहले",
+   "ये चिंगारियाँ क्यों?!"
+  ],
+  "big": "T-10 सेकंड!",
+  "big_xy": [
+   0.5,
+   0.66
+  ],
+  "arrows": [
+   [
+    0.45,
+    0.6,
+    60
+   ]
+  ]
+ },
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
