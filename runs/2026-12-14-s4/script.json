@@ -1,0 +1,203 @@
+{
+ "title": "Cooling Tower Shape Explained 🏭 | ये टावर बीच से पतले क्यों? #shorts",
+ "hook_text": "ये टावर बीच से पतले क्यों?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Temelin.ogv",
+   "start": 8.5,
+   "dur": 8.5,
+   "focus": [
+    0.43,
+    0.48
+   ],
+   "representative": false,
+   "license": "CC BY-SA 4.0",
+   "credit": "Rkocman",
+   "source": "https://commons.wikimedia.org/wiki/File:Temelin.ogv",
+   "note": "pre-cut from the 1080p derivative: crop 450x800 at (830,520), source 8.5-17 s"
+  },
+  {
+   "id": "c2",
+   "commons": "File:Temelin.ogv",
+   "start": 0,
+   "dur": 6,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY-SA 4.0",
+   "credit": "Rkocman",
+   "source": "https://commons.wikimedia.org/wiki/File:Temelin.ogv",
+   "note": "pre-cut: crop 600x1066 at (860,540), source 0-6 s"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Temelin.ogv",
+   "start": 2.5,
+   "dur": 6,
+   "focus": [
+    0.43,
+    0.52
+   ],
+   "representative": false,
+   "license": "CC BY-SA 4.0",
+   "credit": "Rkocman",
+   "source": "https://commons.wikimedia.org/wiki/File:Temelin.ogv",
+   "note": "pre-cut: crop 340x604 at (820,560), source 2.5-8.5 s"
+  },
+  {
+   "id": "c4",
+   "commons": "File:Temelin.ogv",
+   "start": 11,
+   "dur": 6,
+   "focus": [
+    0.46,
+    0.46
+   ],
+   "representative": false,
+   "license": "CC BY-SA 4.0",
+   "credit": "Rkocman",
+   "source": "https://commons.wikimedia.org/wiki/File:Temelin.ogv",
+   "note": "pre-cut: crop 520x924 at x620 y38, source 11-17 s"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "पावर प्लांट के ये विशाल टावर, बीच से पतले क्यों होते हैं?",
+   "cap": "इनसे धुआँ नहीं निकलता!",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.12,
+     0.6,
+     0
+    ],
+    [
+     0.88,
+     0.6,
+     180
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "पहली बात, ऊपर से निकलता ये बादल धुआँ नहीं, पानी की भाप है।",
+   "cap": "धुआँ नहीं, भाप!",
+   "shot": "c1",
+   "clip_from": 4.0
+  },
+  {
+   "id": 3,
+   "spoken": "राजस्थान के कालीसिंध में ऐसे टावर, दो सौ दो मीटर ऊँचे हैं!",
+   "cap": "202 मीटर ऊँचे!",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "कुतुब मीनार",
+     73
+    ],
+    "b": [
+     "कालीसिंध टावर",
+     202
+    ],
+    "unit": "मीटर"
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "इतने ऊँचे टावर की दीवार, जितनी हो सके पतली रखी जाती है।",
+   "cap": "पतली कंक्रीट की दीवार",
+   "shot": "c2"
+  },
+  {
+   "id": 5,
+   "spoken": "ये दोहरा घुमाव, पतली दीवार को हवा और वज़न झेलने लायक बनाता है।",
+   "cap": "घुमाव = मज़बूती",
+   "shot": "c3"
+  },
+  {
+   "id": 6,
+   "spoken": "नीचे चौड़ा मुँह हवा खींचता है, पतली कमर उसे तेज़ ऊपर भेजती है।",
+   "cap": "बिना किसी पंखे के!",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "चौड़ा मुँह: हवा अंदर",
+     "पतली कमर: हवा तेज़",
+     "चौड़ा ऊपर: भाप बाहर"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "यानी पतली कमर ही इस टावर की असली ताक़त है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "पतली कमर = ताक़त",
+   "shot": "c4"
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 2.0,
+  "zoom": 1.1,
+  "center": [
+   0.5,
+   0.55
+  ],
+  "top": "पावर प्लांट",
+  "main": [
+   "ये विशाल टावर",
+   "बीच से पतले क्यों?!"
+  ],
+  "big": "भारत में 202 मीटर!",
+  "big_xy": [
+   0.5,
+   0.7
+  ],
+  "arrows": [
+   [
+    0.13,
+    0.57,
+    0
+   ]
+  ]
+ },
+ "why_viral": "Saturation check (YouTube search, region IN, Hindi, short): 'कूलिंग टावर बीच से पतला क्यों' found only 1 Hindi Short on the shape question (The fact Globe, 10 Dec 2026), plus 1-2 generic 'what do these towers do' Shorts; far under the 8 limit. Rejected first as saturated: NASA crawler-transporter (12+ Hindi Shorts), runway numbers (12+), icebreaker ships (15+), sand in train engines (20+), Falkirk Wheel (10+). Everyone in India has seen these towers at NTPC/thermal plants and in films, few know why they are pinched in the middle; India angle: Kalisindh (Jhalawar, Rajasthan) towers at 202 m were the world's tallest when built in 2012. Footage: drone timelapse by an individual Commons contributor (not TV).",
+ "description": "Why are power plant cooling towers narrow in the middle? The hyperboloid shape keeps a thin concrete shell strong against wind and its own weight, and the wide base, narrow waist and wide top move air up by natural draft without fans. India's Kalisindh power station (Jhalawar, Rajasthan) has two 202 m cooling towers – कूलिंग टावर बीच से पतले क्यों होते हैं?",
+ "tags": [
+  "कूलिंग टावर",
+  "पावर प्लांट",
+  "थर्मल पावर प्लांट",
+  "इंजीनियरिंग",
+  "cooling tower",
+  "cooling tower shape",
+  "hyperboloid",
+  "natural draft cooling tower",
+  "Kalisindh thermal power station",
+  "power plant",
+  "engineering facts",
+  "hindi facts"
+ ],
+ "sources": [
+  "https://practical.engineering/blog/2024/11/5/why-are-cooling-towers-shaped-like-that",
+  "https://www.designingbuildings.co.uk/wiki/Cooling%20tower%20design%20and%20construction",
+  "https://constructionmanagement.co.uk/pictures-worlds-biggest-cooling-towers-take-shape/",
+  "https://en.wikipedia.org/wiki/Kalisindh_Thermal_Power_Station",
+  "https://en.wikipedia.org/wiki/Qutb_Minar"
+ ],
+ "fact_notes": {
+  "plume is water vapour, not smoke": "Practical Engineering ('not actual smoke; it's just water vapor condensing'); Designing Buildings ('plume of water vapour')",
+  "Kalisindh towers 202 m": "Construction Management 2012 ('towers up to 202m'); Wikipedia Kalisindh infobox '2 x 202 m'",
+  "Qutub Minar ~73 m": "runbook reference value (72.5 m)",
+  "walls as thin as possible": "Practical Engineering ('you want the walls to be as thin as possible')",
+  "double curvature stiffens thin shell against self-weight and wind; main reason structural": "Practical Engineering; Designing Buildings ('doubly-curved concrete shell')",
+  "wide base draws air, narrow waist accelerates flow up, wide top mixing": "Practical Engineering; Designing Buildings",
+  "no fans (natural draft)": "Practical Engineering ('there are no moving parts', warm air buoyant draws fresh air in)"
+ },
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
