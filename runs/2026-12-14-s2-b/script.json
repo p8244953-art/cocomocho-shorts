@@ -1,0 +1,207 @@
+{
+ "title": "Plimsoll Line on Ships Explained 🚢 | जहाज़ पर ये गोल निशान क्यों? #shorts",
+ "hook_text": "जहाज़ पर ये निशान क्यों?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Launch of Conti-line bulk carrier made in port of Hakatajima.webm",
+   "start": 0,
+   "dur": 83,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC0",
+   "credit": "Syced",
+   "source": "https://commons.wikimedia.org/wiki/File:Launch_of_Conti-line_bulk_carrier_made_in_port_of_Hakatajima.webm"
+  },
+  {
+   "id": "c2",
+   "commons": "File:Cargo ship Telmo departs the Port of Cork, Ireland.webm",
+   "start": 0,
+   "dur": 120,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "FILMING CORK",
+   "source": "https://commons.wikimedia.org/wiki/File:Cargo_ship_Telmo_departs_the_Port_of_Cork,_Ireland.webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Leichtern des Kohlefrachters Maranta auf der Deutzer Platte auf dem Rhein bei Köln.webm",
+   "start": 0,
+   "dur": 78,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY-SA 4.0",
+   "credit": "Raimond Spekking",
+   "source": "https://commons.wikimedia.org/wiki/File:Leichtern_des_Kohlefrachters_Maranta_auf_der_Deutzer_Platte_auf_dem_Rhein_bei_K%C3%B6ln.webm"
+  },
+  {
+   "id": "c4",
+   "commons": "File:Container ship.webm",
+   "start": 0,
+   "dur": 43,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY-SA 4.0",
+   "credit": "Jan Ainali",
+   "source": "https://commons.wikimedia.org/wiki/File:Container_ship.webm"
+  }
+ ],
+ "photos": [
+  {
+   "id": "p1",
+   "commons": "File:Plimsoll mark.jpg",
+   "focus": [
+    0.67,
+    0.5
+   ],
+   "file": "photos/p1.jpg",
+   "license": "CC BY-SA 4.0",
+   "credit": "Niels Johannes",
+   "source": "https://commons.wikimedia.org/wiki/File:Plimsoll_mark.jpg"
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "हर बड़े जहाज़ पर, ये गोल निशान क्यों बना होता है?",
+   "cap": "ये सजावट नहीं, क़ानून है!",
+   "shot": "p1",
+   "arrows": [
+    [
+     0.6,
+     0.64,
+     -40
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "नाम है प्लिमसोल लाइन, अठारह सौ छिहत्तर में ब्रिटेन ने इसे ज़रूरी बनाया।",
+   "cap": "प्लिमसोल लाइन",
+   "shot": "c2",
+   "big": "1876",
+   "big_y": 0.3,
+   "clip_from": 20.0
+  },
+  {
+   "id": 3,
+   "spoken": "पहले लालच में, जहाज़ों में हद से ज़्यादा माल भरा जाता था।",
+   "cap": "हद से ज़्यादा माल",
+   "shot": "c3",
+   "clip_from": 12.0
+  },
+  {
+   "id": 4,
+   "spoken": "ऐसे जहाज़ तूफ़ान में डूब जाते थे, नाम पड़ा ताबूत जहाज़।",
+   "cap": "'कॉफ़िन शिप्स'",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "हद से ज़्यादा माल",
+     "जहाज़ पानी में गहरा",
+     "तूफ़ान आया, जहाज़ डूबा"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "spoken": "नियम सीधा है: ये लाइन पानी में डूबी, तो जहाज़ ओवरलोड है।",
+   "cap": "लाइन डूबी = ओवरलोड",
+   "shot": "c2",
+   "clip_from": 45.0
+  },
+  {
+   "id": 6,
+   "spoken": "पास में हर पानी और मौसम की, अपनी अलग लाइन होती है।",
+   "cap": "हर पानी की अलग लाइन",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "TF, F: मीठा पानी",
+     "T: गर्म समुद्र",
+     "S: गर्मी का समुद्र",
+     "W: सर्दी का समुद्र"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "मीठे पानी की लाइन सबसे ऊपर, क्योंकि नदी में जहाज़ ज़्यादा डूबता है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "नदी में जहाज़ ज़्यादा डूबता है",
+   "shot": "c4",
+   "clip_from": 8.0
+  }
+ ],
+ "why_viral": "Owner's saturation rule: the drafted train-wheel topic had 10+ Hindi Shorts so it was dropped (as were OHE zig-zag wire, bridge gaps, escalator steps, RAPP-8 criticality — all saturated). YouTube search (IN, hi, short) for 'जहाज़ पर प्लिमसोल लाइन निशान क्यों' shows only ~4 Hindi Shorts on this question (e.g. 'जहाज़ के किनारे ये गोल निशान क्यों बना होता है?', 2026-12-03), under the 8 limit, and English 'Why every ship has this line' Shorts are posting right now (2026-12-14), so the question is rising but not saturated in Hindi. Everyone has seen this mark on ships at ports/ghats; few know it is a law. Own angle: 1876 law, 'coffin ships', line under water = overloaded, and the twist that the fresh-water line is highest because ships sink deeper in river water.",
+ "description": "Why do ships have a circle-and-line mark on the hull? It's the Plimsoll line (load line), made compulsory in Britain by the Merchant Shipping Act 1876 after overloaded 'coffin ships' sank; marks TF, F, T, S, W show safe loading for each water and season – जहाज़ पर ये गोल निशान क्यों होता है?",
+ "tags": [
+  "प्लिमसोल लाइन",
+  "जहाज़ का निशान",
+  "जहाज़",
+  "इंजीनियरिंग",
+  "plimsoll line",
+  "load line",
+  "ship hull marks",
+  "why ships have a circle mark",
+  "cargo ship",
+  "engineering facts",
+  "ship facts",
+  "hindi facts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Load_line_(watercraft)",
+  "https://oceanservice.noaa.gov/facts/plimsoll-line.html",
+  "https://www.rmg.co.uk/stories/maritime-history/samuel-plimsoll-ship-safety",
+  "https://heritage.lrfoundation.org.uk/what-is-the-plimsoll-line"
+ ],
+ "fact_notes": {
+  "mark shows max safe loading depth": "NOAA ('maximum depth to which the vessel may be safely immersed when loaded'); Wikipedia ('legal limit to which a ship may be loaded'); LR Foundation",
+  "1876 law made it compulsory (UK)": "Wikipedia (Merchant Shipping Act 1876 made the load line compulsory); RMG ('made load lines compulsory'); LR Foundation (1876 Act)",
+  "overloading, coffin ships sank in storms": "RMG ('coffin ships', 'If a ship was overloaded it could sink in heavy seas'); LR Foundation ('overloaded their ships to maximise profits'); NOAA",
+  "line under water = overloaded": "NOAA ('a line that would disappear below the waterline if the ship was overloaded'); Wikipedia ('easy for anyone to determine if a ship has been overloaded')",
+  "TF, F, T, S, W marks": "Wikipedia, NOAA, LR Foundation",
+  "fresh-water mark higher, ship floats deeper in fresh water": "Wikipedia ('the ship will float deeper in freshwater than saltwater'; fresh-water line above summer line); NOAA diagram (TF/F above T/S/W)"
+ },
+ "thumb": {
+  "shot": "p1",
+  "t": 0,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "हर जहाज़ पर",
+  "main": [
+   "ये गोल निशान",
+   "क्यों होता है?!"
+  ],
+  "big": "1876 का क़ानून!",
+  "big_xy": [
+   0.5,
+   0.68
+  ],
+  "arrows": [
+   [
+    0.74,
+    0.5,
+    135
+   ]
+  ]
+ },
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
