@@ -4,3 +4,4 @@ test/
 **/photos/
 runs/*/clips/
 runs/*/photos/
+__pycache__/
