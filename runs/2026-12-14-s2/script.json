@@ -1,0 +1,183 @@
+{
+ "title": "Why Train Wheels Don't Fall Off Track? 🚆 | ट्रेन पटरी से क्यों नहीं गिरती? #shorts",
+ "hook_text": "पहिए गिरते क्यों नहीं?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Side view of a Moha E216 mounted on DT61B bogie trucks, on a down Yokosuka Line service northeast of Higashi-Kanagawa Station, -25 april 2022.webm",
+   "start": 0,
+   "dur": 17,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 4.0",
+   "credit": "Nesnad",
+   "source": "https://commons.wikimedia.org/wiki/File:Side_view_of_a_Moha_E216_mounted_on_DT61B_bogie_trucks,_on_a_down_Yokosuka_Line_service_northeast_of_Higashi-Kanagawa_Station,_-25_april_2022.webm"
+  },
+  {
+   "id": "c2",
+   "commons": "File:ZSSK Class 475.196.webm",
+   "start": 0,
+   "dur": 40,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY-SA 3.0",
+   "credit": "© Karel Furiš, author (Ostrava Poruba, Czech Republic). When reusing, please cre",
+   "source": "https://commons.wikimedia.org/wiki/File:ZSSK_Class_475.196.webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:U1 Curve to Neulaa.ogv",
+   "start": 0,
+   "dur": 20,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 4.0",
+   "credit": "Robot8A",
+   "source": "https://commons.wikimedia.org/wiki/File:U1_Curve_to_Neulaa.ogv"
+  },
+  {
+   "id": "c4",
+   "commons": "File:WAP4 with train at kochuveli.webm",
+   "start": 0,
+   "dur": 31,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY 4.0",
+   "credit": "4-RAZOR 01",
+   "source": "https://commons.wikimedia.org/wiki/File:WAP4_with_train_at_kochuveli.webm"
+  },
+  {
+   "id": "c5",
+   "commons": "File:WAP-7 & WAG-5 pulling an Indian freight train at DDJ.webm",
+   "start": 0,
+   "dur": 19,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC0",
+   "credit": "Projjalm",
+   "source": "https://commons.wikimedia.org/wiki/File:WAP-7_%26_WAG-5_pulling_an_Indian_freight_train_at_DDJ.webm"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "ट्रेन के पहिए, मोड़ पर भी पटरी से गिरते क्यों नहीं?",
+   "cap": "स्टीयरिंग नहीं, फिर भी मुड़ती है!",
+   "shot": "c2",
+   "clip_from": 0.0
+  },
+  {
+   "id": 2,
+   "spoken": "राज़ है शंकु: पहिया सीधा नहीं, बीस में एक की ढलान वाला होता है।",
+   "cap": "पहिया = कोन (शंकु)",
+   "shot": "c2",
+   "big": "1 : 20",
+   "big_y": 0.3,
+   "clip_from": 20.0
+  },
+  {
+   "id": 3,
+   "spoken": "दोनों पहिए एक ही ठोस धुरे पर जड़े होते हैं, एक साथ घूमते हैं।",
+   "cap": "एक धुरा, दोनों पहिए साथ",
+   "shot": "c1",
+   "clip_from": 4.0
+  },
+  {
+   "id": 4,
+   "spoken": "पर मोड़ पर, बाहर वाले पहिए को ज़्यादा दूरी तय करनी पड़ती है।",
+   "cap": "बाहर का रास्ता लंबा",
+   "shot": "c3",
+   "clip_from": 0.0
+  },
+  {
+   "id": 5,
+   "spoken": "तब ट्रेन थोड़ा बाहर खिसकती है, और बाहर का पहिया मोटे हिस्से पर आ जाता है।",
+   "cap": "बाहर: मोटा हिस्सा = बड़ा चक्कर",
+   "shot": "c3",
+   "clip_from": 8.0
+  },
+  {
+   "id": 6,
+   "spoken": "अंदर वाला पहिया पतले हिस्से पर चलता है, तो ट्रेन अपने आप मुड़ जाती है।",
+   "cap": "अंदर: पतला हिस्सा",
+   "shot": "c4",
+   "clip_from": 3.0
+  },
+  {
+   "id": 7,
+   "spoken": "किनारे वाला फ्लैंज तो बस बैकअप है, असली कमाल ढलान का है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "फ्लैंज = सिर्फ़ बैकअप",
+   "shot": "c5",
+   "clip_from": 2.0
+  }
+ ],
+ "why_viral": "YouTube search (region IN, hi, Shorts since mid-Sep 2026, by views) for 'ट्रेन के पहिए पटरी से क्यों नहीं गिरते' returns 10+ recent Shorts on exactly this question (e.g. 'ट्रेन के पहिए पटरी से उतरते क्यों नहीं?', 'मोड़ पर ट्रेन पटरी से क्यों नहीं फिसलती?', a Bullet Train version from 2026-12-11), so it is a proven, still-trending question. Every Indian rides trains; almost nobody knows the wheels are cones. Own angle: 1-in-20 taper, solid axle, outer wheel on the thicker part, flange only a backup. Not covered in log.",
+ "description": "Why don't train wheels fall off the track on curves? Train wheels are cones (about 1 in 20 taper) on a solid axle, so on a curve the outer wheel rolls on its thicker part and the train steers itself; the flange is only a backup – ट्रेन के पहिए मोड़ पर पटरी से क्यों नहीं गिरते?",
+ "tags": [
+  "ट्रेन के पहिए",
+  "ट्रेन पटरी से क्यों नहीं गिरती",
+  "भारतीय रेल",
+  "इंजीनियरिंग",
+  "train wheels",
+  "why train wheels are conical",
+  "train wheels on curves",
+  "wheelset",
+  "indian railways",
+  "engineering facts",
+  "railway facts",
+  "hindi facts"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Wheelset_(rail_transport)",
+  "https://practical.engineering/blog/2023/10/3/why-are-rails-shaped-like-that",
+  "https://www.scienceabc.com/eyeopeners/how-do-train-wheels-turn.html",
+  "https://www.slashgear.com/1636382/how-trains-stay-on-track-engineering-explained/"
+ ],
+ "fact_notes": {
+  "both wheels fixed on one solid axle, same speed": "Practical Engineering ('A solid axle means both wheels turn at the same rate'); Wikipedia ('pair of railroad vehicle wheels mounted rigidly on an axle')",
+  "wheels are conical, taper about 1 in 20": "Wikipedia ('conical taper of about 1 in 20'); Practical Engineering ('One standard in the US uses a 1:20 ratio'); ScienceABC ('typically about 1 in 20')",
+  "on a curve the wheelset shifts out, outer wheel rides thicker part, travels farther": "Practical Engineering ('tend toward the outside track', 'outer wheel will ride on the thicker part', 'increasing its diameter and thus distance traveled per rotation'); Wikipedia ('outer wheels travel slightly farther'); ScienceABC",
+  "flange is a last-resort backup": "ScienceABC ('flange ... acts as a last-resort guard rail', 'conical taper does almost all of the steering'); Wikipedia ('less chance of the wheel flanges coming in contact with the rail sides')"
+ },
+ "thumb": {
+  "shot": "c2",
+  "t": 6.0,
+  "zoom": 1.15,
+  "center": [
+   0.5,
+   0.55
+  ],
+  "top": "ट्रेन के पहिए",
+  "main": [
+   "मोड़ पर भी",
+   "गिरते क्यों नहीं?!"
+  ],
+  "big": "1 : 20 का राज़!",
+  "big_xy": [
+   0.5,
+   0.66
+  ],
+  "arrows": [
+   [
+    0.62,
+    0.5,
+    200
+   ]
+  ]
+ },
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
