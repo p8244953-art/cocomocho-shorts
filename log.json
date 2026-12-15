@@ -360,5 +360,31 @@
   ],
   "note": "Saturation check: 2 Hindi Shorts on the question. Rejected as saturated: bridge expansion joints (25), sea tetrapods (14). Engine User-Agent changed to include a contact URL (Wikimedia robot policy 429s).",
   "sheet": "Not updated: Claude Docs read of the Sheet (3cea1b09-...) returned 'access denied' from this scheduled cloud session; the daily STATS run or the owner can add the row."
+ },
+ {
+  "date": "2026-12-15",
+  "time_ist": "00:05 (16 Dec)",
+  "run": "2026-12-15-s4",
+  "slot": 4,
+  "topic": "Why banker engines push trains from behind on Kasara (Thal) Ghat: 1:37 gradient, ~296 m climb in ~15 km, rear bankers guard against coupler failure/train parting; Vande Bharat first to climb without bankers in Feb 2023",
+  "title": "Banker Engine Kasara Ghat 🚆 | ट्रेन को पीछे से धक्का क्यों? #shorts",
+  "status": "FAILED: not built, not posted anywhere (visuals step)",
+  "error": "Wikimedia Commons blocked this cloud session's network for the whole run (22:55-00:02 IST): commons.wikimedia.org API and upload.wikimedia.org both answered 429 'too many requests' / cirrussearch-too-busy on every try, even after waits of 10-20 min. No clip or photo could be searched or downloaded, so per the runbook no weaker video was made.",
+  "voice": "not generated (priced only: 241 credits; ~24,600 left) so no credits were spent",
+  "youtube": null,
+  "youtube_pending": false,
+  "youtube_attempts_ist": [],
+  "youtube_note": "Would not have uploaded anyway: 9 Zapier upload attempts in the last 24 h (limit 4). 2026-12-15-s3 is still youtube_pending.",
+  "instagram": null,
+  "facebook": null,
+  "ready_files": "runs/2026-12-15-s4/script.json (researched script, sources, why_viral; clips list empty). A later run can reuse it: add clips, then voice + build.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thal_Ghat",
+   "https://www.deccanherald.com/national/in-a-first-two-vande-bharat-trains-climb-sahyadri-ghats-without-additional-locomotives-1190112.html",
+   "https://www.freepressjournal.in/amp/mumbai/maharashtra-vande-bharat-becomes-first-electric-train-to-scale-ghats-of-khandala-igatpuri-without-additional-locomotives",
+   "https://m.indiarailinfo.com/faq/post/18"
+  ],
+  "note": "Saturation check: banker-engine question had 2 Hindi Shorts. Rejected as saturated: OHE zigzag wire (7+), Sriharikota launches (20+), ship anchor (20+), WAP-7 code (20+). Atal Setu noise barriers had 0 but no Commons footage.",
+  "sheet": "Not updated (Sheet was access denied from the scheduled cloud session in s3; slot 4 row should read Fail)."
  }
 ]

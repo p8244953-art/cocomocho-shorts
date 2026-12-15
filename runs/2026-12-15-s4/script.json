@@ -1,0 +1,24 @@
+{
+ "title": "Banker Engine Kasara Ghat 🚆 | ट्रेन को पीछे से धक्का क्यों? #shorts",
+ "hook_text": "पीछे से धक्का क्यों?!",
+ "clips": [],
+ "photos": [],
+ "lines": [
+  {"id": 1, "spoken": "घाट पर इस ट्रेन को पीछे से इंजन धक्का क्यों दे रहे हैं?", "cap": "पीछे दो-तीन इंजन तक!", "shot": "c1"},
+  {"id": 2, "spoken": "ये है कसारा घाट, जहाँ हर सैंतीस मीटर पर पटरी एक मीटर चढ़ती है!", "cap": "भारत की सबसे खड़ी रेल चढ़ाई", "shot": "c2", "big": "1 : 37"},
+  {"id": 3, "spoken": "पंद्रह किलोमीटर में ट्रेन कुतुब मीनार से चार गुना ऊपर चढ़ जाती है।", "cap": "296 मीटर की चढ़ाई", "shot": "INFO",
+   "info": {"kind": "compare", "a": ["कुतुब मीनार", 73], "b": ["कसारा घाट चढ़ाई", 296], "unit": "मीटर"}},
+  {"id": 4, "spoken": "अगर सारा ज़ोर आगे का इंजन लगाए, तो डिब्बों के कपलर टूट सकते हैं।", "cap": "कपलर टूटने का ख़तरा", "shot": "c3"},
+  {"id": 5, "spoken": "इसलिए पीछे बैंकर इंजन लगते हैं, जो पूरी ट्रेन को धक्का देते हैं।", "cap": "बैंकर इंजन", "shot": "INFO",
+   "info": {"kind": "steps", "items": ["आगे इंजन खींचे", "पीछे बैंकर धकेलें", "ट्रेन बँटे नहीं", "सुरक्षित ऊपर"]}},
+  {"id": 6, "spoken": "दो हज़ार तेईस में वंदे भारत पहली बार बिना बैंकर ये घाट चढ़ी।", "cap": "वंदे भारत: बिना बैंकर", "shot": "c4", "big": "2023"},
+  {"id": 7, "spoken": "तो पीछे वाले इंजन धक्का भी देते हैं, और ट्रेन को टूटने से बचाते हैं! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!", "cap": "धक्का + सुरक्षा!", "shot": "c1", "clip_from": 6}
+ ],
+ "why_viral": "Everyday Indian rail sight on the Mumbai-Nashik and Mumbai-Pune routes that almost nobody can explain: extra engines PUSHING a train from behind in the ghats. Saturation check (YouTube search region IN, Hindi, short, 'घाट में ट्रेन के पीछे बैंकर इंजन क्यों लगाते हैं'): only 2 Hindi Shorts ask it (Infra Express, Railway Technical), under 8. Rejected as saturated tonight: OHE zigzag wire (7+), Sriharikota launches (20+), ship anchor (20+), WAP-7 code meaning (20+). Atal Setu noise barriers had 0 but no usable footage on Commons.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Thal_Ghat",
+  "https://www.deccanherald.com/national/in-a-first-two-vande-bharat-trains-climb-sahyadri-ghats-without-additional-locomotives-1190112.html",
+  "https://www.freepressjournal.in/amp/mumbai/maharashtra-vande-bharat-becomes-first-electric-train-to-scale-ghats-of-khandala-igatpuri-without-additional-locomotives",
+  "https://m.indiarailinfo.com/faq/post/18"
+ ]
+}
