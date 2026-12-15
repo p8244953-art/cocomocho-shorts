@@ -1,0 +1,205 @@
+{
+ "title": "Canadair CL-415 Water Scooping Plane ✈️ | ये प्लेन पानी कैसे भरता है? #shorts",
+ "hook_text": "ये प्लेन पानी कैसे भरता है?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Canadair letalo gasi na italijanski strani.webm",
+   "start": 0,
+   "dur": 10,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "representative": false,
+   "license": "CC BY-SA 4.0",
+   "credit": "Bojan Marušič",
+   "source": "https://commons.wikimedia.org/wiki/File:Canadair_letalo_gasi_na_italijanski_strani.webm",
+   "note": "pre-cut from the 1080p derivative: crop 480x854 at (440,0), source 0-10 s"
+  }
+ ],
+ "photos": [
+  {
+   "id": "p1",
+   "commons": "File:Canadair CL-415 (45) septembre 2024 4.jpg",
+   "focus": [
+    0.42,
+    0.6
+   ],
+   "representative": false,
+   "file": "photos/p1.jpg",
+   "license": "CC BY-SA 4.0",
+   "credit": "Yebaco",
+   "source": "https://commons.wikimedia.org/wiki/File:Canadair_CL-415_(45)_septembre_2024_4.jpg"
+  },
+  {
+   "id": "p2",
+   "commons": "File:03 Water bomber scooping sea water in Croatia - firefighting Canadair CL-415 airplane of Croatian Air Force.jpg",
+   "focus": [
+    0.57,
+    0.6
+   ],
+   "representative": false,
+   "file": "photos/p2.jpg",
+   "license": "CC BY 3.0",
+   "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+   "source": "https://commons.wikimedia.org/wiki/File:03_Water_bomber_scooping_sea_water_in_Croatia_-_firefighting_Canadair_CL-415_airplane_of_Croatian_Air_Force.jpg"
+  },
+  {
+   "id": "p3",
+   "commons": "File:Calvi-écopage pélicans.jpg",
+   "focus": [
+    0.18,
+    0.72
+   ],
+   "representative": false,
+   "file": "photos/p3.jpg",
+   "license": "CC BY-SA 3.0",
+   "credit": "Pierre Bona",
+   "source": "https://commons.wikimedia.org/wiki/File:Calvi-%C3%A9copage_p%C3%A9licans.jpg"
+  },
+  {
+   "id": "p4",
+   "commons": "File:Drop (26616843833).jpg",
+   "focus": [
+    0.42,
+    0.55
+   ],
+   "representative": false,
+   "file": "photos/p4.jpg",
+   "license": "CC BY-SA 2.0",
+   "credit": "Falcon® Photography from France, France",
+   "source": "https://commons.wikimedia.org/wiki/File:Drop_(26616843833).jpg"
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "ये प्लेन उड़ते उड़ते समुद्र से पानी कैसे भर लेता है?",
+   "cap": "सिर्फ़ 12 सेकंड में!",
+   "shot": "p1",
+   "arrows": [
+    [
+     0.5,
+     0.72,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये है कनाडेयर सी एल चार सौ पंद्रह, आग बुझाने वाला हवाई जहाज़।",
+   "cap": "कनाडेयर CL-415",
+   "shot": "c1"
+  },
+  {
+   "id": 3,
+   "spoken": "ये एक बार में छह हज़ार एक सौ सैंतीस लीटर पानी उठा लेता है!",
+   "cap": "6,137 लीटर पानी!",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 6137,
+    "unit": "लीटर",
+    "label": "एक बार में पानी",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "और इसके लिए इसे रुकना नहीं पड़ता, ये पानी पर दौड़ता रहता है।",
+   "cap": "रुकता नहीं, दौड़ता है!",
+   "shot": "p2"
+  },
+  {
+   "id": 5,
+   "spoken": "दौड़ते दौड़ते पानी इसके पेट में बने टैंकों में भर जाता है।",
+   "cap": "पेट में पानी के टैंक",
+   "shot": "p3"
+  },
+  {
+   "id": 6,
+   "spoken": "पानी को छुओ, टैंक भरो, और फिर सीधे आसमान में वापस!",
+   "cap": "बिना रुके!",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "पानी पर उतरना",
+     "दौड़ते हुए टैंक भरना",
+     "फिर से उड़ान"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "फिर आग के ऊपर पहुँचकर, ये पानी नीचे बरसा देता है।",
+   "cap": "आग पर पानी की बारिश",
+   "shot": "p4"
+  },
+  {
+   "id": 8,
+   "spoken": "यानी बिना रुके, सिर्फ़ बारह सेकंड में पूरा टैंक फुल! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "12 सेकंड में टैंक फुल!",
+   "shot": "c1",
+   "clip_from": 3.0
+  }
+ ],
+ "thumb": {
+  "shot": "p2",
+  "t": 0,
+  "zoom": 1.0,
+  "center": [
+   0.6,
+   0.62
+  ],
+  "top": "कनाडेयर CL-415",
+  "main": [
+   "उड़ते-उड़ते",
+   "पानी कैसे भरता?!"
+  ],
+  "big": "12 सेकंड में!",
+  "big_xy": [
+   0.5,
+   0.7
+  ],
+  "arrows": [
+   [
+    0.5,
+    0.6,
+    90
+   ]
+  ]
+ },
+ "why_viral": "Saturation check (YouTube search, region IN, Hindi, short): 'प्लेन उड़ते हुए झील से पानी कैसे भरता है' returned 0 Hindi Shorts on the water-scooping plane question (only unrelated aviation Shorts). Rejected first as saturated: lighthouse light range (7+), winglets (7+), bridge expansion joints (8+), wind turbine 3 blades (10+), Maeslantkering (20+), ship launching (20+); dam ski-jump spillway (3) and railway level-crossing height gauge (0) were fresh but had no usable free video. A plane skimming the sea and lifting 6,137 litres in 12 s is a striking 'how is that possible' visual nobody in Hindi has explained.",
+ "description": "How does the Canadair CL-415 water bomber fill up with water without stopping? This firefighting amphibious plane skims the sea or a lake and scoops 6,137 litres into tanks in its hull in about 12 seconds – कनाडेयर CL-415 उड़ते-उड़ते पानी कैसे भरता है?",
+ "tags": [
+  "कनाडेयर",
+  "आग बुझाने वाला प्लेन",
+  "हवाई जहाज़",
+  "इंजीनियरिंग",
+  "Canadair CL-415",
+  "water bomber",
+  "water scooping plane",
+  "firefighting aircraft",
+  "amphibious aircraft",
+  "DHC-515",
+  "engineering facts",
+  "hindi facts"
+ ],
+ "sources": [
+  "https://dehavilland.com/dhc-515-firefighter/",
+  "https://dehavilland.com/de-havilland-canadair-515/",
+  "https://newatlas.com/aircraft/dhc-515-firefighting-seaplane-take-on-water-load-12-seconds",
+  "https://novascotia.ca/natr/forestprotection/wildfire/bffsc/lessons/lesson6/waterdrop.asp",
+  "https://en.wikipedia.org/wiki/Canadair_CL-415"
+ ],
+ "fact_notes": {
+  "6,137 litres per load": "De Havilland spec table 'Water Tank Capacity 6137 litres | 1621 US gal'; Wikipedia '6,137 L'; Nova Scotia 'about 6100 litres'",
+  "12 seconds to fill": "De Havilland '12-second scooping time ... for full water tank capacity'; New Atlas 'full load ... in 12 seconds'; Nova Scotia 'about a 12 second span'",
+  "does not stop, runs on the water": "Wikipedia '410-metre-long run on the water at 70 knots' then climbs back out",
+  "tanks in the hull": "Wikipedia 'tanks located mostly beneath the cabin floor within the hull'",
+  "firefighting aircraft, drops water on fires": "De Havilland, Wikipedia"
+ },
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
