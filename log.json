@@ -386,5 +386,34 @@
   ],
   "note": "Saturation check: banker-engine question had 2 Hindi Shorts. Rejected as saturated: OHE zigzag wire (7+), Sriharikota launches (20+), ship anchor (20+), WAP-7 code (20+). Atal Setu noise barriers had 0 but no Commons footage.",
   "sheet": "Not updated (Sheet was access denied from the scheduled cloud session in s3; slot 4 row should read Fail)."
+ },
+ {
+  "date": "2026-12-15",
+  "time_ist": "00:37 (16 Dec)",
+  "run": "2026-12-15-s4-b",
+  "slot": 4,
+  "topic": "Why airport runways have fine grooves cut across them: rain leaves a thin water film under tyres; a jet can hydroplane around 110 knots (~200 km/h, 150 psi tyres, Horne's formula 9 x sqrt(psi)); transverse grooves 6 mm deep x 6 mm wide every 38 mm let water escape and keep braking grip; NASA Langley research in the 1960s, adopted for runways 1967",
+  "title": "Runway Grooves Explained ✈️ | रनवे पर ये लकीरें क्यों? #shorts",
+  "status": "POSTED on Instagram + Facebook; YouTube pending (24h Zapier upload budget used up). Made by a parallel hand-fired s4 run after the scheduled s4 (banker engine) failed; built graphics-only per the new runbook rule.",
+  "length_s": 35.8,
+  "visuals": "graphics-only (Commons 429): 7 INFO lines (counters 6 mm, 200 km/h, 38 mm; steps) + own drawn runway illustration for the cover. upload.wikimedia.org 429 robot policy 22:58-00:24 IST.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 225 credits (~24,370 left)",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [],
+  "youtube_error": "Not attempted: runbook upload budget (8 Zapier upload attempts in the last 24 h, limit 4). short.mp4, thumb.jpg, script.json, credits.txt are pushed; upload in a later run (after 2026-12-15-s3, which is older).",
+  "instagram": "https://www.instagram.com/reel/Dg-vJ4Kgjod/ (first try 'still processing', not posted after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18121180334117236",
+  "facebook": "engfact Page video 2626050527914631",
+  "ready_files": "runs/2026-12-15-s4-b/short.mp4, thumb.jpg, script.json, credits.txt, reel_ig_720.mp4",
+  "sources": [
+   "https://tc.canada.ca/en/aviation/reference-centre/advisory-circulars/advisory-circular-ac-no-300-008",
+   "https://www.faa.gov/documentLibrary/media/Advisory_Circular/150-5320-12C.pdf",
+   "https://www.aopa.org/news-and-media/all-news/2015/april/07/t_mm",
+   "https://www.spacefoundation.org/space_technology_hal/safety-grooving/",
+   "https://spinoff.nasa.gov/node/9782"
+  ],
+  "note": "Saturation check: 0 Hindi Shorts on 'रनवे पर लकीरें क्यों' (1 English). Rejected: petrol tanker hanging chain (25 Hindi Shorts), dam ski-jump spillway (~4-5, borderline). Planned Commons clips (for a later real-footage version): An-225 wet take-off LEJ (CC BY 3.0), UPS MD-11 wet landing PDX (CC BY 3.0), HKIA landing (CC BY-SA 4.0).",
+  "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session. Raat row should read Live (Instagram/Facebook); the daily STATS run or the owner can add it."
  }
 ]
