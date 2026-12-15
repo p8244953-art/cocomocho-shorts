@@ -1,0 +1,177 @@
+{
+ "title": "Stockbridge Damper on Power Lines ⚡ | बिजली के तारों पर ये डम्बल क्यों? #shorts",
+ "hook_text": "तारों पर ये डम्बल क्यों?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Inspection pylône.webm",
+   "start": 25,
+   "dur": 12,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "Aérovue",
+   "source": "https://commons.wikimedia.org/wiki/File:Inspection_pyl%C3%B4ne.webm"
+  },
+  {
+   "id": "c2",
+   "commons": "File:REN overhead power line maintenance PT 2018 E.webm",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 2.0",
+   "credit": "Fernando Moital",
+   "source": "https://commons.wikimedia.org/wiki/File:REN_overhead_power_line_maintenance_PT_2018_E.webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Inspection pylône.webm",
+   "start": 128,
+   "dur": 10,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "Aérovue",
+   "source": "https://commons.wikimedia.org/wiki/File:Inspection_pyl%C3%B4ne.webm"
+  }
+ ],
+ "photos": [
+  {
+   "id": "p1",
+   "commons": "File:Stockbridge damper on 150kV power line Maarheeze - Eindhoven Oost.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "representative": false,
+   "file": "photos/p1.jpg",
+   "license": "CC BY-SA 4.0",
+   "credit": "Alex P. Kok",
+   "source": "https://commons.wikimedia.org/wiki/File:Stockbridge_damper_on_150kV_power_line_Maarheeze_-_Eindhoven_Oost.jpg"
+  },
+  {
+   "id": "p2",
+   "commons": "File:Close-up of a stockbridge damper in Svente Parish, Latvia.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "file": "photos/p2.jpg",
+   "license": "CC BY 3.0",
+   "credit": "alinco_fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_stockbridge_damper_in_Svente_Parish,_Latvia.jpg"
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "हाई-टेंशन बिजली के तारों पर ये डम्बल जैसी चीज़ क्यों लटकती है?",
+   "cap": "हल्की हवा भी तार हिला देती है!",
+   "shot": "p1",
+   "arrows": [
+    [
+     0.5,
+     0.5,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "क्योंकि हल्की सी हवा भी तार के पीछे छोटे-छोटे भंवर बनाती है।",
+   "cap": "हवा के भंवर",
+   "shot": "c1"
+  },
+  {
+   "id": 3,
+   "spoken": "इनसे तार ऊपर-नीचे काँपता है, एक सेकंड में डेढ़ सौ बार तक!",
+   "cap": "हर सेकंड 3 से 150 बार!",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 150,
+    "unit": "बार",
+    "label": "हर सेकंड तक कंपन",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "सालों तक ऐसे काँपने से क्लैम्प के पास तार के धागे थककर टूटने लगते हैं।",
+   "cap": "धातु थककर टूटती है",
+   "shot": "c2"
+  },
+  {
+   "id": 5,
+   "spoken": "ये डम्बल वही कंपन पकड़कर खुद झूलता है, और उसकी ताक़त ख़त्म कर देता है।",
+   "cap": "कंपन की ताक़त ख़त्म",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "हवा से तार काँपा",
+     "डम्बल झूला",
+     "ताक़त ख़त्म",
+     "तार सुरक्षित"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "इसे जॉर्ज स्टॉकब्रिज ने बनाया, और उन्नीस सौ अट्ठाईस में पेटेंट मिला।",
+   "cap": "स्टॉकब्रिज डैम्पर",
+   "shot": "p2",
+   "big": "1928"
+  },
+  {
+   "id": 7,
+   "spoken": "यानी ये डम्बल नहीं, तार का शॉक एब्ज़ॉर्बर है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "तार का शॉक एब्ज़ॉर्बर!",
+   "shot": "c3"
+  }
+ ],
+ "why_viral": "Everyday Indian sight nobody understands: the small 'dumbbells' hanging on every high-tension line along highways and rail tracks. Saturation check (YouTube search region IN, Hindi, short, 'बिजली के तारों पर डम्बल क्यों लगाते हैं'): only 2 Hindi Shorts ask it (under 8). Rejected as saturated: bridge expansion joint gaps (25 Hindi Shorts, many this week), sea tetrapods (14).",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Stockbridge_damper",
+  "https://patents.google.com/patent/US1675391",
+  "https://technav.ieee.org/topic/aeolian-vibration/"
+ ],
+ "thumb": {
+  "shot": "p1",
+  "t": 0,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "हाई-टेंशन लाइन",
+  "main": [
+   "तारों पर ये",
+   "डम्बल क्यों?!"
+  ],
+  "big": "150 बार/सेकंड!",
+  "big_xy": [
+   0.5,
+   0.7
+  ],
+  "arrows": [
+   [
+    0.33,
+    0.565,
+    -160
+   ]
+  ]
+ },
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}

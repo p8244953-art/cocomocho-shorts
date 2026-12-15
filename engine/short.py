@@ -40,7 +40,7 @@ S = json.load(open(os.path.join(PROJ, 'script.json'))) if PROJ else None
 PH = {p['id']: p for p in S.get('photos', [])} if S else {}
 OUT = os.path.join(PROJ, 'out') if PROJ else None
 
-UA = {'User-Agent': 'cocomocho-shorts/1.0 (educational shorts; Wikimedia Commons reuse with credit)'}
+UA = {'User-Agent': 'EngFactShorts/1.0 (https://github.com/p8244953-art/cocomocho-shorts; educational shorts, Wikimedia Commons reuse with credit)'}
 def fetch(url, tries=8):
     import urllib.request, urllib.error
     for k in range(tries):
