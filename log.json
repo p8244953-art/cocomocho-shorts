@@ -296,5 +296,30 @@
    "https://en.wikipedia.org/wiki/Canadair_CL-415"
   ],
   "note": "Saturation check: 0 Hindi Shorts on the water-scooping plane question. Rejected as saturated: lighthouse range, winglets, bridge expansion joints, wind turbine 3 blades, Maeslantkering, ship launching. Commons search API 'too busy' all run and heavy 429s; files found via category and allpages prefix listing."
+ },
+ {
+  "date": "2026-12-15",
+  "time_ist": "12:15",
+  "run": "2026-12-15-s2",
+  "slot": 2,
+  "topic": "Why de-icing fluid is sprayed on airplanes in winter: sandpaper-like frost can cut wing lift up to 30% and raise drag 40%; heated glycol+water fluid removes ice, thickened fluid stops new ice and shears off in the takeoff roll",
+  "title": "Airplane De-icing Explained ✈️❄️ | प्लेन पर ये घोल क्यों छिड़कते हैं? #shorts",
+  "status": "FAILED: YouTube upload",
+  "length_s": 37.2,
+  "visuals": "2 CC BY-SA 4.0 Commons 1080p clips (Frankfurt de-icing by Olga Ernst, used as 2 segments; Cincinnati de-icing by Antony-22) + 2 INFO graphics (counter 30%, steps)",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 237 credits (~26,330 left); take 37.3 s so lines sped up 5% (atempo 1.05)",
+  "youtube": null,
+  "youtube_error": "youtube_upload_video returned \"('The server returned 429 (Too Many Requests)', 60)\" 4 times (11:52-12:00 IST: raw.githubusercontent link x3, jsDelivr link x1, waits of 1 and 3 min). Default connection confirmed as Eng Fact (UCK588er8Y9ms6PUUXMvuHcA), videoCount still 0 after each try, so nothing was uploaded. Likely a YouTube/Zapier rate or upload limit on the new Eng Fact connection.",
+  "instagram": "skipped (YouTube upload failed, per runbook)",
+  "facebook": "skipped (YouTube upload failed, per runbook)",
+  "ready_files": "runs/2026-12-15-s2/short.mp4, thumb.jpg, script.json, credits.txt pushed; can be uploaded later without rebuilding",
+  "sources": [
+   "https://aircrafticing.grc.nasa.gov/2_1_2_1.html",
+   "https://www.aopa.org/news-and-media/all-news/2019/march/flight-training-magazine/accident-analysis-frost-free-flight",
+   "https://aircrafticing.grc.nasa.gov/2_3_3_1.html",
+   "https://aircrafticing.grc.nasa.gov/2_3_2_1.html",
+   "https://www.easa.europa.eu/en/node/142252"
+  ],
+  "note": "Saturation check: 4 Hindi Shorts on the de-icing question. Rejected as saturated: train overhead wire zigzag (20+), tower crane climbing (8+), rotary snow plough train (8+)."
  }
 ]
