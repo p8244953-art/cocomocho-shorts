@@ -137,11 +137,17 @@ moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed re
    - Right after the upload, CHECK the channel: GET https://www.googleapis.com/youtube/v3/videos part=snippet id=<new id>
      must show channelId UCK588er8Y9ms6PUUXMvuHcA (Eng Fact). If it shows anything else, log it as a failure and stop
      (do not post to Instagram/Facebook) so the owner can fix the connection.
-   - **If the YouTube upload itself fails** (429 Too Many Requests / "throttled", as on 2026-12-15 on the new channel):
-     try at most twice in total, then STILL do Instagram (9b) and Facebook (9c), and log `"youtube_pending": true`.
+   - **YouTube upload budget (owner's Zapier is on a Pro TRIAL: ~5 YouTube uploads per rolling 24 h, and failed
+     tries seem to count and extend the block).** Before ANY youtube_upload_video call, count in log.json the upload
+     attempts (successful uploads by their time_ist + every time in `youtube_attempts_ist`) in the last 24 hours.
+     If that count is 4 or more, do NOT call it: log `"youtube_pending": true` with the reason and go on to Instagram
+     and Facebook. Log every attempt you make in `youtube_attempts_ist` ("YYYY-MM-DD HH:MM" IST).
+   - **If the YouTube upload itself fails** (429 Too Many Requests / "throttled", as on 2026-12-15):
+     do NOT retry in this run. STILL do Instagram (9b) and Facebook (9c), and log `"youtube_pending": true`.
      At the START of every run (before making a new Short), look in log.json for entries with `youtube_pending: true`
-     and upload the oldest one first (its short.mp4, title, description, tags are in its run folder / script.json);
-     on success set `youtube_pending: false` and its `youtube` link. Max one pending upload per run.
+     and upload the oldest one first (its short.mp4, title, description, tags are in its run folder / script.json),
+     but only if the 24-hour budget above still leaves room for it AND for this run's new Short; otherwise this run's
+     new Short goes first and the pending one waits. On success set `youtube_pending: false` and its `youtube` link.
    - Then set the custom thumbnail: Zapier `youtube_update_video_thumbnail` with video_id and `thumbnail` = the raw
      link of `runs/<id>/thumb.jpg` (under 2 MB). Needs the channel to be phone-verified; if it fails ("verify"/forbidden), log it and go on: the cover is the video's first frame anyway.
 9b. **Instagram Reel (same video, eng_fact_ branding).** After the YouTube upload:

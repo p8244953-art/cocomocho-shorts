@@ -309,7 +309,7 @@
   "visuals": "2 CC BY-SA 4.0 Commons 1080p clips (Frankfurt de-icing by Olga Ernst, used as 2 segments; Cincinnati de-icing by Antony-22) + 2 INFO graphics (counter 30%, steps)",
   "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 237 credits (~26,330 left); take 37.3 s so lines sped up 5% (atempo 1.05)",
   "youtube": null,
-  "youtube_error": "youtube_upload_video returned \"('The server returned 429 (Too Many Requests)', 60)\" 4 times (11:52-12:00 IST: raw.githubusercontent link x3, jsDelivr link x1, waits of 1 and 3 min). Default connection confirmed as Eng Fact (UCK588er8Y9ms6PUUXMvuHcA), videoCount still 0 after each try, so nothing was uploaded. Likely a YouTube/Zapier rate or upload limit on the new Eng Fact connection. | 18:42 IST retry: Zapier 'This action has been throttled without retry.' Channel likely needs phone verification.",
+  "youtube_error": "youtube_upload_video returned \"('The server returned 429 (Too Many Requests)', 60)\" 4 times (11:52-12:00 IST: raw.githubusercontent link x3, jsDelivr link x1, waits of 1 and 3 min). Default connection confirmed as Eng Fact (UCK588er8Y9ms6PUUXMvuHcA), videoCount still 0 after each try, so nothing was uploaded. Likely a YouTube/Zapier rate or upload limit on the new Eng Fact connection. | 18:42 IST retry: Zapier 'This action has been throttled without retry.' Channel likely needs phone verification. | 18:52 and 18:53 retries: throttled again. Cause found: Zapier free/trial accounts get ~5 YouTube uploads per rolling 24 h (YouTube API quota via Zapier); 4 uploads on 2026-12-14/15 + retries hit it.",
   "instagram": "https://www.instagram.com/reel/Dg-Gyq9hha_/ (first try still processing, second posted; one Reel only; username eng_fact_ verified)",
   "facebook": "engfact Page video 1167590729465416",
   "ready_files": "runs/2026-12-15-s2/short.mp4, thumb.jpg, script.json, credits.txt pushed; can be uploaded later without rebuilding",
@@ -321,6 +321,15 @@
    "https://www.easa.europa.eu/en/node/142252"
   ],
   "note": "Saturation check: 4 Hindi Shorts on the de-icing question. Rejected as saturated: train overhead wire zigzag (20+), tower crane climbing (8+), rotary snow plough train (8+).",
-  "youtube_pending": true
+  "youtube_pending": true,
+  "youtube_attempts_ist": [
+   "2026-12-15 11:52",
+   "2026-12-15 11:55",
+   "2026-12-15 11:57",
+   "2026-12-15 12:00",
+   "2026-12-15 18:42",
+   "2026-12-15 18:52",
+   "2026-12-15 18:53"
+  ]
  }
 ]
