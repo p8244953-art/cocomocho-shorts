@@ -25,7 +25,7 @@ W, H, FPS = 1080, 1920, 30
 POPB = '/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'
 ANTON = '/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf'
 RED = (235, 30, 35); YEL = (255, 214, 0); WHITE = (255, 255, 255); BLACK = (0, 0, 0)
-CHANNEL = os.environ.get('SHORT_CHANNEL', 'cocomocho')
+CHANNEL = os.environ.get('SHORT_CHANNEL', 'ENG FACT')
 CTA_WORD = os.environ.get('SHORT_CTA', 'सब्सक्राइब')
 OUT_NAME = os.environ.get('SHORT_OUT', 'short.mp4')
 KOKORO = os.environ.get('KOKORO_DIR', '/home/claude/kokoro')

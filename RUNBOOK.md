@@ -1,7 +1,10 @@
-# cocomocho Shorts: one run = one Short, made and uploaded to YouTube (cocomocho), Instagram (@eng_fact_) and the Facebook Page engfact
+# Eng Fact Shorts: one run = one Short, made and uploaded to YouTube (Eng Fact), Instagram (@eng_fact_) and the Facebook Page engfact
 
 Every scheduled run follows this file exactly. One run makes ONE Short and uploads it to the
-cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
+**Eng Fact** YouTube channel (channel id UCK588er8Y9ms6PUUXMvuHcA, handle @engfact-q6n) through the Zapier
+YouTube connector. Since 2026-12-15 Eng Fact is Zapier's DEFAULT YouTube connection (id 0268f359-289b-8860-a97b-89d3dfdc73f5).
+Do NOT upload to the old channel cocomocho (UC_BQjPIbgiQliznHh8dNUNg, Zapier connection 0260d596-...): the owner
+moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed reach. Connections "YouTube #2/#3/#4" have no channel: never use them.
 
 ## Channel style (do not change without the owner's say-so)
 
@@ -9,7 +12,7 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
   factories, rockets. Indian projects often (people love them), world ones too.
 - Format (FACT RADAR style, never copied), on moving VIDEO CLIPS: one question hook in big Hindi text on top
   ("...कैसे बना?!", "...क्यों डालते हैं?!", "...अंदर क्या है?!"), photo full screen, red arrows on the part
-  being explained (only where the subject stays in place), 1 to 3 big numbers, short yellow Hindi captions, end card "cocomocho / सब्सक्राइब करो".
+  being explained (only where the subject stays in place), 1 to 3 big numbers, short yellow Hindi captions, the "फ़ॉलो करो" line at the end.
 - Language: Hindi. `spoken` is written in Devanagari, numbers in words. Captions are short Devanagari.
 - Voice: ElevenLabs **Samay - Clear Social Media Explainer** (voice_id `SgjhfihPlST9xrf1Z8gG`, model `eleven_v4`),
   the owner's paid Starter plan (commercial use allowed). Fallback when credits are short: Kokoro `hm_omega`
@@ -19,7 +22,7 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
 - NO separate end card. The last line is the payoff on a clip, said in a way that leads back into the first line
   (a loop: e.g. the first line asks "...कैसे?", the last line gives the answer) so viewers rewatch, and then closes
   with "ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!".
-  The engine shows a small "cocomocho • सब्सक्राइब" sticker over the last line by itself. Do not add an END shot.
+  The engine shows a small "ENG FACT • सब्सक्राइब" sticker over the last line by itself. Do not add an END shot.
 
 ## Hook rules for virality
 
@@ -131,8 +134,11 @@ cocomocho YouTube channel (@cocomochooo) through the Zapier YouTube connector.
    - tags: 8 to 12 Hindi + English tags
    - privacy_status: public; made_for_kids: false; category: Science & Technology (resolve the id);
      default_language and default_audio_language: hi; notify_subscribers: true
+   - Right after the upload, CHECK the channel: GET https://www.googleapis.com/youtube/v3/videos part=snippet id=<new id>
+     must show channelId UCK588er8Y9ms6PUUXMvuHcA (Eng Fact). If it shows anything else, log it as a failure and stop
+     (do not post to Instagram/Facebook) so the owner can fix the connection.
    - Then set the custom thumbnail: Zapier `youtube_update_video_thumbnail` with video_id and `thumbnail` = the raw
-     link of `runs/<id>/thumb.jpg` (under 2 MB). Worked on 2026-12-13. If it fails, log the error and go on.
+     link of `runs/<id>/thumb.jpg` (under 2 MB). Needs the channel to be phone-verified; if it fails ("verify"/forbidden), log it and go on: the cover is the video's first frame anyway.
 9b. **Instagram Reel (same video, eng_fact_ branding).** After the YouTube upload:
    - Build the Instagram copy: `SHORT_CHANNEL=eng_fact_ SHORT_CTA=फ़ॉलो SHORT_OUT=reel_ig.mp4 python3 engine/short.py build runs/...`
      (same clips, voice and captions; only the sticker says "eng_fact_ • फ़ॉलो"). Then make the light copy that

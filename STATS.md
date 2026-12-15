@@ -19,7 +19,8 @@ This run ONLY reads stats and writes the Sheet. It never posts, edits, or delete
 ## Steps
 1. `git pull` the repo, read log.json. Every entry with a `youtube` link must have a row (match on the YouTube id in column D).
    Add rows for new entries at the bottom (Date, Slot name from slot 1-4 = Subah/Dopahar/Shaam/Raat, short English topic, links).
-2. YouTube: `youtube_make_api_get_request` GET https://www.googleapis.com/youtube/v3/videos part=statistics, id=<comma list>
+2. YouTube (videos from both channels: cocomocho until 2026-12-15, Eng Fact after; videos.list by id works for both
+   with the default connection): `youtube_make_api_get_request` GET https://www.googleapis.com/youtube/v3/videos part=statistics, id=<comma list>
    (all ids in the sheet, max 50 per call). Write viewCount -> E, likeCount -> F.
 3. Instagram (@eng_fact_, IG user id 17841451789891254 ONLY; never 17841473532226057):
    instagram_for_business_make_api_get_request GET https://graph.facebook.com/v21.0/17841451789891254/media
