@@ -272,5 +272,29 @@
    "https://en.wikipedia.org/wiki/Kalisindh_Thermal_Power_Station"
   ],
   "note": "Saturation check: 1 Hindi Short on the shape question. Rejected as saturated: NASA crawler-transporter, runway numbers, icebreakers, sand in train engines, Falkirk Wheel. Commons search API was 'too busy' all run; clips found via category listing."
+ },
+ {
+  "date": "2026-12-15",
+  "time_ist": "08:51",
+  "run": "2026-12-15-s1",
+  "slot": 1,
+  "topic": "How the Canadair CL-415 water bomber fills up without stopping: skims the sea/lake and scoops 6,137 litres into tanks in its hull in about 12 seconds, then drops it on fires",
+  "title": "Canadair CL-415 Water Scooping Plane ✈️ | ये प्लेन पानी कैसे भरता है? #shorts",
+  "length_s": 37.2,
+  "visuals": "1 CC BY-SA 4.0 Commons 1080p video (Canadair flying, Bojan Marušič) + 4 Commons photos (scooping x3, drop) because the only scooping clips on Commons were 480p, distant and had lens smudges + 2 INFO graphics (counter 6,137 L, steps)",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 242 credits (~26,570 left); take 37.9 s so lines sped up 5% (atempo 1.05)",
+  "youtube": "https://www.youtube.com/shorts/IjyTMRTJg8Y",
+  "youtube_thumbnail": "custom thumb.jpg set",
+  "instagram": "https://www.instagram.com/reel/Dg9C47OiWw5/ (first try 'still processing', not posted after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18273388666307437",
+  "facebook": "engfact Page video 2190589794897987",
+  "sources": [
+   "https://dehavilland.com/dhc-515-firefighter/",
+   "https://dehavilland.com/de-havilland-canadair-515/",
+   "https://newatlas.com/aircraft/dhc-515-firefighting-seaplane-take-on-water-load-12-seconds",
+   "https://novascotia.ca/natr/forestprotection/wildfire/bffsc/lessons/lesson6/waterdrop.asp",
+   "https://en.wikipedia.org/wiki/Canadair_CL-415"
+  ],
+  "note": "Saturation check: 0 Hindi Shorts on the water-scooping plane question. Rejected as saturated: lighthouse range, winglets, bridge expansion joints, wind turbine 3 blades, Maeslantkering, ship launching. Commons search API 'too busy' all run and heavy 429s; files found via category and allpages prefix listing."
  }
 ]
