@@ -72,6 +72,10 @@ moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed re
      compare with something Indians know: कुतुब मीनार 73 m, एफिल टावर 330 m, क्रिकेट पिच 20 m, बस 12 m, हाथी 6 टन),
      `{"kind": "steps", "items": ["<2-4 words>", "...", "..."]}` (how it works, 3-4 steps).
      Never two INFO lines in a row; never INFO for line 1 (the hook needs real motion). Check them on the probe sheet.
+   - **If Wikimedia Commons answers 429 / "too busy" for more than 15 minutes** (happened 2026-12-15 for a whole run):
+     do NOT give up the slot. Build the Short from the engine's own graphics only: every line uses `"shot": "INFO"`
+     (counter / compare / steps; line 1 may be INFO here, use a strong counter or compare for the hook), no credits
+     needed except voice. Log `"visuals": "graphics-only (Commons 429)"`. The owner prefers a graphics Short to no Short.
    - Avoid clips from TV channels or studios even if CC-licensed (ZDF/Terra X, BBC, DW, news): they are also on
      YouTube and get matched as reused content. Prefer clips filmed by individuals, agencies (NASA, ISRO, US Navy,
      Indian Railways/PIB) and Wikimedia contributors.
