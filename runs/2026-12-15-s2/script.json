@@ -1,0 +1,182 @@
+{
+ "title": "Airplane De-icing Explained ✈️❄️ | प्लेन पर ये घोल क्यों छिड़कते हैं? #shorts",
+ "hook_text": "प्लेन पर ये घोल क्यों?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:De-icing of aircraft, Frankfurt Airport.webm",
+   "start": 0,
+   "dur": 22,
+   "focus": [
+    0.85,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY-SA 4.0",
+   "credit": "Olga Ernst",
+   "source": "https://commons.wikimedia.org/wiki/File:De-icing_of_aircraft,_Frankfurt_Airport.webm"
+  },
+  {
+   "id": "c2",
+   "commons": "File:Aircraft deicing at Cincinnati–NKY 2026.webm",
+   "start": 2,
+   "dur": 20,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY-SA 4.0",
+   "credit": "Antony-22",
+   "source": "https://commons.wikimedia.org/wiki/File:Aircraft_deicing_at_Cincinnati%E2%80%93NKY_2026.webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:De-icing of aircraft, Frankfurt Airport.webm",
+   "start": 57,
+   "dur": 20,
+   "focus": [
+    0.8,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY-SA 4.0",
+   "credit": "Olga Ernst",
+   "source": "https://commons.wikimedia.org/wiki/File:De-icing_of_aircraft,_Frankfurt_Airport.webm"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "सर्दी में हवाई जहाज़ पर ये गरम घोल क्यों छिड़कते हैं?",
+   "cap": "30% लिफ़्ट ग़ायब हो सकती है!",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.6,
+     0.45,
+     60
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "क्योंकि पंख पर जमी ज़रा सी बर्फ़ भी ख़तरनाक होती है।",
+   "cap": "पंख पर बर्फ़ = ख़तरा",
+   "shot": "c2"
+  },
+  {
+   "id": 3,
+   "spoken": "रेगमाल जैसी पतली परत भी लिफ़्ट तीस प्रतिशत तक घटा सकती है!",
+   "cap": "लिफ़्ट 30% तक कम!",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 30,
+    "unit": "%",
+    "label": "पंख की लिफ़्ट घट सकती है",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "और हवा का रुकाव, यानी ड्रैग, चालीस प्रतिशत तक बढ़ सकता है।",
+   "cap": "ड्रैग 40% तक ज़्यादा!",
+   "shot": "c3"
+  },
+  {
+   "id": 5,
+   "spoken": "इसलिए पहले गरम ग्लाइकॉल और पानी का घोल बर्फ़ पिघला देता है।",
+   "cap": "गरम ग्लाइकॉल + पानी",
+   "shot": "c1",
+   "clip_from": 10.0
+  },
+  {
+   "id": 6,
+   "spoken": "फिर गाढ़ा घोल लगाते हैं, जो नई बर्फ़ जमने नहीं देता।",
+   "cap": "नई बर्फ़ पर रोक",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "गरम घोल: बर्फ़ हटाओ",
+     "गाढ़ा घोल: नई बर्फ़ रोको",
+     "टेकऑफ़: घोल उड़ जाता है"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "और टेकऑफ़ की दौड़ में हवा इसे पंखों से उड़ा देती है।",
+   "cap": "टेकऑफ़ पर घोल ग़ायब",
+   "shot": "c2",
+   "clip_from": 9.0
+  },
+  {
+   "id": 8,
+   "spoken": "यानी ये घोल पंख को बर्फ़ से बचाने वाला कवच है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "बर्फ़ से बचाने वाला कवच!",
+   "shot": "c1",
+   "clip_from": 2.0
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 1.0,
+  "zoom": 1.15,
+  "center": [
+   0.5,
+   0.45
+  ],
+  "top": "सर्दी में एयरपोर्ट",
+  "main": [
+   "पंख पर ये",
+   "घोल क्यों?!"
+  ],
+  "big": "30% लिफ़्ट कम!",
+  "big_xy": [
+   0.5,
+   0.68
+  ],
+  "arrows": [
+   [
+    0.85,
+    0.53,
+    25
+   ]
+  ]
+ },
+ "why_viral": "Seasonal (winter, mid-December) and an everyday-flyer visual: orange fluid sprayed on wings. Saturation check (YouTube search region IN, Hindi, short, 'हवाई जहाज़ पर पानी क्यों छिड़कते हैं de-icing'): only 4 Hindi Shorts on the question (under 8). Rejected as saturated today: train overhead wire zigzag (20+ Hindi Shorts), tower crane climbing (8+), rotary snow plough train (8+). Two 1080p CC BY-SA clips by individuals (Frankfurt, Cincinnati) show the spray in motion.",
+ "description": "Why is hot de-icing fluid sprayed on airplanes in winter? Aircraft de-icing and anti-icing explained in Hindi – सर्दी में हवाई जहाज़ पर ये घोल क्यों छिड़कते हैं?",
+ "tags": [
+  "हवाई जहाज़",
+  "डी-आइसिंग",
+  "प्लेन फैक्ट्स",
+  "इंजीनियरिंग",
+  "aircraft de-icing",
+  "airplane deicing",
+  "deicing fluid",
+  "anti-icing",
+  "aviation facts",
+  "engineering facts",
+  "hindi facts",
+  "winter flights"
+ ],
+ "sources": [
+  "https://aircrafticing.grc.nasa.gov/2_1_2_1.html",
+  "https://www.aopa.org/news-and-media/all-news/2019/march/flight-training-magazine/accident-analysis-frost-free-flight",
+  "https://aircrafticing.grc.nasa.gov/2_3_3_1.html",
+  "https://aircrafticing.grc.nasa.gov/2_3_2_1.html",
+  "https://www.easa.europa.eu/en/node/142252"
+ ],
+ "fact_notes": {
+  "sandpaper-like roughness: lift down up to 30%, drag up 40%": "NASA Pilot's Guide to Ground Icing 2_1_2_1 ('similar to medium or coarse sandpaper ... reduce maximum wing lift by as much as 30% ... increase lift-induced drag by 40%'); AOPA quoting FAA ('reduce maximum lift by as much as 30 percent and increase drag by 40 percent')",
+  "even a little ice on wings is dangerous": "NASA 2_1_2_1; EASA 'decreased aerodynamic and operational efficiency'",
+  "first step: heated glycol + water fluid removes ice": "NASA 2_3_3_1 Type I 'always applied heated and diluted'; 2_3_2_1 fluids are glycol + water + additives",
+  "then thickened fluid stops new ice": "NASA 2_3_3_1 Type IV 'thickening agents to increase viscosity', 'remain on the aircraft longer to absorb and melt the frost or freezing precipitation', 'only for anti-icing'",
+  "fluid shears off in the takeoff run": "NASA 2_3_2_1 'blow or shear off the wing & tail surfaces during the take-off roll'; 2_3_3_1 'shear the fluid off'",
+  "dropped (not confirmed)": "fluid colours and exact spray temperature; India/Srinagar de-icing"
+ },
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
