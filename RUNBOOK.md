@@ -137,6 +137,11 @@ moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed re
    - Right after the upload, CHECK the channel: GET https://www.googleapis.com/youtube/v3/videos part=snippet id=<new id>
      must show channelId UCK588er8Y9ms6PUUXMvuHcA (Eng Fact). If it shows anything else, log it as a failure and stop
      (do not post to Instagram/Facebook) so the owner can fix the connection.
+   - **If the YouTube upload itself fails** (429 Too Many Requests / "throttled", as on 2026-12-15 on the new channel):
+     try at most twice in total, then STILL do Instagram (9b) and Facebook (9c), and log `"youtube_pending": true`.
+     At the START of every run (before making a new Short), look in log.json for entries with `youtube_pending: true`
+     and upload the oldest one first (its short.mp4, title, description, tags are in its run folder / script.json);
+     on success set `youtube_pending: false` and its `youtube` link. Max one pending upload per run.
    - Then set the custom thumbnail: Zapier `youtube_update_video_thumbnail` with video_id and `thumbnail` = the raw
      link of `runs/<id>/thumb.jpg` (under 2 MB). Needs the channel to be phone-verified; if it fails ("verify"/forbidden), log it and go on: the cover is the video's first frame anyway.
 9b. **Instagram Reel (same video, eng_fact_ branding).** After the YouTube upload:
