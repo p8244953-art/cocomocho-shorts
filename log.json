@@ -333,5 +333,31 @@
   ],
   "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA)",
   "youtube_note": "Uploaded manually by the owner from the YouTube app at 19:17 IST (title \"kya apko ye pata tha???\"); not a Zapier upload, does not count against the Zapier budget."
+ },
+ {
+  "date": "2026-12-15",
+  "time_ist": "20:24",
+  "run": "2026-12-15-s3",
+  "slot": 3,
+  "topic": "Why small 'dumbbells' (Stockbridge dampers) hang on high-tension power lines: light wind sheds vortices behind the conductor, aeolian vibration 3-150 Hz; years of it fatigue-break strands near the clamps; the damper's weights swing and dissipate the energy; George H. Stockbridge, US patent 1,675,391 (3 July 1928)",
+  "title": "Stockbridge Damper on Power Lines ⚡ | बिजली के तारों पर ये डम्बल क्यों? #shorts",
+  "status": "POSTED on Instagram + Facebook; YouTube pending (24h Zapier upload budget used up)",
+  "length_s": 37.7,
+  "visuals": "2 Commons photos of real Stockbridge dampers (Alex P. Kok CC BY-SA 4.0, alinco_fan CC BY 3.0; 960 px thumbs, upload.wikimedia.org rate-limited us for ~1 h) + clips: REN linemen on HV line 1080p (Fernando Moital CC BY 2.0), Aérovue pylon drone flight 480p derivative, 2 segments (CC BY 3.0) + 2 INFO graphics (counter 150, steps)",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 238 credits (~26,100 left)",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [],
+  "youtube_error": "Not attempted: runbook upload budget. Zapier upload attempts in the last 24 h at 20:18 IST = 9 (12-14 23:20, 12-15 08:51, and s2's 7 tries 11:52-18:53), limit 4. Upload this run's short.mp4 in a later run when the budget allows.",
+  "instagram": "https://www.instagram.com/reel/Dg-R_1aTowN/ (first try 'still processing', not posted after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18095039405701329",
+  "facebook": "engfact Page video 3098361807167509",
+  "ready_files": "runs/2026-12-15-s3/short.mp4, thumb.jpg, script.json, credits.txt pushed; upload later without rebuilding",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stockbridge_damper",
+   "https://patents.google.com/patent/US1675391",
+   "https://technav.ieee.org/topic/aeolian-vibration/"
+  ],
+  "note": "Saturation check: 2 Hindi Shorts on the question. Rejected as saturated: bridge expansion joints (25), sea tetrapods (14). Engine User-Agent changed to include a contact URL (Wikimedia robot policy 429s)."
  }
 ]
