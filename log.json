@@ -341,13 +341,15 @@
   "slot": 3,
   "topic": "Why small 'dumbbells' (Stockbridge dampers) hang on high-tension power lines: light wind sheds vortices behind the conductor, aeolian vibration 3-150 Hz; years of it fatigue-break strands near the clamps; the damper's weights swing and dissipate the energy; George H. Stockbridge, US patent 1,675,391 (3 July 1928)",
   "title": "Stockbridge Damper on Power Lines ⚡ | बिजली के तारों पर ये डम्बल क्यों? #shorts",
-  "status": "POSTED on Instagram + Facebook; YouTube pending (24h Zapier upload budget used up)",
+  "status": "POSTED on YouTube (uploaded 2026-12-16 22:45 IST by the s4 run), Instagram + Facebook",
   "length_s": 37.7,
   "visuals": "2 Commons photos of real Stockbridge dampers (Alex P. Kok CC BY-SA 4.0, alinco_fan CC BY 3.0; 960 px thumbs, upload.wikimedia.org rate-limited us for ~1 h) + clips: REN linemen on HV line 1080p (Fernando Moital CC BY 2.0), Aérovue pylon drone flight 480p derivative, 2 segments (CC BY 3.0) + 2 INFO graphics (counter 150, steps)",
   "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 238 credits (~26,100 left)",
-  "youtube": null,
-  "youtube_pending": true,
-  "youtube_attempts_ist": [],
+  "youtube": "https://www.youtube.com/shorts/nYVAqOYtHm8",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2026-12-16 22:45"
+  ],
   "youtube_error": "Not attempted: runbook upload budget. Zapier upload attempts in the last 24 h at 20:18 IST = 9 (12-14 23:20, 12-15 08:51, and s2's 7 tries 11:52-18:53), limit 4. Upload this run's short.mp4 in a later run when the budget allows.",
   "instagram": "https://www.instagram.com/reel/Dg-R_1aTowN/ (first try 'still processing', not posted after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
   "ig_media_id": "18095039405701329",
@@ -359,7 +361,8 @@
    "https://technav.ieee.org/topic/aeolian-vibration/"
   ],
   "note": "Saturation check: 2 Hindi Shorts on the question. Rejected as saturated: bridge expansion joints (25), sea tetrapods (14). Engine User-Agent changed to include a contact URL (Wikimedia robot policy 429s).",
-  "sheet": "Not updated: Claude Docs read of the Sheet (3cea1b09-...) returned 'access denied' from this scheduled cloud session; the daily STATS run or the owner can add the row."
+  "sheet": "Not updated: Claude Docs read of the Sheet (3cea1b09-...) returned 'access denied' from this scheduled cloud session; the daily STATS run or the owner can add the row.",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) verified"
  },
  {
   "date": "2026-12-15",
