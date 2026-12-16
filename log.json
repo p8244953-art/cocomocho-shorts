@@ -507,5 +507,35 @@
   ],
   "note": "Saturation check (YouTube API search region IN, hi, short): 3 Hindi Shorts on the zinc-anode question, under 8. Rejected as saturated: road cat's eye studs (15+); bridge expansion joints (6, borderline).",
   "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session (same as s2). Shaam row should read Live (Instagram/Facebook; YouTube pending)."
+ },
+ {
+  "date": "2026-12-16",
+  "time_ist": "23:03",
+  "run": "2026-12-16-s4",
+  "slot": 4,
+  "topic": "Why road tunnels have so many bright lights at the entrance: daylight outside (8,000+ cd/m2) can be ~800x the tunnel interior (~10 cd/m2); eyes coming from sunlight see a 'black hole'; adapting from very bright light can take up to half a minute; so the threshold zone is lit brightest and light steps down (about 10x per 2-3 s); an outside luminance meter adjusts the entrance lights",
+  "title": "Tunnel Entrance Lights Explained 🚗 | सुरंग के मुँह पर इतनी लाइटें क्यों? #shorts",
+  "status": "POSTED on YouTube, Instagram + Facebook",
+  "length_s": 37.1,
+  "visuals": "graphics-only (Commons 429): Commons API answered 429 'too many requests' 22:45-23:00 IST (15+ min). 2 own drawn illustrations (tunnel portal, tunnel interior) + 3 INFO graphics (compare 10 vs 8000 cd/m2, counter 30 s, steps).",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 220 credits (~23,430 left), no speed-up",
+  "youtube": "https://www.youtube.com/shorts/guF9GWfeZ6w",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2026-12-16 23:03"
+  ],
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) verified by videos GET",
+  "thumbnail": "custom thumbnail failed: 'authenticated user doesn't have permissions to upload and set custom video thumbnails' (channel needs phone verification); cover is the video's first frame",
+  "instagram": "https://www.instagram.com/reel/DhBJsMozMty/ (first try 'still processing', not posted after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18033965738876882",
+  "facebook": "engfact Page video 2189531078619462",
+  "also_this_run": "Pending 2026-12-15-s3 (Stockbridge damper) uploaded to YouTube at 22:45 IST: https://www.youtube.com/shorts/nYVAqOYtHm8 (Eng Fact verified). Still pending: 2026-12-15-s4-b, 2026-12-16-s1, 2026-12-16-s3 (24h budget now 3 attempts: 12-16 12:00, 22:45, 23:03).",
+  "sources": [
+   "https://www.swov.nl/system/files/publication-downloads/r-88-18.pdf",
+   "https://international.fhwa.dot.gov/euroroadlighting/05.cfm",
+   "https://acris.aalto.fi/ws/portalfiles/portal/44821709/ELEC_He_Influences_of_Tunnel_Lighting_DISPLA.pdf"
+  ],
+  "note": "Saturation check: tunnel entrance lights 0 Hindi Shorts. Rejected: train sand boxes (20+), aircraft static wicks (~10), metro third rail (10+), bow thrusters (~6, another ship topic today).",
+  "sheet": "Not updated: no Google Sheets connection reachable from this scheduled cloud session (same as s3); the daily STATS run or the owner can add the rows (this video + 12-15-s3 YouTube link)."
  }
 ]
