@@ -1,0 +1,201 @@
+{
+ "title": "Sacrificial Zinc Anode on Ship Hull 🚢 | जहाज़ पर ये टुकड़े क्यों? #shorts",
+ "hook_text": "जहाज़ पर ये टुकड़े क्यों?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:10-9 西斯本恆河快輪 SEASPAN GANGES (S2進港→1109碼頭) 船籍香港HK 航線全貨櫃美國.webm",
+   "start": 122,
+   "dur": 8,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "火車柏",
+   "source": "https://commons.wikimedia.org/wiki/File:10-9_%E8%A5%BF%E6%96%AF%E6%9C%AC%E6%81%86%E6%B2%B3%E5%BF%AB%E8%BC%AA_SEASPAN_GANGES_(S2%E9%80%B2%E6%B8%AF%E2%86%921109%E7%A2%BC%E9%A0%AD)_%E8%88%B9%E7%B1%8D%E9%A6%99%E6%B8%AFHK_%E8%88%AA%E7%B7%9A%E5%85%A8%E8%B2%A8%E6%AB%83%E7%BE%8E%E5%9C%8B.webm",
+   "credit_latin": "Huoche Bai (Commons user)"
+  },
+  {
+   "id": "c2",
+   "commons": "File:10-9 西斯本恆河快輪 SEASPAN GANGES (S2進港→1109碼頭) 船籍香港HK 航線全貨櫃美國.webm",
+   "start": 20,
+   "dur": 8,
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "火車柏",
+   "source": "https://commons.wikimedia.org/wiki/File:10-9_%E8%A5%BF%E6%96%AF%E6%9C%AC%E6%81%86%E6%B2%B3%E5%BF%AB%E8%BC%AA_SEASPAN_GANGES_(S2%E9%80%B2%E6%B8%AF%E2%86%921109%E7%A2%BC%E9%A0%AD)_%E8%88%B9%E7%B1%8D%E9%A6%99%E6%B8%AFHK_%E8%88%AA%E7%B7%9A%E5%85%A8%E8%B2%A8%E6%AB%83%E7%BE%8E%E5%9C%8B.webm",
+   "credit_latin": "Huoche Bai (Commons user)"
+  },
+  {
+   "id": "c3",
+   "commons": "File:10-9 西斯本恆河快輪 SEASPAN GANGES (S2進港→1109碼頭) 船籍香港HK 航線全貨櫃美國.webm",
+   "start": 205,
+   "dur": 10,
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "火車柏",
+   "source": "https://commons.wikimedia.org/wiki/File:10-9_%E8%A5%BF%E6%96%AF%E6%9C%AC%E6%81%86%E6%B2%B3%E5%BF%AB%E8%BC%AA_SEASPAN_GANGES_(S2%E9%80%B2%E6%B8%AF%E2%86%921109%E7%A2%BC%E9%A0%AD)_%E8%88%B9%E7%B1%8D%E9%A6%99%E6%B8%AFHK_%E8%88%AA%E7%B7%9A%E5%85%A8%E8%B2%A8%E6%AB%83%E7%BE%8E%E5%9C%8B.webm",
+   "credit_latin": "Huoche Bai (Commons user)"
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "जहाज़ के नीचे ये धातु के टुकड़े क्यों लगाते हैं?",
+   "cap": "ये जानबूझकर गलने दिए जाते हैं!",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.5,
+     0.455,
+     -90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "समुद्र का खारा पानी बिजली चलाता है, और स्टील को धीरे-धीरे खा जाता है।",
+   "cap": "खारा पानी = जंग की बैटरी",
+   "shot": "c2"
+  },
+  {
+   "id": 3,
+   "spoken": "दो सौ साल पहले, अठारह सौ चौबीस में, हम्फ्री डेवी ने तोड़ निकाला।",
+   "cap": "1824: सर हम्फ्री डेवी",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 200,
+    "unit": "साल",
+    "label": "पुरानी तरकीब (सन् 1824)",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "तले पर ज़िंक के ब्लॉक लगते हैं, जो स्टील से ज़्यादा एक्टिव है।",
+   "cap": "ये चाँदी जैसे ब्लॉक = ज़िंक",
+   "shot": "p4",
+   "arrows": [
+    [
+     0.71,
+     0.49,
+     0
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "spoken": "अब जंग स्टील की जगह ज़िंक को लगती है, स्टील बच जाता है।",
+   "cap": "ज़िंक गलता है, स्टील नहीं",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "खारा पानी = बैटरी",
+     "ज़िंक देता इलेक्ट्रॉन",
+     "ज़िंक गलता है",
+     "स्टील सुरक्षित"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "ड्राई डॉक में घिसे हुए ब्लॉक निकालकर नए लगा दिए जाते हैं।",
+   "cap": "नया ज़िंक ब्लॉक",
+   "shot": "p3"
+  },
+  {
+   "id": 7,
+   "spoken": "यानी ज़िंक खुद गलकर पूरे जहाज़ को बचाता है। ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "इसे कहते हैं बलि का एनोड!",
+   "shot": "c3"
+  }
+ ],
+ "photos": [
+  {
+   "id": "p3",
+   "commons": "File:Opferanode neu - Nordic während Revisionsaufenthalt im Schwimmdock 2020.JPG",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "representative": true,
+   "file": "photos/p3.jpg",
+   "license": "CC BY-SA 4.0",
+   "credit": "Kleiner Stampfi",
+   "source": "https://commons.wikimedia.org/wiki/File:Opferanode_neu_-_Nordic_w%C3%A4hrend_Revisionsaufenthalt_im_Schwimmdock_2020.JPG"
+  },
+  {
+   "id": "p4",
+   "commons": "File:Nordic - Heckansicht mit Propeller, Rudern und Opferanoden - Bild 3.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "file": "photos/p4.jpg",
+   "license": "CC BY-SA 4.0",
+   "credit": "Kleiner Stampfi",
+   "source": "https://commons.wikimedia.org/wiki/File:Nordic_-_Heckansicht_mit_Propeller,_Rudern_und_Opferanoden_-_Bild_3.JPG"
+  }
+ ],
+ "thumb": {
+  "shot": "p4",
+  "t": 0,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "समुद्री जहाज़",
+  "main": [
+   "जहाज़ पर ये",
+   "टुकड़े क्यों?!"
+  ],
+  "big": "200 साल पुराना राज़!",
+  "big_xy": [
+   0.5,
+   0.675
+  ],
+  "arrows": [
+   [
+    0.72,
+    0.5,
+    -25
+   ]
+  ]
+ },
+ "why_viral": "Everyone who has seen a ship in dry dock (or a photo of one) sees the silver blocks on the red hull; few know why. Counter-intuitive hook: the metal is meant to corrode. Saturation check (YouTube API search region IN, hi, short, 'जहाज़ पर ज़िंक ब्लॉक क्यों sacrificial anode ship'): 3 Hindi Shorts on it (with@VIJAYKUMAR, Physics Dost, Fact Patri), under 8. Rejected as saturated: bridge expansion joint teeth (6 Hindi, borderline), road cat's eye studs (15+).",
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "tags": [
+  "sacrificial anode",
+  "zinc anode",
+  "ship hull",
+  "cathodic protection",
+  "जहाज़",
+  "ज़िंक",
+  "जंग",
+  "ship facts",
+  "engineering facts",
+  "hindi facts",
+  "dry dock",
+  "shorts"
+ ],
+ "sources": [
+  "https://www.icorr.org/200-years-on-sir-humphry-davy-and-cathodic-protection/ (Davy, Royal Society Jan 1824, zinc/iron protecting copper sheathing, HMS Samarang)",
+  "https://en.wikipedia.org/wiki/Cathodic_protection (first described by Davy 1824, HMS Samarang; ships use galvanic anodes on the hull, easy to replace; anodes are zinc/aluminium/magnesium alloys)",
+  "https://en.wikipedia.org/wiki/Galvanic_anode (anode corrodes, 'sacrificed' to protect the structure; ship hulls; must be inspected/replaced in normal maintenance)",
+  "https://ww2.eagle.org/content/dam/eagle/rules-and-guides/current/conventional_ocean_service/289_cathodicprotectionofships_2017/cathodic-protection-gn-dec17.pdf (ABS Guidance Notes on Cathodic Protection of Ships 2017: anodes designed for the dry-docking interval; steel protected at -0.80 V vs Ag/AgCl; anodes are alloys of aluminium, zinc or magnesium)"
+ ]
+}
