@@ -445,5 +445,35 @@
   ],
   "note": "Saturation check (YouTube API search region IN, hi, short): 1 Hindi Short on the same question, 1 related (front+back engines). Reused the researched script of the failed 2026-12-15-s4; facts re-verified (Wikipedia Thal Ghat, Deccan Herald/PTI 11 Feb 2023, indiarailinfo FAQ).",
   "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session (also rows 3-5 reset not done). Subah row should read Live (Instagram/Facebook; YouTube pending)."
+ },
+ {
+  "date": "2026-12-16",
+  "time_ist": "12:09",
+  "run": "2026-12-16-s2",
+  "slot": 2,
+  "topic": "Why railway bridges have guard rails (two extra rails inside the track): IRPWM 2020 para 228 requires them on all girder bridges; 250 ± 50 mm from the running rail; run 1825 mm beyond the ballast wall, then bent over 4875 mm to meet in the middle (the V seen before bridges); a derailed coach's wheels stay between them so it keeps in line and does not strike the bridge structure",
+  "title": "Railway Bridge Guard Rails 🚆 | पुल पर ये दो पटरियाँ क्यों? #shorts",
+  "status": "POSTED on Instagram + Facebook; YouTube pending (upload returned 429)",
+  "length_s": 36.9,
+  "visuals": "3 Commons clips, all representative (not Indian bridges): Kapchagay bridge cab view 720p (Sport Rulit, CC BY 3.0) used as 3 segments (guard rails converging into V, on bridge, small bridge); Salmon Bay truss bridge freight train 1080p (Steven Pavlov, CC BY-SA 4.0); Geissloch viaduct 1080p (Gestumblindi, CC BY-SA 4.0) + 2 INFO graphics (counter 250 mm, steps). Commons search was 'too busy' all run; clips found via category listing. Note: Sport Rulit also posts on YouTube, small reused-content match risk.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 249 credits (~23,877 left); lines sped up 4% (atempo 1.04) to fit 38 s",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [
+   "2026-12-16 12:00"
+  ],
+  "youtube_error": "youtube_upload_video returned \"('The server returned 429 (Too Many Requests)', 60)\" at 12:00 IST; not retried. Budget count at that moment was 3-4 (18:42, 18:52, 18:53 of 12-15, plus 12-15 12:00 right on the 24 h edge), so the Zapier trial block is still on. short.mp4, thumb.jpg, script.json, credits.txt pushed; upload in a later run. Pending queue (oldest first): 2026-12-15-s3, 2026-12-15-s4-b, 2026-12-16-s1, 2026-12-16-s2.",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
+  "instagram": "https://www.instagram.com/reel/Dg_96CFBukj/ (first try 'still processing', not posted after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18036905108681358",
+  "facebook": "engfact Page video 2422457355166301",
+  "ready_files": "runs/2026-12-16-s2/short.mp4, thumb.jpg, script.json, credits.txt, reel_ig_720.mp4",
+  "sources": [
+   "https://chandstudypoint.in/wp-content/uploads/2024/09/NEWIRPWM-UPTO-ACS22.pdf (Indian Railways Permanent Way Manual 2020, para 228: guard rails on all girder bridges; clearance 250 ± 50 mm; 1825 mm outside ballast wall; 4875 mm bent to meet at middle of track)",
+   "https://en.wikipedia.org/wiki/Guard_rail_(rail_transport) (purpose: prevents a derailed train from striking and damaging bridge components; keeps derailed wheels in line)",
+   "https://ircep.gov.in/files/TECH_DIARY_2021.pdf (IR Tech Diary: ballasted deck bridges with 52 kg guard rail)"
+  ],
+  "note": "Saturation check (YouTube API search region IN, hi, short): 3 Hindi Shorts on the bridge guard rail question + 1 related, under 8. Rejected as saturated: loco sand box (20+), red ship hull (20+).",
+  "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session. Dopahar row should read Live (Instagram/Facebook; YouTube pending)."
  }
 ]
