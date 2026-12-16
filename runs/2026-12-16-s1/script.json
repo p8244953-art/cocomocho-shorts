@@ -1,0 +1,187 @@
+{
+ "title": "Banker Engine Kasara Ghat 🚆 | ट्रेन को पीछे से धक्का क्यों? #shorts",
+ "hook_text": "पीछे से धक्का क्यों?!",
+ "clips": [
+  {
+   "commons": "File:WAG9 and WAG5 electric locomotives with freight trains and WDM2A diesel bankers - Indian Railways.webm",
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "Loco Lover",
+   "source": "https://commons.wikimedia.org/wiki/File:WAG9_and_WAG5_electric_locomotives_with_freight_trains_and_WDM2A_diesel_bankers_-_Indian_Railways.webm",
+   "id": "c1",
+   "start": 117,
+   "dur": 14,
+   "focus": [
+    0.12,
+    0.5
+   ]
+  },
+  {
+   "commons": "File:WAG9 and WAG5 electric locomotives with freight trains and WDM2A diesel bankers - Indian Railways.webm",
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "Loco Lover",
+   "source": "https://commons.wikimedia.org/wiki/File:WAG9_and_WAG5_electric_locomotives_with_freight_trains_and_WDM2A_diesel_bankers_-_Indian_Railways.webm",
+   "id": "c2",
+   "start": 1,
+   "dur": 6,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "commons": "File:WAG9 and WAG5 electric locomotives with freight trains and WDM2A diesel bankers - Indian Railways.webm",
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "Loco Lover",
+   "source": "https://commons.wikimedia.org/wiki/File:WAG9_and_WAG5_electric_locomotives_with_freight_trains_and_WDM2A_diesel_bankers_-_Indian_Railways.webm",
+   "id": "c3",
+   "start": 42,
+   "dur": 6,
+   "focus": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "commons": "File:WAG9 and WAG5 electric locomotives with freight trains and WDM2A diesel bankers - Indian Railways.webm",
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "Loco Lover",
+   "source": "https://commons.wikimedia.org/wiki/File:WAG9_and_WAG5_electric_locomotives_with_freight_trains_and_WDM2A_diesel_bankers_-_Indian_Railways.webm",
+   "id": "c4",
+   "start": 294.8,
+   "dur": 6,
+   "focus": [
+    0.6,
+    0.5
+   ]
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "घाट पर इस ट्रेन को पीछे से इंजन धक्का क्यों दे रहे हैं?",
+   "cap": "पीछे दो-तीन इंजन तक!",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.5,
+     0.36,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये है कसारा घाट, जहाँ हर सैंतीस मीटर पर पटरी एक मीटर चढ़ती है!",
+   "cap": "भारत की सबसे खड़ी रेल चढ़ाई",
+   "shot": "c2",
+   "big": "1 : 37"
+  },
+  {
+   "id": 3,
+   "spoken": "करीब पंद्रह किलोमीटर में ट्रेन कुतुब मीनार से चार गुना ऊपर चढ़ जाती है।",
+   "cap": "296 मीटर की चढ़ाई",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "कुतुब मीनार",
+     73
+    ],
+    "b": [
+     "कसारा घाट चढ़ाई",
+     296
+    ],
+    "unit": "मीटर"
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "अगर सारा ज़ोर आगे का इंजन लगाए, तो डिब्बों के कपलर टूट सकते हैं।",
+   "cap": "कपलर टूटने का ख़तरा",
+   "shot": "c3"
+  },
+  {
+   "id": 5,
+   "spoken": "इसलिए पीछे बैंकर इंजन लगते हैं, जो पूरी ट्रेन को धक्का देते हैं।",
+   "cap": "बैंकर इंजन",
+   "shot": "c4",
+   "arrows": []
+  },
+  {
+   "id": 6,
+   "spoken": "दो हज़ार तेईस में वंदे भारत पहली बार बिना बैंकर ये घाट चढ़ी।",
+   "cap": "वंदे भारत: बिना बैंकर",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "2023: वंदे भारत",
+     "बिना बैंकर",
+     "घाट पार!"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "तो पीछे वाले इंजन धक्का भी देते हैं, और ट्रेन को टूटने से बचाते हैं! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "धक्का + सुरक्षा!",
+   "shot": "c1",
+   "clip_from": 6
+  }
+ ],
+ "why_viral": "Everyday Indian rail sight on the Mumbai-Nashik and Mumbai-Pune routes that almost nobody can explain: extra engines PUSHING a train from behind in the ghats. Saturation check (YouTube search region IN, Hindi, short, 'घाट में ट्रेन के पीछे बैंकर इंजन क्यों लगाते हैं'): only 2 Hindi Shorts ask it (Infra Express, Railway Technical), under 8. Rejected as saturated tonight: OHE zigzag wire (7+), Sriharikota launches (20+), ship anchor (20+), WAP-7 code meaning (20+). Atal Setu noise barriers had 0 but no usable footage on Commons. | Re-checked 2026-12-16 07:45 IST (YouTube API search, region IN, hi, short, 'ट्रेन को पीछे से धक्का क्यों बैंकर इंजन'): 1 Hindi Short asks the same question (Railbaaz Gunjan), 1 related (front+back engines), under 8. Reused from the failed 2026-12-15-s4 (never posted).",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Thal_Ghat",
+  "https://www.deccanherald.com/national/in-a-first-two-vande-bharat-trains-climb-sahyadri-ghats-without-additional-locomotives-1190112.html",
+  "https://www.freepressjournal.in/amp/mumbai/maharashtra-vande-bharat-becomes-first-electric-train-to-scale-ghats-of-khandala-igatpuri-without-additional-locomotives",
+  "https://m.indiarailinfo.com/faq/post/18",
+  "https://theprint.in/india/in-a-first-two-vande-bharat-trains-climb-sahyadri-ghats-without-additional-locomotives/1366077"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "thumb": {
+  "shot": "c1",
+  "t": 0.4,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "इंडियन रेलवे",
+  "main": [
+   "ट्रेन को पीछे से",
+   "धक्का क्यों?!"
+  ],
+  "big": "1 : 37 चढ़ाई!",
+  "big_xy": [
+   0.5,
+   0.7
+  ],
+  "arrows": [
+   [
+    0.3,
+    0.56,
+    60
+   ]
+  ]
+ },
+ "description": "Why do banker engines push trains from behind on Kasara (Thal) Ghat? | कसारा घाट पर ट्रेन को पीछे से धक्का क्यों?\nमुंबई-नासिक रूट का कसारा घाट 1:37 की ढलान वाला है: करीब 15 km में 296 मीटर की चढ़ाई।\nपीछे लगे बैंकर इंजन ट्रेन को धक्का देते हैं और कपलर टूटने पर डिब्बों को पीछे लुढ़कने से बचाते हैं।\n2023 में वंदे भारत बिना बैंकर ये घाट चढ़ने वाली पहली ट्रेन बनी।",
+ "tags": [
+  "banker engine",
+  "Kasara Ghat",
+  "Thal Ghat",
+  "Indian Railways",
+  "बैंकर इंजन",
+  "कसारा घाट",
+  "ट्रेन",
+  "Vande Bharat",
+  "railway facts",
+  "engineering facts",
+  "hindi facts",
+  "shorts"
+ ]
+}
