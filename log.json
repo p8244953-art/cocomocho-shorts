@@ -476,5 +476,32 @@
   "note": "Saturation check (YouTube API search region IN, hi, short): 3 Hindi Shorts on the bridge guard rail question + 1 related, under 8. Rejected as saturated: loco sand box (20+), red ship hull (20+).",
   "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session. Dopahar row should read Live (Instagram/Facebook; YouTube pending).",
   "youtube_note": "Uploaded manually by the owner at 12:19 IST (06:49 UTC), title \"Why do railway bridges have guard rails (extra rails between the tracks)?\"; found via search on channel UCK588er8Y9ms6PUUXMvuHcA. Zapier upload had returned 429 at 12:00 IST."
+ },
+ {
+  "date": "2026-12-16",
+  "time_ist": "16:42",
+  "run": "2026-12-16-s3",
+  "slot": 3,
+  "topic": "Why ships carry zinc blocks (sacrificial anodes) on the hull: seawater is an electrolyte that corrodes steel; zinc is more active, so it corrodes instead and the steel is protected (cathodic protection, ABS: steel at -0.80 V vs Ag/AgCl); Sir Humphry Davy, Royal Society 1824, HMS Samarang; anodes renewed at dry docking",
+  "title": "Sacrificial Zinc Anode on Ship Hull 🚢 | जहाज़ पर ये टुकड़े क्यों? #shorts",
+  "status": "POSTED on Instagram + Facebook; YouTube pending (24h Zapier upload budget: 4 attempts in last 24 h, limit 4)",
+  "length_s": 35.1,
+  "visuals": "1 Commons 1080p clip (container ship SEASPAN GANGES entering port, 火車柏/Huoche Bai, CC BY 3.0, representative) used as 3 segments + 2 Commons photos of real sacrificial anodes on a ship's stern/nozzle in floating dock (Kleiner Stampfi, CC BY-SA 4.0) + 2 INFO graphics (counter 200 साल, steps). Commons search 'too busy' all run; found via Category:Sacrificial anodes / Videos of container ships. Note: clip author may also post on YouTube, small reused-content match risk.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 220 credits (~23,650 left), no speed-up",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [],
+  "youtube_error": "Not attempted: runbook upload budget (attempts in last 24 h at 16:40 IST: 12-15 18:42, 18:52, 18:53, 12-16 12:00 = 4, limit 4). Budget frees after 18:53 IST today. short.mp4, thumb.jpg, script.json (title, description, tags), credits.txt pushed. Pending queue (oldest first): 2026-12-15-s3, 2026-12-15-s4-b, 2026-12-16-s1, 2026-12-16-s3.",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
+  "instagram": "https://www.instagram.com/reel/DhAaCioIG0Y/ (first try 'still processing', not posted after 2 min per new_media; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18116914232240069",
+  "facebook": "engfact Page video 1109899038769964",
+  "sources": [
+   "https://www.icorr.org/200-years-on-sir-humphry-davy-and-cathodic-protection/ (Davy, Royal Society Jan 1824, zinc/iron protecting copper sheathing, HMS Samarang)",
+   "https://en.wikipedia.org/wiki/Cathodic_protection (first described by Davy 1824, HMS Samarang; ships use galvanic anodes on the hull, easy to replace; anodes are zinc/aluminium/magnesium alloys)",
+   "https://en.wikipedia.org/wiki/Galvanic_anode (anode corrodes, 'sacrificed' to protect the structure; ship hulls; must be inspected/replaced in normal maintenance)",
+   "https://ww2.eagle.org/content/dam/eagle/rules-and-guides/current/conventional_ocean_service/289_cathodicprotectionofships_2017/cathodic-protection-gn-dec17.pdf (ABS Guidance Notes on Cathodic Protection of Ships 2017: anodes designed for the dry-docking interval; steel protected at -0.80 V vs Ag/AgCl; anodes are alloys of aluminium, zinc or magnesium)"
+  ],
+  "note": "Saturation check (YouTube API search region IN, hi, short): 3 Hindi Shorts on the zinc-anode question, under 8. Rejected as saturated: road cat's eye studs (15+); bridge expansion joints (6, borderline)."
  }
 ]
