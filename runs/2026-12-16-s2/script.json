@@ -1,0 +1,201 @@
+{
+ "title": "Railway Bridge Guard Rails 🚆 | पुल पर ये दो पटरियाँ क्यों? #shorts",
+ "hook_text": "पुल पर ये पटरियाँ क्यों?!",
+ "clips": [
+  {
+   "commons": "File:Kapchagay railway bridge. View from TE33A locomotive.webm",
+   "license": "CC BY 3.0",
+   "credit": "Sport Rulit",
+   "source": "https://commons.wikimedia.org/wiki/File:Kapchagay_railway_bridge._View_from_TE33A_locomotive.webm",
+   "representative": true,
+   "id": "c1",
+   "start": 13,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "commons": "File:Kapchagay railway bridge. View from TE33A locomotive.webm",
+   "license": "CC BY 3.0",
+   "credit": "Sport Rulit",
+   "source": "https://commons.wikimedia.org/wiki/File:Kapchagay_railway_bridge._View_from_TE33A_locomotive.webm",
+   "representative": true,
+   "id": "c2",
+   "start": 28,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "commons": "File:Seattle — Freight train moves across the Salmon Bay Bridge.webm",
+   "license": "CC BY-SA 4.0",
+   "credit": "Steven Pavlov",
+   "source": "https://commons.wikimedia.org/wiki/File:Seattle_%E2%80%94_Freight_train_moves_across_the_Salmon_Bay_Bridge.webm",
+   "representative": true,
+   "id": "c3",
+   "start": 1,
+   "dur": 8,
+   "focus": [
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "commons": "File:Geisslochviadukt 2023 12 10.webm",
+   "license": "CC BY-SA 4.0",
+   "credit": "Gestumblindi",
+   "source": "https://commons.wikimedia.org/wiki/File:Geisslochviadukt_2023_12_10.webm",
+   "representative": true,
+   "id": "c4",
+   "start": 0,
+   "dur": 7,
+   "focus": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "commons": "File:Kapchagay railway bridge. View from TE33A locomotive.webm",
+   "license": "CC BY 3.0",
+   "credit": "Sport Rulit",
+   "source": "https://commons.wikimedia.org/wiki/File:Kapchagay_railway_bridge._View_from_TE33A_locomotive.webm",
+   "representative": true,
+   "id": "c5",
+   "start": 89,
+   "dur": 10,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "पुल पर पटरियों के बीच ये दो और पटरियाँ क्यों बिछाते हैं?",
+   "cap": "हर गर्डर पुल पर ज़रूरी!",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.5,
+     0.62,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "इन्हें गार्ड रेल कहते हैं, इन पर ट्रेन नहीं चलती, ये बस हिफ़ाज़त के लिए हैं।",
+   "cap": "नाम: गार्ड रेल",
+   "shot": "c2",
+   "arrows": [
+    [
+     0.6,
+     0.66,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "spoken": "असली पटरी से इनकी दूरी करीब ढाई सौ मिलीमीटर रखी जाती है।",
+   "cap": "पटरी से 250 मिमी दूर",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 250,
+    "unit": "मिमी",
+    "label": "असली पटरी से दूरी",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "अगर पुल पर कोई डिब्बा पटरी से उतर जाए, तो उसके पहिए इन्हीं के बीच रह जाते हैं।",
+   "cap": "पहिए बीच में ही रहते हैं",
+   "shot": "c3"
+  },
+  {
+   "id": 5,
+   "spoken": "डिब्बा लाइन में सीधा रहता है, और पुल के ढाँचे से नहीं टकराता।",
+   "cap": "पुल का ढाँचा सुरक्षित",
+   "shot": "c4"
+  },
+  {
+   "id": 6,
+   "spoken": "पुल के बाहर भी ये पौने दो मीटर चलती हैं, फिर मुड़कर बीच में मिल जाती हैं।",
+   "cap": "बाहर 1.8 मीटर, फिर बीच में",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "पुल पर: 250 मिमी दूर",
+     "बाहर: 1.8 मीटर आगे",
+     "फिर मुड़कर",
+     "बीच में मिलती हैं"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "इसीलिए गर्डर पुल से पहले पटरियों के बीच ये वी दिखता है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "यही है वो V!",
+   "shot": "c5",
+   "clip_from": 3,
+   "arrows": []
+  }
+ ],
+ "why_viral": "Everyday Indian rail sight: on every girder bridge two extra rails run inside the track and meet in a V before the bridge. Almost every train passenger has seen it. Saturation check (YouTube API search region IN, Hindi, short): 'railway bridge guard rail kyon' found 3 Hindi Shorts on the exact question (Rail_KnowledgeHub, NkBYjBCKnFk, twBePdJSdc8) plus 1 related (V patri), under 8. Rejected as saturated: loco sand box (20+), red ship hull (20+). Commons search was 'too busy', clips found via category listing.",
+ "sources": [
+  "https://chandstudypoint.in/wp-content/uploads/2024/09/NEWIRPWM-UPTO-ACS22.pdf (Indian Railways Permanent Way Manual 2020, para 228: guard rails on all girder bridges; clearance 250 ± 50 mm; 1825 mm outside ballast wall; 4875 mm bent to meet at middle of track)",
+  "https://en.wikipedia.org/wiki/Guard_rail_(rail_transport) (purpose: prevents a derailed train from striking and damaging bridge components; keeps derailed wheels in line)",
+  "https://ircep.gov.in/files/TECH_DIARY_2021.pdf (IR Tech Diary: ballasted deck bridges with 52 kg guard rail)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "thumb": {
+  "shot": "c2",
+  "t": 5.0,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "रेलवे पुल",
+  "main": [
+   "पुल पर ये दो",
+   "पटरियाँ क्यों?!"
+  ],
+  "big": "250 मिमी दूर!",
+  "big_xy": [
+   0.5,
+   0.565
+  ],
+  "arrows": [
+   [
+    0.56,
+    0.76,
+    90
+   ]
+  ]
+ },
+ "description": "Why do railway bridges have guard rails (extra rails between the tracks)? | रेल पुल पर पटरियों के बीच ये दो पटरियाँ क्यों?\nइन्हें गार्ड रेल कहते हैं: भारतीय रेलवे के नियम (IRPWM) के मुताबिक हर गर्डर पुल पर ये लगती हैं, असली पटरी से करीब 250 मिमी दूर।\nपुल पर कोई डिब्बा पटरी से उतर जाए तो पहिए इनके बीच रहते हैं और डिब्बा पुल के ढाँचे से नहीं टकराता।\nपुल के बाहर ये करीब 1.8 मीटर आगे जाकर मुड़ती हैं और बीच में मिलकर V बनाती हैं।",
+ "tags": [
+  "railway bridge",
+  "guard rail",
+  "Indian Railways",
+  "गार्ड रेल",
+  "रेलवे पुल",
+  "ट्रेन",
+  "पटरी",
+  "railway facts",
+  "engineering facts",
+  "hindi facts",
+  "bridge",
+  "shorts"
+ ]
+}
