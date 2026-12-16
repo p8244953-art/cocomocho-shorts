@@ -1,0 +1,173 @@
+{
+ "title": "Tunnel Entrance Lights Explained 🚗 | सुरंग के मुँह पर इतनी लाइटें क्यों? #shorts",
+ "hook_text": "सुरंग के मुँह पर इतनी लाइटें क्यों?!",
+ "clips": [],
+ "photos": [
+  {
+   "id": "p1",
+   "commons": "File:Eng Fact tunnel portal illustration",
+   "file": "photos/p1.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "credit": "Eng Fact",
+   "license": "own illustration",
+   "source": "original"
+  },
+  {
+   "id": "p2",
+   "commons": "File:Eng Fact tunnel inside illustration",
+   "file": "photos/p2.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "credit": "Eng Fact",
+   "license": "own illustration",
+   "source": "original"
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "सुरंग के मुँह पर इतनी सारी लाइटें क्यों होती हैं?",
+   "cap": "दिन में यहाँ सबसे तेज़ रोशनी!",
+   "shot": "p1",
+   "arrows": [
+    [
+     0.3,
+     0.5,
+     -60
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "बाहर की धूप, सुरंग के अंदर की रोशनी से करीब आठ सौ गुना तेज़ हो सकती है।",
+   "cap": "करीब 800 गुना ज़्यादा रोशनी!",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "सुरंग के अंदर",
+     10
+    ],
+    "b": [
+     "बाहर धूप",
+     8000
+    ],
+    "unit": "कैंडेला/मी²"
+   }
+  },
+  {
+   "id": 3,
+   "spoken": "धूप से आई आँखों को सुरंग एक काला गड्ढा दिखती है।",
+   "cap": "इसे 'ब्लैक होल इफ़ेक्ट' कहते हैं",
+   "shot": "p1",
+   "arrows": [
+    [
+     0.5,
+     0.6,
+     -90
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "spoken": "अंधेरे की आदत डालने में आँखों को आधा मिनट तक लग सकता है।",
+   "cap": "तब तक आगे कुछ नहीं दिखता",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 30,
+    "unit": "सेकंड",
+    "label": "आँखों को अंधेरे की आदत",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 5,
+   "spoken": "इसलिए मुँह पर सबसे तेज़ लाइट, फिर अंदर धीरे-धीरे कम।",
+   "cap": "हर 2-3 सेकंड में 10 गुना कम",
+   "shot": "p2",
+   "arrows": [
+    [
+     0.8,
+     0.22,
+     -60
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "spoken": "बाहर लगा मीटर धूप नापता है, और लाइटें उसी हिसाब से घटती-बढ़ती हैं।",
+   "cap": "धूप कम = लाइट कम",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "मीटर धूप नापे",
+     "तेज़ धूप = तेज़ लाइट",
+     "अंदर हल्की रोशनी"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "यानी ये लाइटें सुरंग के लिए नहीं, आपकी आँखों के लिए हैं! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "लाइटें आँखों के लिए!",
+   "shot": "p2"
+  }
+ ],
+ "thumb": {
+  "shot": "p1",
+  "t": 0,
+  "zoom": 1.25,
+  "center": [
+   0.5,
+   0.42
+  ],
+  "top": "सुरंग का राज़",
+  "main": [
+   "सुरंग के मुँह पर",
+   "इतनी लाइटें क्यों?!"
+  ],
+  "big": "800 गुना तेज़ धूप!",
+  "big_xy": [
+   0.5,
+   0.72
+  ],
+  "arrows": [
+   [
+    0.75,
+    0.61,
+    -135
+   ]
+  ]
+ },
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "visuals": "graphics-only (Commons 429): own drawn illustrations + INFO graphics",
+ "why_viral": "Saturation check (YouTube search, region IN, Hindi, short): 0 Hindi Shorts ask why tunnel entrances have more/brighter lights. Everyone driving through Indian highway tunnels (Atal, Zojila, Dwarka Expressway, Mumbai Coastal Road) has seen the bright entrance rows. Rejected as saturated: train sand boxes (20+), aircraft static wicks (~10), metro third rail (10+); bow thrusters (~6) skipped as another ship topic today.",
+ "sources": [
+  "https://www.swov.nl/system/files/publication-downloads/r-88-18.pdf",
+  "https://international.fhwa.dot.gov/euroroadlighting/05.cfm",
+  "https://acris.aalto.fi/ws/portalfiles/portal/44821709/ELEC_He_Influences_of_Tunnel_Lighting_DISPLA.pdf"
+ ],
+ "fact_notes": "SWOV R-88-18 (Schreuder): outdoor L1 '8.000 cd/m2 or more'; interior 'up to about 10 cd/m2' -> up to ~800x; adaptation for over ~8000 cd/m2 'may take up to half a minute'; 'black hole'; reduction 'a factor of 10 in about 2 or 3 seconds'. FHWA: luminance meter adjusts threshold zone light level; threshold 200-400 cd/m2. Aalto (He et al. 2020): zones access/threshold/transition/interior/exit, black hole effect.",
+ "description": "Why tunnel entrances have so many bright lights (road tunnel lighting, black hole effect) explained in Hindi | सुरंग के मुँह पर इतनी लाइटें क्यों होती हैं?\n\nदिन की धूप सुरंग के अंदर से करीब 800 गुना तेज़ हो सकती है, इसलिए धूप से आई आँखों को सुरंग काला गड्ढा दिखती है।\nइसलिए मुँह पर सबसे तेज़ लाइट होती है और अंदर धीरे-धीरे कम, ताकि आँखों को आदत पड़ सके। बाहर लगा मीटर धूप नापकर लाइटें घटाता-बढ़ाता है।\n\nSources: SWOV R-88-18 (tunnel entrance lighting), US FHWA European road lighting scan. Graphics and illustrations: original (Eng Fact). Voice: ElevenLabs (Samay - Clear Social Media Explainer).\n\n#shorts #engineeringfacts #tunnel #hindifacts #science",
+ "tags": [
+  "tunnel lighting",
+  "tunnel entrance lights",
+  "black hole effect",
+  "road tunnel",
+  "सुरंग",
+  "सुरंग की लाइटें",
+  "टनल",
+  "engineering facts",
+  "hindi facts",
+  "atal tunnel",
+  "highway",
+  "shorts"
+ ]
+}
