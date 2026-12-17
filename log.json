@@ -537,5 +537,35 @@
   ],
   "note": "Saturation check: tunnel entrance lights 0 Hindi Shorts. Rejected: train sand boxes (20+), aircraft static wicks (~10), metro third rail (10+), bow thrusters (~6, another ship topic today).",
   "sheet": "Not updated: no Google Sheets connection reachable from this scheduled cloud session (same as s3); the daily STATS run or the owner can add the rows (this video + 12-15-s3 YouTube link)."
+ },
+ {
+  "date": "2026-12-17",
+  "time_ist": "07:58",
+  "run": "2026-12-17-s1",
+  "slot": 1,
+  "topic": "Why the Darjeeling Himalayan Railway toy train runs backwards: zig-zag reverses; 2 ft (610 mm) gauge, ~100 m at New Jalpaiguri to Ghum 2,258 m (about 2.7x Burj Khalifa's 828 m height); six zig-zags and three loops; train goes forward, stops, reverses up the next leg; running since 1881, UNESCO World Heritage 1999",
+  "title": "Darjeeling Toy Train Zig Zag Reverse 🚂 | ट्रेन उल्टी क्यों चलती है? #shorts",
+  "status": "POSTED on YouTube, Instagram + Facebook",
+  "length_s": 37.8,
+  "visuals": "3 Commons clips (Darjeeling toy train by Gannu03 CC BY-SA 4.0; Ghum station by Indrajit Das CC BY 3.0; Sukna track by Sumit Surai CC BY-SA 4.0) + 2 INFO graphics (compare Burj Khalifa 828 vs Ghum 2258 m; steps of a zig-zag). Commons was rate limiting (429) on and off; clips still downloaded.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 258 credits (~23,180 left); take was 40.6 s so lines sped up 12% (atempo 1.12) to fit 38 s",
+  "youtube": "https://www.youtube.com/shorts/n0jp3jdqYnI",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2026-12-17 07:58"
+  ],
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) verified by videos GET",
+  "thumbnail": "custom thumbnail failed: 'authenticated user doesn't have permissions to upload and set custom video thumbnails' (channel needs phone verification); cover is the video's first frame",
+  "instagram": "https://www.instagram.com/reel/DhCHG7ZN_8Q/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18101042129652171",
+  "facebook": "engfact Page video 1914933292828268",
+  "pending_note": "Pending YouTube uploads 2026-12-15-s4-b, 2026-12-16-s1, 2026-12-16-s3 not attempted: 24h budget had 3 attempts (12-16 12:00, 22:45, 23:03); this run's new Short took the 4th slot.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darjeeling_Himalayan_Railway (610 mm / 2 ft gauge; ~88 km; ~100 m at New Jalpaiguri; Ghum 2,258 m; six zig zags and three loops; opened 1881; UNESCO 1999; how a zig-zag gains altitude)",
+   "https://indianculture.gov.in/unesco/heritage-sites/mountain-railways-india (2 feet gauge; 88.48 km; Ghoom 2258 m; six zigzag reverses and three loops; opened 1881; UNESCO since 1999)",
+   "https://www.nationalgeographic.com/travel/world-heritage/article/mountain-railways-india (opened 1881; Ghum 7,407 ft; switchbacks and loops to gain altitude)",
+   "Burj Khalifa height 828 m (official, burjkhalifa.ae)"
+  ],
+  "note": "Saturation check: Darjeeling toy train zig-zag question 2 Shorts (1 Hindi). Rejected: OHE wire zigzag (8+), road studs (15+), tetrapods (10+), runway numbers (20+), tower crane climbing (20+), ship anchor (20+), glory hole spillway (~6, very recent), Konkan RoRo (many)."
  }
 ]
