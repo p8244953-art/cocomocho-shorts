@@ -568,5 +568,37 @@
   ],
   "note": "Saturation check: Darjeeling toy train zig-zag question 2 Shorts (1 Hindi). Rejected: OHE wire zigzag (8+), road studs (15+), tetrapods (10+), runway numbers (20+), tower crane climbing (20+), ship anchor (20+), glory hole spillway (~6, very recent), Konkan RoRo (many).",
   "sheet": "Not updated: the owner's Sheet (Claude Docs 3cea1b09-...) answered 'access denied / not shared' from this scheduled cloud session (same as earlier runs); the daily STATS run or the owner can add the row and set Aaj ke Shorts (Subah Live, Dopahar/Shaam/Raat Aane wala)."
+ },
+ {
+  "date": "2026-12-17",
+  "time_ist": "12:14",
+  "run": "2026-12-17-s2",
+  "slot": 2,
+  "topic": "How a giant rocket reaches the launch pad: NASA's crawler-transporter 2 (Guinness heaviest self-powered vehicle, ~6.6 million lb ~3,000 t; carries 18 million lb ~8,000+ t; 1 mph ~1.6 km/h loaded; 4.2 mi ~6.8 km VAB to Pad 39B in 8-12 h; built 1965), Artemis II rollout footage",
+  "title": "NASA Crawler Transporter Rocket Rollout 🚀 | रॉकेट लॉन्च पैड तक कैसे पहुँचता है? #shorts",
+  "status": "POSTED on Instagram + Facebook; YouTube pending (upload answered 429 Too Many Requests at 12:10 IST; not retried per runbook)",
+  "length_s": 38.3,
+  "visuals": "3 NASA public-domain Commons clips of the Artemis II rollout (KSC timelapse used twice, KSC JBS01 VAB exit, KSC rover cam) + 2 INFO graphics (counter 3,000 टन; compare walking 5.0 vs crawler 1.6 km/h). Commons 429 on and off, all clips downloaded.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 234 credits (~22,945 left), no speed-up",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [
+   "2026-12-17 12:10"
+  ],
+  "youtube_error": "Zapier youtube_upload_video: ('The server returned 429 (Too Many Requests)', 60). Budget before the call: 3 attempts in last 24 h (12-16 22:45, 23:03, 12-17 07:58). short.mp4, thumb.jpg, script.json (title, description, tags), credits.txt pushed. Pending queue (oldest first): 2026-12-15-s4-b, 2026-12-16-s1, 2026-12-16-s3, 2026-12-17-s2.",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
+  "instagram": "https://www.instagram.com/reel/DhCjwQXxKNf/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18137958526827229",
+  "facebook": "engfact Page video 1136598582762610",
+  "ready_files": "runs/2026-12-17-s2/short.mp4, thumb.jpg, script.json, credits.txt, reel_ig_720.mp4",
+  "sources": [
+   "https://www.nasa.gov/wp-content/uploads/2021/01/crawler-transporter2_factsheet_508compliant.pdf (approx. 6.6 million pounds; transports 18 million pounds; 1 mph loaded, 2 mph unloaded; size of a baseball infield; leveling cylinders)",
+   "https://www.nasa.gov/humans-in-space/exploration-ground-systems/the-crawlers (6.6 million lb; 18 million lb; built 1965; Guinness heaviest self-powered vehicle)",
+   "https://www.nasa.gov/humans-in-space/nasas-rocket-transporter-crawls-into-history-books-with-world-record/ (Guinness certificate 29 March 2023, ~6.65 million lb; 4.2 miles to Pad 39B; 8 to 12 hours at about 1 mph)",
+   "https://www.yahoo.com/news/articles/nasas-mega-crawler-move-artemis-090308512.html (Florida Today: 4.2 miles to pad 39B; top speed loaded 1 mph; operational by 1966; SLS 322 ft)",
+   "Conversions: 6.6 million lb = 2,994 t (~3,000 t); 18 million lb = 8,165 t; 1 mph = 1.6 km/h; 4.2 mi = 6.8 km; walking ~5 km/h"
+  ],
+  "note": "Saturation check: 2 Hindi Shorts on NASA crawler (2023, 2024). Rejected: power-line marker balls (8+), bridge expansion joints (10+), OHE tension weights (20+), water tank height (20), Atal Setu flamingo barriers (8+), train sanding (20+), bow thruster (~5), static wicks (~6-7).",
+  "sheet": "Not updated: the owner's Sheet (Claude Docs 3cea1b09-...) answered 'access denied / not shared' from this scheduled cloud session"
  }
 ]
