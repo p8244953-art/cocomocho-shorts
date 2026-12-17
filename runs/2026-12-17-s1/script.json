@@ -1,0 +1,179 @@
+{
+ "title": "Darjeeling Toy Train Zig Zag Reverse 🚂 | ट्रेन उल्टी क्यों चलती है? #shorts",
+ "hook_text": "ये ट्रेन उल्टी क्यों चलती है?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Darjeeling toy train.webm",
+   "start": 3,
+   "dur": 21,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "license": "CC BY-SA 4.0",
+   "credit": "Gannu03",
+   "source": "https://commons.wikimedia.org/wiki/File:Darjeeling_toy_train.webm",
+   "representative": false
+  },
+  {
+   "id": "c2",
+   "commons": "File:Ghum Railway Station, Darjeeling 01.webm",
+   "start": 0,
+   "dur": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY 3.0",
+   "credit": "Indrajit Das",
+   "source": "https://commons.wikimedia.org/wiki/File:Ghum_Railway_Station,_Darjeeling_01.webm",
+   "representative": false
+  },
+  {
+   "id": "c5",
+   "commons": "File:DHR Sukna Station - 02.webm",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "license": "CC BY-SA 4.0",
+   "credit": "Sumit Surai",
+   "source": "https://commons.wikimedia.org/wiki/File:DHR_Sukna_Station_-_02.webm",
+   "representative": false
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "पहाड़ चढ़ते हुए ये ट्रेन अचानक उल्टी क्यों चलने लगती है?",
+   "cap": "दार्जिलिंग की टॉय ट्रेन",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.55,
+     0.42,
+     120
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये दार्जिलिंग हिमालयन रेलवे है, जो घूम स्टेशन पर दो हज़ार दो सौ अट्ठावन मीटर ऊँचाई तक पहुँचती है।",
+   "cap": "बुर्ज ख़लीफ़ा का 2.7 गुना",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "बुर्ज ख़लीफ़ा",
+     828
+    ],
+    "b": [
+     "घूम स्टेशन",
+     2258
+    ],
+    "unit": "मीटर"
+   }
+  },
+  {
+   "id": 3,
+   "spoken": "सफ़र करीब सौ मीटर से शुरू होता है, और पटरी सिर्फ़ दो फ़ुट चौड़ी है।",
+   "cap": "पटरी सिर्फ़ 2 फ़ुट चौड़ी",
+   "shot": "c5",
+   "arrows": [
+    [
+     0.5,
+     0.62,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "spoken": "इतनी ऊँचाई तक सीधी पटरी बहुत ज़्यादा खड़ी हो जाती।",
+   "cap": "सीधी चढ़ाई नामुमकिन",
+   "shot": "c1",
+   "clip_from": 7
+  },
+  {
+   "id": 5,
+   "spoken": "इसलिए ट्रेन आगे चढ़ती है, रुकती है, फिर उल्टी चलकर अगली पटरी पर और ऊपर जाती है।",
+   "cap": "इसे ज़िगज़ैग कहते हैं",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "आगे चढ़ो",
+     "रुको",
+     "उल्टा चलकर ऊपर",
+     "फिर आगे"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "रास्ते में ऐसे छह ज़िगज़ैग और तीन गोल लूप हैं।",
+   "cap": "6 ज़िगज़ैग + 3 लूप",
+   "shot": "c2"
+  },
+  {
+   "id": 7,
+   "spoken": "तो उल्टा चलना गलती नहीं, अठारह सौ इक्यासी से यही इसका पहाड़ चढ़ने का राज़ है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "1881 से, यूनेस्को धरोहर",
+   "shot": "c1",
+   "clip_from": 12
+  }
+ ],
+ "why_viral": "India-first heritage engineering: the Darjeeling toy train (UNESCO site, millions of tourists) climbs by reversing on zig-zags; everyone who rode it remembers the train going backwards but few know why. Saturation check (YouTube search region IN, Hindi, short, 'दार्जिलिंग टॉय ट्रेन आगे पीछे क्यों Z reverse'): only 2 Shorts on the question (one Hindi, one English), under 8. Rejected as saturated: train OHE wire zigzag (8+), road studs/cat eyes (15+), Marine Drive tetrapods (10+), runway numbers (20+), tower crane climbing (20+), ship anchor (20+), lake glory hole (~6 plus very recent), Konkan RoRo (many railfan videos).",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Darjeeling_Himalayan_Railway (610 mm / 2 ft gauge; ~88 km; ~100 m at New Jalpaiguri; Ghum 2,258 m; six zig zags and three loops; opened 1881; UNESCO 1999; how a zig-zag gains altitude)",
+  "https://indianculture.gov.in/unesco/heritage-sites/mountain-railways-india (2 feet gauge; 88.48 km; Ghoom 2258 m; six zigzag reverses and three loops; opened 1881; UNESCO since 1999)",
+  "https://www.nationalgeographic.com/travel/world-heritage/article/mountain-railways-india (opened 1881; Ghum 7,407 ft; switchbacks and loops to gain altitude)",
+  "Burj Khalifa height 828 m (official, burjkhalifa.ae)"
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 1.2,
+  "zoom": 1.15,
+  "center": [
+   0.45,
+   0.45
+  ],
+  "top": "दार्जिलिंग",
+  "main": [
+   "पहाड़ पर ट्रेन",
+   "उल्टी क्यों?!"
+  ],
+  "big": "2258 मीटर ऊपर!",
+  "big_xy": [
+   0.5,
+   0.66
+  ],
+  "arrows": [
+   [
+    0.36,
+    0.84,
+    0
+   ]
+  ]
+ },
+ "description": "Why does the Darjeeling Himalayan Railway toy train run backwards? Zig zag reverses explained | दार्जिलिंग की टॉय ट्रेन उल्टी क्यों चलती है?\nदार्जिलिंग हिमालयन रेलवे (1881) सिर्फ़ 2 फ़ुट चौड़ी पटरी पर करीब 100 मीटर से घूम स्टेशन की 2258 मीटर ऊँचाई तक चढ़ती है।\nखड़ी ढलान पर सीधी पटरी मुमकिन नहीं, इसलिए ट्रेन ज़िगज़ैग पर आगे-पीछे चलकर ऊपर जाती है: रास्ते में 6 ज़िगज़ैग और 3 लूप हैं।\nयह यूनेस्को विश्व धरोहर (1999) है।",
+ "tags": [
+  "Darjeeling Himalayan Railway",
+  "Darjeeling toy train",
+  "zig zag reverse",
+  "दार्जिलिंग टॉय ट्रेन",
+  "घूम स्टेशन",
+  "Indian Railways",
+  "भारतीय रेल",
+  "UNESCO",
+  "engineering facts",
+  "hindi facts",
+  "train facts",
+  "shorts"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
