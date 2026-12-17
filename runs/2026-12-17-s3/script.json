@@ -1,0 +1,193 @@
+{
+ "title": "Trucks on Train Konkan Railway RoRo 🚛 | ट्रक ट्रेन पर क्यों चढ़ते हैं? #shorts",
+ "hook_text": "ट्रक ट्रेन पर क्यों?!",
+ "clips": [],
+ "photos": [
+  {
+   "id": "p2",
+   "commons": "File:Konkan - Western Ghats - Scenes from India's Konkan Railway 19.JPG",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "representative": false,
+   "file": "photos/p2.jpg",
+   "license": "CC BY-SA 3.0",
+   "credit": "Vinayaraj",
+   "source": "https://commons.wikimedia.org/wiki/File:Konkan_-_Western_Ghats_-_Scenes_from_India%27s_Konkan_Railway_19.JPG"
+  },
+  {
+   "id": "p8",
+   "commons": "File:RoroTrainKhed.JPG",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "representative": false,
+   "file": "photos/p8.jpg",
+   "license": "CC BY-SA 3.0",
+   "credit": "Arne Hückelheim",
+   "source": "https://commons.wikimedia.org/wiki/File:RoroTrainKhed.JPG"
+  },
+  {
+   "id": "p6",
+   "commons": "File:RORO.jpg",
+   "focus": [
+    0.8,
+    0.5
+   ],
+   "representative": false,
+   "file": "photos/p6.jpg",
+   "license": "CC BY-SA 3.0",
+   "credit": "Rajaramraok at English Wikipedia",
+   "source": "https://commons.wikimedia.org/wiki/File:RORO.jpg"
+  },
+  {
+   "id": "p5",
+   "commons": "File:Konkan - Western Ghats - Scenes from India's Konkan Railway 22.JPG",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "representative": false,
+   "file": "photos/p5.jpg",
+   "license": "CC BY-SA 3.0",
+   "credit": "Vinayaraj",
+   "source": "https://commons.wikimedia.org/wiki/File:Konkan_-_Western_Ghats_-_Scenes_from_India%27s_Konkan_Railway_22.JPG"
+  },
+  {
+   "id": "p1",
+   "commons": "File:Konkan - Western Ghats - Scenes from India's Konkan Railway 18.JPG",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "representative": false,
+   "file": "photos/p1.jpg",
+   "license": "CC BY-SA 3.0",
+   "credit": "Vinayaraj",
+   "source": "https://commons.wikimedia.org/wiki/File:Konkan_-_Western_Ghats_-_Scenes_from_India%27s_Konkan_Railway_18.JPG"
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "ये भारी ट्रक ट्रेन पर सवार होकर आख़िर क्यों जा रहे हैं?",
+   "cap": "ड्राइवर भी साथ जाता है!",
+   "shot": "p2",
+   "arrows": [
+    [
+     0.5,
+     0.44,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये है कोंकण रेलवे की रोरो सर्विस, उन्नीस सौ निन्यानवे से!",
+   "cap": "रोल-ऑन रोल-ऑफ़, 1999 से",
+   "shot": "p8"
+  },
+  {
+   "id": 3,
+   "spoken": "एक ट्रेन पर औसतन पचास ट्रक लाद दिए जाते हैं!",
+   "cap": "फ्लैट वैगन पर ट्रक",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 50,
+    "unit": "ट्रक",
+    "label": "एक ट्रेन पर (औसतन)",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "ड्राइवर और क्लीनर अपने ही केबिन में सोते हुए सफ़र करते हैं।",
+   "cap": "केबिन में ही आराम",
+   "shot": "p6"
+  },
+  {
+   "id": 5,
+   "spoken": "कोलाड से वेरना तक, सड़क से करीब चौबीस घंटे, ट्रेन से बारह!",
+   "cap": "417 किमी का सफ़र",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "सड़क से",
+     24
+    ],
+    "b": [
+     "रोरो ट्रेन",
+     12
+    ],
+    "unit": "घंटे",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "ऊपर से डीज़ल बचता है, और सड़कों पर प्रदूषण भी कम होता है।",
+   "cap": "डीज़ल भी बचा, धुआँ भी कम",
+   "shot": "p5"
+  },
+  {
+   "id": 7,
+   "spoken": "तो जवाब है, ट्रेन पर ट्रक आधे वक़्त में पहुँच जाता है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "2015 तक 4 लाख+ ट्रक",
+   "shot": "p1"
+  }
+ ],
+ "thumb": {
+  "shot": "p2",
+  "t": 0,
+  "zoom": 1.15,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "कोंकण रेलवे",
+  "main": [
+   "ट्रक ट्रेन पर",
+   "क्यों चढ़े?!"
+  ],
+  "big": "50 ट्रक एक ट्रेन पर!",
+  "big_xy": [
+   0.5,
+   0.68
+  ],
+  "arrows": [
+   [
+    0.47,
+    0.565,
+    180
+   ]
+  ]
+ },
+ "why_viral": "India-first daily-life surprise: everyone on the Konkan route has seen a train full of colourful trucks, few know why. Konkan Railway's Roll-on Roll-off (since 26 Jan 1999) carries ~50 trucks per rake, drivers ride along sleeping in their cabins, Kolad-Verna in 12 h vs ~24 h by road. Saturation check (YouTube search region IN, hi, short, 'ट्रक ट्रेन पर क्यों चढ़ते हैं Ro-Ro Konkan Railway'): only ~2-3 Hindi Shorts ask the question (mostly vlogs/news clips), well under 8. Rejected as saturated: OHE zig-zag wire (18+ Hindi Shorts), ship bottom red (20+), road studs/cat's eye (10+), Falkirk Wheel (6+ Hindi this month). Visuals: real photos of Konkan RoRo trains from Commons Category:Rolling roads (RoRo) by the Konkan Railway (no fitting video clip exists on Commons; Commons search was 'too busy'/429 all run).",
+ "sources": [
+  "https://konkanrailway.com/en/node/3122 (service first started 26 January 1999; Kolad-Verna 417 km, Kolad-Surathkal 721 km; on average 50 trucks per rake, up to 3 rakes per day; delivery within 12 hrs Kolad-Verna vs at least about 24 hrs by road; carried piggy back on flat wagons)",
+  "https://konkanrailway.com/en/node/3251 (RoRo introduced 1999; about 4 lakh trucks carried in 16 years, Jan 2015; saving diesel)",
+  "https://konkanrailway.com/en/node/5480 (driver and cleaner travel along, sleeping in their truck cabin; BRN wagons; ramp loading; saves fuel; less pollution)",
+  "https://teriin.org/article/truck-train-finding-win-win-solution (TERI: RoRo introduced on Konkan Railway in 1999; flat BRN wagons; reduces diesel and emissions)",
+  "https://d.indiarailinfo.com/faq/post/1720 (driver and cleaner travel along; ramp loading on BRN wagons)"
+ ],
+ "description": "Why do trucks travel on trains? Konkan Railway Roll-on Roll-off (RoRo) service, Kolad to Verna (Goa) | ट्रक ट्रेन पर क्यों चढ़ते हैं? कोंकण रेलवे की रोरो सर्विस\nकोंकण रेलवे 26 जनवरी 1999 से रोल-ऑन रोल-ऑफ़ (RoRo) सर्विस चला रही है: भरे हुए ट्रक फ्लैट वैगनों पर लादे जाते हैं, औसतन 50 ट्रक एक ट्रेन पर।\nड्राइवर और क्लीनर साथ में अपने केबिन में ही सफ़र करते हैं। कोलाड से वेरना (417 किमी) तक डिलीवरी करीब 12 घंटे में, जबकि सड़क से कम से कम करीब 24 घंटे लगते हैं।\nइससे डीज़ल बचता है और सड़कों पर प्रदूषण कम होता है। 2015 तक करीब 4 लाख ट्रक इस सर्विस से जा चुके थे।",
+ "tags": [
+  "Konkan Railway",
+  "RoRo train",
+  "Roll on Roll off",
+  "trucks on train",
+  "कोंकण रेलवे",
+  "रोरो सर्विस",
+  "ट्रक ट्रेन पर",
+  "Indian Railways",
+  "भारतीय रेल",
+  "engineering facts",
+  "hindi facts",
+  "इंजीनियरिंग"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
