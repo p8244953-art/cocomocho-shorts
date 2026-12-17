@@ -1,0 +1,185 @@
+{
+ "title": "NASA Crawler Transporter Rocket Rollout 🚀 | रॉकेट लॉन्च पैड तक कैसे पहुँचता है? #shorts",
+ "hook_text": "रॉकेट पैड तक कैसे जाता है?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Artemis II Rollout Timelapse (KSC-01172026-Artemis II Rollout Timelapse).webm",
+   "start": 14,
+   "dur": 26,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "Public domain",
+   "credit": "NASA Marshall Space Flight Center",
+   "source": "https://commons.wikimedia.org/wiki/File:Artemis_II_Rollout_Timelapse_(KSC-01172026-Artemis_II_Rollout_Timelapse).webm"
+  },
+  {
+   "id": "c2",
+   "commons": "File:Artemis II Rollout (KSC-20260117-MH-JBS01-0001-M18870).webm",
+   "start": 223,
+   "dur": 16,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "representative": false,
+   "license": "Public domain",
+   "credit": "NASA Kennedy Space Center",
+   "source": "https://commons.wikimedia.org/wiki/File:Artemis_II_Rollout_(KSC-20260117-MH-JBS01-0001-M18870).webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Artemis II Rollout (KSC-20260117-MH-CSH01-Artemis II Rollout Rover WON M18870).webm",
+   "start": 403,
+   "dur": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "Public domain",
+   "credit": "NASA Kennedy Space Center",
+   "source": "https://commons.wikimedia.org/wiki/File:Artemis_II_Rollout_(KSC-20260117-MH-CSH01-Artemis_II_Rollout_Rover_WON_M18870).webm"
+  },
+  {
+   "id": "c4",
+   "commons": "File:Artemis II Rollout Timelapse (KSC-01172026-Artemis II Rollout Timelapse).webm",
+   "start": 126,
+   "dur": 56,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "Public domain",
+   "credit": "NASA Marshall Space Flight Center",
+   "source": "https://commons.wikimedia.org/wiki/File:Artemis_II_Rollout_Timelapse_(KSC-01172026-Artemis_II_Rollout_Timelapse).webm"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "इतना बड़ा रॉकेट लॉन्च पैड तक आख़िर पहुँचता कैसे है?",
+   "cap": "पूरा रॉकेट खड़े-खड़े चलता है",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.5,
+     0.62,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "उसे ले जाती है नासा की ये गाड़ी, क्रॉलर ट्रांसपोर्टर।",
+   "cap": "नासा का क्रॉलर",
+   "shot": "c2"
+  },
+  {
+   "id": 3,
+   "spoken": "गिनीज़ के मुताबिक़ ये दुनिया की सबसे भारी खुद चलने वाली गाड़ी है, करीब तीन हज़ार टन!",
+   "cap": "गिनीज़ वर्ल्ड रिकॉर्ड",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 3000,
+    "unit": "टन",
+    "label": "क्रॉलर का अपना वज़न",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "और अपने ऊपर ये आठ हज़ार टन से ज़्यादा वज़न उठा सकती है।",
+   "cap": "8,000+ टन उठाती है",
+   "shot": "c3"
+  },
+  {
+   "id": 5,
+   "spoken": "पर रॉकेट लादकर इसकी स्पीड बस डेढ़ किलोमीटर प्रति घंटा है।",
+   "cap": "पैदल चलने से भी धीमी!",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "पैदल इंसान",
+     5
+    ],
+    "b": [
+     "क्रॉलर",
+     1.6
+    ],
+    "unit": "किमी/घंटा",
+    "decimals": 1
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "इसीलिए सात किलोमीटर दूर लॉन्च पैड तक आठ से बारह घंटे लगते हैं।",
+   "cap": "6.8 किमी = 8 से 12 घंटे",
+   "shot": "c4"
+  },
+  {
+   "id": 7,
+   "spoken": "तो जवाब है, खड़े-खड़े, इसी धीमी पर ताक़तवर गाड़ी पर सवार होकर! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "1965 से यही काम",
+   "shot": "c4",
+   "clip_from": 42
+  }
+ ],
+ "why_viral": "Giant-machine record + a fresh, newsy subject: NASA's crawler-transporter 2 carried the Artemis II Moon rocket to the pad in 2026 (Guinness: heaviest self-powered vehicle). Everyone has seen rocket launches, few know how a 98 m rocket gets to the pad standing up, at walking-pace-or-slower. Saturation check (YouTube search region IN, Hindi, short, 'नासा क्रॉलर रॉकेट ले जाने वाली गाड़ी crawler transporter'): only 2 Hindi Shorts (2023, 2024), the rest English. Rejected as saturated: power-line marker balls (8+), bridge expansion joints (10+), railway OHE tension weights (20+), water tank height (20), Atal Setu flamingo noise barriers (8+), train sanding (20+), bow thruster (~5, recent), aircraft static wicks (~6-7, rising). Visuals: NASA public-domain 4K Artemis II rollout footage (no reused-content risk from studios).",
+ "sources": [
+  "https://www.nasa.gov/wp-content/uploads/2021/01/crawler-transporter2_factsheet_508compliant.pdf (approx. 6.6 million pounds; transports 18 million pounds; 1 mph loaded, 2 mph unloaded; size of a baseball infield; leveling cylinders)",
+  "https://www.nasa.gov/humans-in-space/exploration-ground-systems/the-crawlers (6.6 million lb; 18 million lb; built 1965; Guinness heaviest self-powered vehicle)",
+  "https://www.nasa.gov/humans-in-space/nasas-rocket-transporter-crawls-into-history-books-with-world-record/ (Guinness certificate 29 March 2023, ~6.65 million lb; 4.2 miles to Pad 39B; 8 to 12 hours at about 1 mph)",
+  "https://www.yahoo.com/news/articles/nasas-mega-crawler-move-artemis-090308512.html (Florida Today: 4.2 miles to pad 39B; top speed loaded 1 mph; operational by 1966; SLS 322 ft)",
+  "Conversions: 6.6 million lb = 2,994 t (~3,000 t); 18 million lb = 8,165 t; 1 mph = 1.6 km/h; 4.2 mi = 6.8 km; walking ~5 km/h"
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 10.0,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "NASA क्रॉलर",
+  "main": [
+   "इतना बड़ा रॉकेट",
+   "पैड तक कैसे?!"
+  ],
+  "big": "8000 टन उठाती है!",
+  "big_xy": [
+   0.5,
+   0.71
+  ],
+  "arrows": [
+   [
+    0.42,
+    0.6,
+    60
+   ]
+  ]
+ },
+ "description": "How does NASA move a rocket to the launch pad? The crawler-transporter, the world's heaviest self-powered vehicle (Artemis II rollout) | रॉकेट लॉन्च पैड तक कैसे पहुँचता है? नासा का क्रॉलर ट्रांसपोर्टर\nनासा का क्रॉलर ट्रांसपोर्टर करीब 3,000 टन का है (60 लाख पाउंड से ज़्यादा) और 8,000 टन से ज़्यादा वज़न उठा सकता है। गिनीज़ के मुताबिक़ यह दुनिया की सबसे भारी खुद चलने वाली गाड़ी है।\nरॉकेट लादकर इसकी टॉप स्पीड सिर्फ़ 1 मील (करीब 1.6 किमी) प्रति घंटा है, इसलिए 6.8 किमी दूर लॉन्च पैड 39B तक पहुँचने में 8 से 12 घंटे लगते हैं।\nयह 1965 से अपोलो, स्पेस शटल और अब आर्टेमिस रॉकेट ले जा रहा है।",
+ "tags": [
+  "NASA crawler transporter",
+  "crawler-transporter 2",
+  "Artemis II rollout",
+  "SLS rocket",
+  "नासा",
+  "रॉकेट",
+  "लॉन्च पैड",
+  "heaviest vehicle",
+  "engineering facts",
+  "hindi facts",
+  "space facts",
+  "इंजीनियरिंग"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
