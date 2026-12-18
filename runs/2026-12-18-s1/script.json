@@ -1,0 +1,152 @@
+{
+ "title": "Dam Spillway Ski Jump Flip Bucket 🌊 | बाँध से पानी हवा में क्यों? #shorts",
+ "hook_text": "पानी हवा में क्यों?!",
+ "why_viral": "Dams releasing water are huge monsoon/viral content in India, but almost nobody explains the ski-jump (flip bucket). Saturation check 2026-12-18: YouTube IN short search 'डैम से पानी उछलकर हवा में क्यों ... ski jump spillway' = only 2 matching Shorts (1 Hindi). Rejected today: train overhead wire zig-zag (20+ Hindi Shorts), escalator brushes (25), bridge expansion joints (10+), Kashmir Vande Bharat in snow (15+). India angle: Subansiri Lower (Assam-Arunachal, India's biggest hydro project) uses ski-jump buckets (CWPRS).",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:KurobeDamRelease.ogv",
+   "start": 0,
+   "dur": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "Ippukucho",
+   "source": "https://commons.wikimedia.org/wiki/File:KurobeDamRelease.ogv"
+  },
+  {
+   "id": "c4",
+   "commons": "File:Water being released into Mutha River from Khadakwasla Dam after heavy rain in catchment areas.webm",
+   "start": 0,
+   "dur": 24,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY-SA 4.0",
+   "credit": "DesiBoy101",
+   "source": "https://commons.wikimedia.org/wiki/File:Water_being_released_into_Mutha_River_from_Khadakwasla_Dam_after_heavy_rain_in_catchment_areas.webm"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "बाँध से पानी को हवा में उछालकर क्यों फेंकते हैं?",
+   "cap": "ये गलती नहीं, डिज़ाइन है!",
+   "shot": "c1"
+  },
+  {
+   "id": 2,
+   "spoken": "ऊँचे बाँध से उतरता पानी करीब एक सौ चालीस किलोमीटर प्रति घंटे तक पहुँचता है।",
+   "cap": "35-40 मीटर हर सेकंड",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 140,
+    "unit": "किमी/घंटा",
+    "label": "स्पिलवे पर पानी की रफ़्तार",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 3,
+   "spoken": "ये पानी सीधे बाँध की जड़ में गिरे, तो नींव के नीचे की ज़मीन खोद डालेगा।",
+   "cap": "नींव खतरे में!",
+   "shot": "c4"
+  },
+  {
+   "id": 4,
+   "spoken": "इसलिए आख़िर में स्की जंप जैसी ऊपर मुड़ी फ्लिप बकेट बनाते हैं।",
+   "cap": "फ्लिप बकेट / स्की-जंप",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "पानी तेज़ी से उतरता",
+     "बकेट धार मोड़ती",
+     "धार हवा में उड़ती",
+     "दूर पानी में गिरती"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "spoken": "धार खिलाड़ी की तरह हवा में उड़कर बाँध से काफ़ी दूर गिरती है।",
+   "cap": "गड्ढा बने तो दूर बने",
+   "shot": "c1",
+   "clip_from": 3
+  },
+  {
+   "id": 6,
+   "spoken": "भारत के सुबनसिरी लोअर बाँध में भी स्की जंप है, पैंतीस हज़ार घन मीटर प्रति सेकंड की बाढ़ के लिए।",
+   "cap": "असम-अरुणाचल, 116 मीटर ऊँचा",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 35,
+    "unit": "हज़ार",
+    "label": "सुबनसिरी लोअर: हर सेकंड घन मीटर बाढ़",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "यानी पानी हवा में इसलिए उड़ता है, ताकि बाँध की नींव बची रहे! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "नींव बचाने का जुगाड़!",
+   "shot": "c4",
+   "clip_from": 5
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 3,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "बाँध का राज़",
+  "main": [
+   "बाँध से पानी",
+   "हवा में क्यों?!"
+  ],
+  "big": "140 किमी/घंटा!",
+  "big_xy": [
+   0.5,
+   0.6
+  ],
+  "arrows": [
+   [
+    0.42,
+    0.8,
+    70
+   ]
+  ]
+ },
+ "sources": [
+  "https://law.resource.org/pub/in/bis/S14/is.11527.1985.pdf (IS 11527:1985 cl. 3.11 trajectory bucket throws water away from the toe of the dam as a projectile into the air)",
+  "https://cwprs.gov.in/storage/pdf-uploads/Compendium_on_spillways_and_energy_dissipators_design-A_legacy_of_CWPRS.pdf (p.10 jet strikes riverbed at a considerable distance, scour stays away from the structure; p.54 Subansiri Lower 116 m high, max outflow 35,000 m3/s, ski jump for all chutes; p.55 flow velocities 35 to 40 m/s; p.24 velocities can reach 30-40 m/s)",
+  "https://www.cwprs.gov.in/spillways-and-energy-dissipators (CWPRS: ski-jump buckets at Indira Sagar, Subansiri)"
+ ],
+ "description": "Why dams throw water into the air: spillway ski jump / flip bucket explained (Subansiri Lower, Khadakwasla) | बाँध से पानी हवा में क्यों उछाला जाता है?\n\nऊँचे बाँध से उतरता पानी करीब 140 किमी/घंटा (35-40 मीटर/सेकंड) तक पहुँच जाता है।\nनीचे की स्की-जंप जैसी फ्लिप बकेट धार को हवा में उछालकर बाँध से दूर गिराती है, ताकि नींव के पास ज़मीन न कटे।\nभारत के सुबनसिरी लोअर बाँध (116 मीटर) में भी स्की-जंप है, 35,000 घन मीटर/सेकंड की बाढ़ के लिए।\n\nCredits:\nPhotos and videos via Wikimedia Commons:\nKurobeDamRelease.ogv: Ippukucho, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:KurobeDamRelease.ogv)\nWater being released into Mutha River from Khadakwasla Dam after heavy rain in catchment areas.webm: DesiBoy101, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Water_being_released_into_Mutha_River_from_Khadakwasla_Dam_after_heavy_rain_in_catchment_areas.webm)\nVoice: ElevenLabs: Samay - Clear Social Media Explainer. Music & SFX: original.\n\nSources: CWPRS Compendium on Spillways & Energy Dissipators; IS 11527:1985.\n\n#engineering #dam #spillway #hindifacts #shorts",
+ "tags": [
+  "dam spillway",
+  "ski jump spillway",
+  "flip bucket",
+  "dam water release",
+  "Subansiri Lower dam",
+  "Khadakwasla dam",
+  "engineering facts",
+  "civil engineering",
+  "बाँध",
+  "डैम",
+  "इंजीनियरिंग",
+  "hindi facts"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
