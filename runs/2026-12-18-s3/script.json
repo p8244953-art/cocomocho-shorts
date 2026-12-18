@@ -1,0 +1,152 @@
+{
+ "title": "Ship Side Launch Explained 🚢 | जहाज़ को साइड से क्यों गिराते हैं? #shorts",
+ "hook_text": "साइड से क्यों गिराते हैं?!",
+ "why_viral": "Ship launches are a proven viral visual (huge splash, ship tilting), but the 'why sideways' answer is rarely explained. Saturation check 2026-12-18 (YouTube IN, hi, short): 'जहाज को साइड से पानी में क्यों गिराते हैं' = about 4 matching Hindi Shorts (FINFLIX, Kahaniyon Ka Kafila, Gulshan Singh, SKY ALL IN), under the 8 limit. Rejected today: railway catch siding (10+ Hindi Shorts, several this month), rocket ice at launch (only 1, but 3 rocket topics already logged and weak Commons footage choice). Real side-launch footage filmed by an individual (W. Fricke, Super8, CC BY 3.0) available.",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:1976 Launching DZINTARI mpeg2video.mpg",
+   "start": 32,
+   "dur": 26,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "Wolfgang Fricke",
+   "source": "https://commons.wikimedia.org/wiki/File:1976_Launching_DZINTARI_mpeg2video.mpg"
+  },
+  {
+   "id": "c2",
+   "commons": "File:1979 Stapellauf Diana II mpeg2video.mpg",
+   "start": 60,
+   "dur": 24,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "Wolfgang Fricke",
+   "source": "https://commons.wikimedia.org/wiki/File:1979_Stapellauf_Diana_II_mpeg2video.mpg"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "इतने बड़े जहाज़ को साइड से पानी में क्यों गिराते हैं?",
+   "cap": "पूरा जहाज़ एक झटके में!",
+   "shot": "c1"
+  },
+  {
+   "id": 2,
+   "spoken": "क्योंकि कई शिपयार्ड ऐसी नदियों पर हैं, जो जहाज़ की लंबाई से भी पतली हैं।",
+   "cap": "नदी पतली, जहाज़ लंबा",
+   "shot": "c2"
+  },
+  {
+   "id": 3,
+   "spoken": "आगे से उतारो तो करीब दो सौ मीटर पानी चाहिए, साइड से बस पच्चीस मीटर!",
+   "cap": "लंबाई नहीं, सिर्फ़ चौड़ाई जितनी जगह",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "आगे से उतारो",
+     200
+    ],
+    "b": [
+     "साइड से उतारो",
+     25
+    ],
+    "unit": "मीटर"
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "जहाज़ ग्रीस लगी ढलवाँ पटरियों पर किनारे के बराबर बनता है।",
+   "cap": "ग्रीस लगी ढलवाँ पटरियाँ",
+   "shot": "c2",
+   "clip_from": 6
+  },
+  {
+   "id": 5,
+   "spoken": "रस्सियाँ कटते ही वो फिसलकर धड़ाम से पानी में गिरता है।",
+   "cap": "ग्रीस + ढलान + वज़न",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "रस्सियाँ कटती हैं",
+     "जहाज़ फिसलता है",
+     "पानी में धड़ाम",
+     "झूलकर सीधा"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "जहाज़ खूब झुकता है, फिर कुछ झूलों में सीधा हो जाता है।",
+   "cap": "ज़ंजीरें सामने का किनारा बचाती हैं",
+   "shot": "c2",
+   "clip_from": 13
+  },
+  {
+   "id": 7,
+   "spoken": "यानी पतली नदी में जहाज़ उतारने का रास्ता है साइड लॉन्च! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "इसे कहते हैं साइड लॉन्च!",
+   "shot": "c1",
+   "clip_from": 13
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 2.5,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "शिपयार्ड का राज़",
+  "main": [
+   "जहाज़ को साइड से",
+   "क्यों गिराते हैं?!"
+  ],
+  "big": "200 नहीं, 25 मीटर!",
+  "big_xy": [
+   0.5,
+   0.69
+  ],
+  "arrows": [
+   [
+    0.62,
+    0.56,
+    135
+   ]
+  ]
+ },
+ "sources": [
+  "https://www.worldatlas.com/lakes/why-great-lakes-freighters-are-launched-sideways.html (rivers narrower than the ships are long; launch distance shrinks from the ship's length to its width; Great Lakes freighters 600-700 ft long, beam about 60-105 ft; greased inclined launchways, slides broadside, heels far over and whips back upright in a few swings; drag chains stop it)",
+  "https://www.marineinsight.com/shipbuilding-process-finalising-the-ship/ (side launching where the adjacent water is insufficient for the ship's length; drag chains taut after launch stop the ship hitting the far bank)",
+  "https://en.wikipedia.org/wiki/Ceremonial_ship_launching (side launch used where the water channel does not allow lengthwise launching; greased sliding ways; drag chains to prevent striking the opposite bank) - lead only",
+  "https://hakaimagazine.com/article-short/five-ways-float-your-boat/ (side launch useful in cramped inland waterways; sloped surface much shorter than a longitudinal slipway; ships make quite a splash)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "tags": [
+  "ship launch",
+  "side launch",
+  "sideways ship launch",
+  "ship launching",
+  "shipyard",
+  "Meyer Werft",
+  "जहाज़",
+  "शिप लॉन्च",
+  "इंजीनियरिंग",
+  "engineering facts",
+  "hindi facts",
+  "shorts"
+ ],
+ "description": "Why are ships launched sideways? Side launch / transverse ship launching explained (Meyer Werft, Great Lakes shipyards) | जहाज़ को साइड से पानी में क्यों गिराते हैं?\n\nकई शिपयार्ड ऐसी पतली नदियों पर हैं जो जहाज़ की लंबाई से भी कम चौड़ी हैं।\nआगे से उतारने पर करीब 200 मीटर पानी चाहिए, साइड से उतारने पर बस जहाज़ की चौड़ाई जितना (करीब 25 मीटर)।\nजहाज़ ग्रीस लगी ढलवाँ पटरियों से फिसलकर गिरता है, झुककर फिर सीधा हो जाता है, और ज़ंजीरें उसे सामने के किनारे से बचाती हैं।\n\nCredits:\nPhotos and videos via Wikimedia Commons:\n1976 Launching DZINTARI mpeg2video.mpg: Wolfgang Fricke, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:1976_Launching_DZINTARI_mpeg2video.mpg)\n1979 Stapellauf Diana II mpeg2video.mpg: Wolfgang Fricke, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:1979_Stapellauf_Diana_II_mpeg2video.mpg)\nVoice: ElevenLabs: Samay - Clear Social Media Explainer. Music & SFX: original.\n\nSources: WorldAtlas (Great Lakes side launches), Marine Insight (ship launching), Hakai Magazine.\n\n#engineering #ship #shiplaunch #hindifacts #shorts"
+}
