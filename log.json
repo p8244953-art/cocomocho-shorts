@@ -664,5 +664,36 @@
   ],
   "note": "Saturation check: 2 matching Shorts for 'डैम से पानी उछलकर हवा में क्यों / ski jump spillway'. Rejected: train wire zig-zag (20+), escalator brushes (25), bridge expansion joints (10+), Kashmir Vande Bharat in snow (15+).",
   "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session (also Aaj ke Shorts rows 3-5 not reset). Subah row should read Live with https://www.youtube.com/shorts/m5_Lb8T11kI; the daily STATS run or the owner can add it."
+ },
+ {
+  "date": "2026-12-18",
+  "time_ist": "15:51",
+  "run": "2026-12-18-s3",
+  "slot": 3,
+  "topic": "Why ships are launched sideways (side / transverse launch): many shipyards sit on rivers narrower than the ship is long; launching lengthwise needs water about the ship's length (~200 m for a 600-700 ft Great Lakes freighter), sideways only about its width (~25 m, beam 60-105 ft); ship slides on greased inclined ways, hits the water broadside, heels far over and swings back upright; drag chains stop it hitting the far bank",
+  "title": "Ship Side Launch Explained 🚢 | जहाज़ को साइड से क्यों गिराते हैं? #shorts",
+  "status": "POSTED on YouTube, Instagram + Facebook",
+  "length_s": 35.8,
+  "visuals": "2 Commons clips filmed by an individual (Wolfgang Fricke, Super8, CC BY 3.0, Meyer Werft Papenburg side launches of DZINTARI 1976 and DIANA II 1979, representative) + 2 INFO graphics (compare 200 m vs 25 m; steps). Commons 429 on and off, retries worked.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 228 credits (~22,247 left); take 34.2 s",
+  "youtube": "https://www.youtube.com/shorts/XVDUc7TnPKQ",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2026-12-18 15:50"
+  ],
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) verified by videos GET",
+  "thumbnail": "custom thumbnail failed: 'authenticated user doesn't have permissions to upload and set custom video thumbnails' (channel needs phone verification); cover is the video's first frame",
+  "instagram": "https://www.instagram.com/reel/DhFhipgt-17/ (first try 'still processing', not posted after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "17941379172410151",
+  "facebook": "engfact Page video 2584797575323283",
+  "also_this_run": "Uploaded pending 2026-12-16-s1 (Kasara Ghat banker engines) to YouTube first: https://www.youtube.com/shorts/jVdADIBbs3s (15:40 IST, channel verified). Still pending: 2026-12-16-s3, 2026-12-17-s2, 2026-12-17-s3. YouTube attempts in last 24 h now 4 (07:38, 07:57, 15:40, 15:50); next free slot after 07:38 IST on 19 Dec.",
+  "sources": [
+   "https://www.worldatlas.com/lakes/why-great-lakes-freighters-are-launched-sideways.html (rivers narrower than the ships are long; launch distance shrinks from the ship's length to its width; Great Lakes freighters 600-700 ft long, beam about 60-105 ft; greased inclined launchways, slides broadside, heels far over and whips back upright in a few swings; drag chains stop it)",
+   "https://www.marineinsight.com/shipbuilding-process-finalising-the-ship/ (side launching where the adjacent water is insufficient for the ship's length; drag chains taut after launch stop the ship hitting the far bank)",
+   "https://en.wikipedia.org/wiki/Ceremonial_ship_launching (side launch used where the water channel does not allow lengthwise launching; greased sliding ways; drag chains to prevent striking the opposite bank) - lead only",
+   "https://hakaimagazine.com/article-short/five-ways-float-your-boat/ (side launch useful in cramped inland waterways; sloped surface much shorter than a longitudinal slipway; ships make quite a splash)"
+  ],
+  "note": "Saturation check: ~4 Hindi Shorts on 'जहाज को साइड से पानी में क्यों गिराते हैं'. Rejected: railway catch siding (10+ Hindi Shorts, several this month), rocket ice at launch (1 Short, but 3 rocket topics already).",
+  "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session. Shaam row should read Live with https://www.youtube.com/shorts/XVDUc7TnPKQ; the daily STATS run or the owner can add it."
  }
 ]
