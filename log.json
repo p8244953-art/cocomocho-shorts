@@ -660,6 +660,7 @@
    "https://cwprs.gov.in/storage/pdf-uploads/Compendium_on_spillways_and_energy_dissipators_design-A_legacy_of_CWPRS.pdf (p.10 jet strikes riverbed at a considerable distance, scour stays away from the structure; p.54 Subansiri Lower 116 m high, max outflow 35,000 m3/s, ski jump for all chutes; p.55 flow velocities 35 to 40 m/s; p.24 velocities can reach 30-40 m/s)",
    "https://www.cwprs.gov.in/spillways-and-energy-dissipators (CWPRS: ski-jump buckets at Indira Sagar, Subansiri)"
   ],
-  "note": "Saturation check: 2 matching Shorts for 'डैम से पानी उछलकर हवा में क्यों / ski jump spillway'. Rejected: train wire zig-zag (20+), escalator brushes (25), bridge expansion joints (10+), Kashmir Vande Bharat in snow (15+)."
+  "note": "Saturation check: 2 matching Shorts for 'डैम से पानी उछलकर हवा में क्यों / ski jump spillway'. Rejected: train wire zig-zag (20+), escalator brushes (25), bridge expansion joints (10+), Kashmir Vande Bharat in snow (15+).",
+  "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session (also Aaj ke Shorts rows 3-5 not reset). Subah row should read Live with https://www.youtube.com/shorts/m5_Lb8T11kI; the daily STATS run or the owner can add it."
  }
 ]
