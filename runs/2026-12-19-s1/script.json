@@ -1,0 +1,170 @@
+{
+ "title": "Crosswind Landing Crab Explained ✈️ | हवाई जहाज़ टेढ़ा क्यों उतरता है? #shorts",
+ "hook_text": "जहाज़ टेढ़ा क्यों?!",
+ "clips": [
+  {
+   "id": "c3",
+   "commons": "File:EasyJet aborted landing at Madeira Airport.ogv",
+   "start": 0,
+   "dur": 7,
+   "focus": [
+    0.47,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY 3.0",
+   "credit": "José Rui Aguiar",
+   "source": "https://commons.wikimedia.org/wiki/File:EasyJet_aborted_landing_at_Madeira_Airport.ogv"
+  },
+  {
+   "id": "c2",
+   "commons": "File:UTair ATR 72 landing at Lviv International Airport in strong crosswinds.ogv",
+   "start": 26,
+   "dur": 40,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY-SA 4.0",
+   "credit": "Oleg Volkov",
+   "source": "https://commons.wikimedia.org/wiki/File:UTair_ATR_72_landing_at_Lviv_International_Airport_in_strong_crosswinds.ogv"
+  },
+  {
+   "id": "c1",
+   "commons": "File:Amazing but dangerous landing at Madeira Airport TAP Portugal Airbus A321.ogv",
+   "start": 10,
+   "dur": 30,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY 3.0",
+   "credit": "José Rui Aguiar",
+   "source": "https://commons.wikimedia.org/wiki/File:Amazing_but_dangerous_landing_at_Madeira_Airport_TAP_Portugal_Airbus_A321.ogv"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "ये हवाई जहाज़ टेढ़ा होकर क्यों उतर रहा है?",
+   "cap": "नाक एक तरफ़, रनवे दूसरी तरफ़!",
+   "shot": "c3",
+   "arrows": [
+    [
+     0.82,
+     0.43,
+     45
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "क्योंकि रनवे पर बगल से तेज़ हवा चल रही है, जो जहाज़ को साइड में धकेलती है।",
+   "cap": "साइड से तेज़ हवा = क्रॉसविंड",
+   "shot": "c2",
+   "clip_from": 2
+  },
+  {
+   "id": 3,
+   "spoken": "इसलिए पायलट नाक को हवा की तरफ़ घुमा देता है, इसे क्रैब कहते हैं।",
+   "cap": "क्रैब = केकड़े जैसी तिरछी चाल",
+   "shot": "c1",
+   "clip_from": 2
+  },
+  {
+   "id": 4,
+   "spoken": "पचपन किलोमीटर प्रति घंटा की साइड हवा में नाक करीब तेरह डिग्री घूम जाती है!",
+   "cap": "एयरबस के हिसाब से",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 13,
+    "unit": "डिग्री",
+    "label": "55 किमी/घंटा की साइड हवा में तिरछापन",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 5,
+   "spoken": "पर इतने तिरछे पहियों पर उतरे, तो लैंडिंग गियर टूट सकता है।",
+   "cap": "पहियों पर भारी साइड लोड",
+   "shot": "c2",
+   "clip_from": 30
+  },
+  {
+   "id": 6,
+   "spoken": "इसलिए ज़मीन छूने से ठीक पहले पायलट रडर दबाकर नाक सीधी कर देता है।",
+   "cap": "इसे डी-क्रैब कहते हैं",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "नाक हवा की ओर",
+     "तिरछा उतरना",
+     "आख़िरी पल रडर",
+     "पहिए रनवे पर सीधे"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "यानी जहाज़ टेढ़ा नहीं, हवा से लड़ते हुए सीधी लाइन में उतरता है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "हवा से लड़कर सीधी लैंडिंग!",
+   "shot": "c1",
+   "clip_from": 20
+  }
+ ],
+ "why_viral": "Everyone who flies or watches airport videos has seen planes coming in sideways in wind; crosswind landing clips go viral constantly, but few Hindi Shorts explain it. Saturation check 2026-12-19 (YouTube search region IN, hi, short): ~4 Hindi Shorts on 'प्लेन टेढ़ा होकर क्यों उतरता है / crosswind landing' (SkyIntel, SVEMIR, Science Kaise, Be the Perfect), under 8. Rejected as saturated: containers on ships not falling (25+ Hindi Shorts, many this month), train neutral section (20+). Chimney helical strakes had 0 Shorts but no usable Commons footage (Commons 429s).",
+ "thumb": {
+  "shot": "c3",
+  "t": 1.5,
+  "zoom": 1.25,
+  "center": [
+   0.52,
+   0.4
+  ],
+  "top": "क्रॉसविंड लैंडिंग",
+  "main": [
+   "हवाई जहाज़",
+   "टेढ़ा क्यों?!"
+  ],
+  "big": "13° तिरछा!",
+  "big_xy": [
+   0.5,
+   0.72
+  ],
+  "arrows": [
+   [
+    0.58,
+    0.47,
+    200
+   ]
+  ]
+ },
+ "sources": [
+  "https://skybrary.aero/sites/default/files/bookshelf/179.pdf (Airbus Flight Operations Briefing Notes, Crosswind Landings: crabbed approach is the Airbus recommended technique; during the flare rudder aligns the aircraft with the runway heading; with a 30 kt crosswind a wings-level touchdown would mean a 13-degree crab angle, potentially resulting in landing gear damage; touchdown with max 5 deg crab)",
+  "https://en.wikipedia.org/wiki/Crosswind_landing (crab: nose points into the wind; de-crab with downwind rudder just before the flare; crab removed to reduce side loads on the landing gear)",
+  "https://ad.easa.europa.eu/blob/SIB_201420_Crosswind_Operations.pdf/SIB_2014-20_1 (EASA SIB 2014-20 crosswind operations)",
+  "https://en.wikipedia.org/wiki/Madeira_Airport and https://ops.group/blog/funchal-airport-winds/ (Madeira/Funchal: mandatory wind limits, extra pilot training; clips filmed there)",
+  "30 kt = 55.6 km/h (unit conversion)"
+ ],
+ "description": "Why planes land sideways in crosswind: the crab and de-crab technique explained (Madeira, Lviv) | हवाई जहाज़ टेढ़ा होकर क्यों उतरता है?\n\nरनवे पर बगल से तेज़ हवा (क्रॉसविंड) चले, तो पायलट जहाज़ की नाक हवा की तरफ़ घुमाकर उतरता है, इसे क्रैब कहते हैं।\nएयरबस के मुताबिक 30 नॉट (करीब 55 किमी/घंटा) की साइड हवा में ये तिरछापन करीब 13 डिग्री होता है, जिससे लैंडिंग गियर को नुकसान हो सकता है।\nइसलिए ज़मीन छूने से ठीक पहले पायलट रडर से नाक रनवे की सीध में कर देता है (डी-क्रैब)।\n\n",
+ "tags": [
+  "crosswind landing",
+  "crab landing",
+  "plane landing sideways",
+  "Madeira airport landing",
+  "airplane landing",
+  "aviation facts",
+  "engineering facts",
+  "हवाई जहाज़",
+  "क्रॉसविंड लैंडिंग",
+  "पायलट",
+  "hindi facts",
+  "plane tedha kyu utarta hai"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
