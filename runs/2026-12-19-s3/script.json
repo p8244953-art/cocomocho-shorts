@@ -1,0 +1,194 @@
+{
+ "title": "Why Rockets Drop Their Nose Cone 🚀 | रॉकेट अपनी नाक क्यों फेंकता है? #shorts",
+ "hook_text": "रॉकेट नाक क्यों फेंकता है?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:LVM3 M4 - S200 Strap-on thrusting and seperation, onboard camera footage.webm",
+   "start": 0,
+   "dur": 25,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "GODL-India",
+   "credit": "Indian Space Research Organisation",
+   "source": "https://commons.wikimedia.org/wiki/File:LVM3_M4_-_S200_Strap-on_thrusting_and_seperation,_onboard_camera_footage.webm",
+   "note": "cropped to the left/top 83% to remove the burned-in S200 label"
+  },
+  {
+   "id": "c2",
+   "commons": "File:PSLV-C51 Lift-off and On-board camera view.webm",
+   "start": 0,
+   "dur": 119,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "GODL-India",
+   "credit": "ISRO",
+   "source": "https://commons.wikimedia.org/wiki/File:PSLV-C51_Lift-off_and_On-board_camera_view.webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:SpaceX Falcon 9 5.2m Fairing Separation Test.ogv",
+   "start": 5.6,
+   "dur": 6.2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC0",
+   "credit": "SpaceX",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Falcon_9_5.2m_Fairing_Separation_Test.ogv",
+   "note": "slowed 1.4x to avoid burned-in text"
+  },
+  {
+   "id": "c4",
+   "commons": "File:Roman Space Telescope Encapsulation (KSC-20260821-MH-JBS01-0002-Roman Space Telescope Encapsulation PHSF-M26888).webm",
+   "start": 0,
+   "dur": 196,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "Public domain",
+   "credit": "NASA Kennedy Space Center",
+   "source": "https://commons.wikimedia.org/wiki/File:Roman_Space_Telescope_Encapsulation_(KSC-20260821-MH-JBS01-0002-Roman_Space_Telescope_Encapsulation_PHSF-M26888).webm"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "रॉकेट उड़ते-उड़ते अपनी नाक आसमान में क्यों फेंक देता है?",
+   "cap": "115 किमी ऊपर गिरता है ये कवच!",
+   "shot": "c2",
+   "clip_from": 16,
+   "arrows": [
+    [
+     0.53,
+     0.27,
+     160
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "क्योंकि इस नाक के अंदर छिपा होता है असली माल, यानी सैटेलाइट।",
+   "cap": "इसे हीट शील्ड कहते हैं",
+   "shot": "c4",
+   "clip_from": 8
+  },
+  {
+   "id": 3,
+   "spoken": "उड़ान में हवा का भारी दबाव और रगड़ की गर्मी, सैटेलाइट को नुकसान पहुँचा सकती है।",
+   "cap": "कवच हवा और गर्मी झेलता है",
+   "shot": "c1",
+   "clip_from": 5
+  },
+  {
+   "id": 4,
+   "spoken": "लेकिन इसरो के एल वी एम थ्री में, करीब एक सौ पंद्रह किलोमीटर ऊपर हवा लगभग खत्म हो जाती है।",
+   "cap": "एवरेस्ट से 13 गुना ऊपर!",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "माउंट एवरेस्ट",
+     8.8
+    ],
+    "b": [
+     "कवच अलग",
+     115
+    ],
+    "unit": "किमी",
+    "decimals": 1
+   }
+  },
+  {
+   "id": 5,
+   "spoken": "अब ये पाँच मीटर चौड़ा कवच बस फ़ालतू वज़न है।",
+   "cap": "फ़ालतू वज़न = कम रफ़्तार",
+   "shot": "c2",
+   "clip_from": 40
+  },
+  {
+   "id": 6,
+   "spoken": "तो उड़ान के करीब तीन मिनट बाद, ये खुलकर अलग हो जाता है।",
+   "cap": "लिफ्ट-ऑफ के ~3 मिनट बाद",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "लिफ्ट-ऑफ",
+     "घनी हवा पार",
+     "कवच अलग",
+     "सैटेलाइट आज़ाद"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "यानी नाक फेंककर ही रॉकेट हल्का होकर सैटेलाइट को अंतरिक्ष तक ले जाता है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "कवच गया, रॉकेट हल्का!",
+   "shot": "c3",
+   "clip_from": 0
+  }
+ ],
+ "description": "Why rockets drop their nose cone (payload fairing / heat shield) mid-flight: ISRO LVM3 heat shield separation explained | रॉकेट की हीट शील्ड (पेलोड फेयरिंग) बीच उड़ान में क्यों अलग होती है?\n\nरॉकेट की नाक के अंदर सैटेलाइट छिपा होता है। ये 5 मीटर चौड़ा कवच उसे हवा के दबाव और गर्मी से बचाता है।\nइसरो के LVM3 में करीब 115 किमी ऊपर, लिफ्ट-ऑफ के करीब 3 मिनट बाद, ये कवच अलग कर दिया जाता है, क्योंकि अब ये बस फ़ालतू वज़न है।\n\nSources: ISRO LVM3-M6 & LVM3-M4 brochures, isro.gov.in LVM3 page, NASA.\n\nPhotos and videos via Wikimedia Commons:\nLVM3 M4 - S200 Strap-on thrusting and seperation, onboard camera footage.webm: Indian Space Research Organisation, GODL-India (https://commons.wikimedia.org/wiki/File:LVM3_M4_-_S200_Strap-on_thrusting_and_seperation,_onboard_camera_footage.webm)\nPSLV-C51 Lift-off and On-board camera view.webm: ISRO, GODL-India (https://commons.wikimedia.org/wiki/File:PSLV-C51_Lift-off_and_On-board_camera_view.webm)\nSpaceX Falcon 9 5.2m Fairing Separation Test.ogv: SpaceX, CC0 (https://commons.wikimedia.org/wiki/File:SpaceX_Falcon_9_5.2m_Fairing_Separation_Test.ogv)\nRoman Space Telescope Encapsulation (KSC-20260821-MH-JBS01-0002-Roman Space Telescope Encapsulation PHSF-M26888).webm: NASA Kennedy Space Center, Public domain (https://commons.wikimedia.org/wiki/File:Roman_Space_Telescope_Encapsulation_(KSC-20260821-MH-JBS01-0002-Roman_Space_Telescope_Encapsulation_PHSF-M26888).webm)\nVoice: ElevenLabs: Samay - Clear Social Media Explainer. Music & SFX: original.\n\n#isro #rocket #engineering #hindifacts #shorts",
+ "tags": [
+  "ISRO",
+  "rocket",
+  "heat shield",
+  "payload fairing",
+  "LVM3",
+  "rocket launch",
+  "रॉकेट",
+  "इसरो",
+  "हीट शील्ड",
+  "engineering facts",
+  "hindi facts",
+  "space"
+ ],
+ "why_viral": "Every ISRO launch is watched live by millions of Indians and the 'heat shield separation' call is heard on every broadcast, but almost nobody explains why the nose is thrown away. Saturation check 2026-12-19 (YouTube search region IN, hi, short): 0 Hindi Shorts for 'रॉकेट की नुकीली टोपी हवा में क्यों गिरा देते हैं payload fairing', 'heat shield separation rocket hindi' returned only unrelated re-entry/landing Shorts (heat shield separation not covered). Rejected as saturated: ISRO Sriharikota launch site (25+), ship anchor (20+ this month), runway numbers (15+), railway token ring (15+), hydrogen train (20+ incl. news). Bridge bearings (0) dropped: no usable Commons footage.",
+ "thumb": {
+  "shot": "c2",
+  "t": 17,
+  "zoom": 1.35,
+  "center": [
+   0.5,
+   0.25
+  ],
+  "top": "ISRO",
+  "main": [
+   "रॉकेट अपनी नाक",
+   "क्यों फेंकता है?!"
+  ],
+  "big": "115 किमी ऊपर!",
+  "big_xy": [
+   0.5,
+   0.72
+  ],
+  "arrows": [
+   [
+    0.55,
+    0.55,
+    160
+   ]
+  ]
+ },
+ "sources": [
+  "https://www.isro.gov.in/media_isro/pdf/LVM3M6/LVM3M6_Brochure_201225.pdf (LVM3-M6 flight profile: PLF separation at 174.00 s, altitude 115.99 km, 2.06 km/s; 5m OPLF; height 43.5 m, lift-off mass 640 t)",
+  "https://new1.isro.gov.in/media_isro/pdf/Missions/LVM3/LVM3M4_Chandrayaan3_brochure.pdf (LVM3-M4 Chandrayaan-3: PLF separation 194.96 s, 114.805 km)",
+  "https://www.isro.gov.in/GSLVmk3_CON.html (Heat Shield (Payload Fairing) Diameter 5.0 m; 'payload fairing is separated at an altitude of 115 km')",
+  "https://www.nasa.gov/image-article/into-payload-fairing (fairing protects the spacecraft from aerodynamic pressure and heating during ascent; jettisoned once outside Earth's atmosphere)",
+  "https://en.wikipedia.org/wiki/Payload_fairing (protects against dynamic pressure and aerodynamic heating; jettisoned once outside the atmosphere; extra mass can stop the craft reaching orbit)",
+  "Mount Everest 8,849 m (Survey of India / Nepal 2020 joint measurement); 115/8.8 = 13x"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
