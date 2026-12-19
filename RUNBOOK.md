@@ -14,9 +14,8 @@ moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed re
   ("...कैसे बना?!", "...क्यों डालते हैं?!", "...अंदर क्या है?!"), photo full screen, red arrows on the part
   being explained (only where the subject stays in place), 1 to 3 big numbers, short yellow Hindi captions, the "फ़ॉलो करो" line at the end.
 - Language: Hindi. `spoken` is written in Devanagari, numbers in words. Captions are short Devanagari.
-- Voice: ElevenLabs **Samay - Clear Social Media Explainer** (voice_id `SgjhfihPlST9xrf1Z8gG`, model `eleven_v4`),
-  the owner's paid Starter plan (commercial use allowed). Fallback when credits are short: Kokoro `hm_omega`
-  (Apache-2.0). Never use any other voice, and never a non-commercial one.
+- Voice: Kokoro `hm_omega` (free, Apache-2.0, commercial use allowed). Owner's choice from 19 Dec 2026:
+  do NOT use ElevenLabs for Shorts any more (no credits spent). Never use any other voice, and never a non-commercial one.
 - Length: 25 to 38 seconds, 6 to 8 lines, each line 5 to 13 words. Short Shorts get watched to the end and replayed,
   which is what the Shorts feed rewards. Cut every line that does not move the story.
 - NO separate end card. The last line is the payoff on a clip, said in a way that leads back into the first line
@@ -106,17 +105,8 @@ moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed re
    (the app's buttons and caption cover the bottom and the right edge).
    Put a `sources` list (URL per fact) in script.json. Use `MAP` only for a real route or places,
    with `map.places` as [name, x, y] fractions, schematic.
-6. **Voice.**
-   - Text: `python3 engine/short.py el_prompt runs/...` prints every `spoken` line, one per line.
-   - Price it: ElevenLabs `creative_generate_speech` with that text, voice_id `SgjhfihPlST9xrf1Z8gG`,
-     model_id `eleven_v4`, generations_count 1, `estimate_only: true`. Then `account_get_usage`:
-     remaining = character_limit - character_count.
-   - If remaining >= 1.3 x the estimate: call it again for real (same arguments, no estimate_only, ONE call,
-     never retried), wait ~15 s, call `creative_get_flow_run_status` once (again only if not finished), and write
-     its `media[0]` object (it has `url` and `words`) to `runs/.../audio/el.json`. Then
-     `python3 engine/short.py voice_el runs/...` (downloads at once; the link expires).
-   - Otherwise, or if voice_el fails (word count mismatch, download error): `python3 engine/short.py voice runs/...`
-     (Kokoro) and note "Kokoro fallback" in the log. Do not generate a second ElevenLabs take.
+6. **Voice.** Kokoro only (owner's choice, 19 Dec 2026): `python3 engine/short.py voice runs/...` (Kokoro `hm_omega`).
+   Do NOT call ElevenLabs. Log `"voice": "Kokoro hm_omega"`.
 7. **Build.** `python3 engine/short.py clips runs/...` and `photos runs/...` (if any), then `probe`.
    Read `out/sheet.jpg` and fix anything wrong: arrow not on the subject (arrow x,y are fractions
    of the 9:16 frame; its tip lands there), caption cut off, big number over the subject, wrong photo.
@@ -134,7 +124,7 @@ moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed re
      no clickbait lies. Example: "Rocket Launch Water Secret 🚀 | रॉकेट पर पानी क्यों? #shorts"
    - description line 1: one sentence with the searchable names (machine, place, project) in English and Hindi
    - description: 2 to 3 Hindi lines about the video, then the photo credits from `credits.txt`
-     (CC BY/BY-SA require them), then 3 to 5 hashtags. Log `voice` (ElevenLabs Samay or Kokoro fallback) and credits left
+     (CC BY/BY-SA require them), then 3 to 5 hashtags. Log `voice` (Kokoro hm_omega)
    - tags: 8 to 12 Hindi + English tags
    - privacy_status: public; made_for_kids: false; category: Science & Technology (resolve the id);
      default_language and default_audio_language: hi; notify_subscribers: true
