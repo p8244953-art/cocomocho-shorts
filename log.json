@@ -727,5 +727,38 @@
   ],
   "note": "Everyone who flies or watches airport videos has seen planes coming in sideways in wind; crosswind landing clips go viral constantly, but few Hindi Shorts explain it. Saturation check 2026-12-19 (YouTube search region IN, hi, short): ~4 Hindi Shorts on 'प्लेन टेढ़ा होकर क्यों उतरता है / crosswind landing' (SkyIntel, SVEMIR, Science Kaise, Be the Perfect), under 8. Rejected as saturated: containers on ships not falling (25+ Hindi Shorts, many this month), train neutral section (20+). Chimney helical strakes had 0 Shorts but no usable Commons footage (Commons 429s).",
   "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session. Subah row should read Live (Instagram/Facebook; YouTube pending); Dopahar/Shaam/Raat should be reset to 'Aane wala'."
+ },
+ {
+  "date": "2026-12-19",
+  "time_ist": "16:05",
+  "run": "2026-12-19-s3",
+  "slot": 3,
+  "topic": "Why rockets throw away their nose (payload fairing / heat shield): it protects the satellite from aerodynamic pressure and heating during ascent (NASA); ISRO LVM3 5 m fairing separates at ~115 km (LVM3-M6: 174 s, 115.99 km; M4: 195 s, 114.8 km), about 13x Everest, after which it is dead weight",
+  "title": "Why Rockets Drop Their Nose Cone 🚀 | रॉकेट अपनी नाक क्यों फेंकता है? #shorts",
+  "status": "POSTED on Instagram + Facebook; YouTube pending (Zapier YouTube upload at 16:00 IST answered 'This action has been throttled without retry'; not retried per runbook)",
+  "length_s": 37.7,
+  "visuals": "4 Commons clips: PSLV-C51 lift-off (ISRO, GODL-India, representative), LVM3-M4 onboard camera (ISRO, GODL-India; cropped to remove burned-in label), Roman Space Telescope encapsulation (NASA KSC, PD, representative), Falcon 9 fairing separation test (SpaceX, CC0, representative; slowed 1.4x, text-free part) + 2 INFO graphics (compare Everest 8.8 vs 115 km; steps)",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 249 credits (~21,756 left); take 37.7 s so lines sped up 4.5% (atempo 1.045)",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [
+   "2026-12-19 16:00"
+  ],
+  "youtube_error": "youtube_upload_video: ('This action has been throttled without retry.', None). Budget before the call: 1 attempt in last 24 h (07:58). Pending 2026-12-16-s3/12-17-s2/12-17-s3/12-19-s1 not tried (new Short went first; then throttle stopped further calls).",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
+  "instagram": "https://www.instagram.com/reel/DhIHp5lzlMf/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_)",
+  "ig_media_id": "17960001192292036",
+  "facebook": "engfact Page video 30188888867464145",
+  "ready_files": "runs/2026-12-19-s3/short.mp4, thumb.jpg, script.json, credits.txt, reel_ig_720.mp4",
+  "sources": [
+   "https://www.isro.gov.in/media_isro/pdf/LVM3M6/LVM3M6_Brochure_201225.pdf (LVM3-M6 flight profile: PLF separation at 174.00 s, altitude 115.99 km, 2.06 km/s; 5m OPLF; height 43.5 m, lift-off mass 640 t)",
+   "https://new1.isro.gov.in/media_isro/pdf/Missions/LVM3/LVM3M4_Chandrayaan3_brochure.pdf (LVM3-M4 Chandrayaan-3: PLF separation 194.96 s, 114.805 km)",
+   "https://www.isro.gov.in/GSLVmk3_CON.html (Heat Shield (Payload Fairing) Diameter 5.0 m; 'payload fairing is separated at an altitude of 115 km')",
+   "https://www.nasa.gov/image-article/into-payload-fairing (fairing protects the spacecraft from aerodynamic pressure and heating during ascent; jettisoned once outside Earth's atmosphere)",
+   "https://en.wikipedia.org/wiki/Payload_fairing (protects against dynamic pressure and aerodynamic heating; jettisoned once outside the atmosphere; extra mass can stop the craft reaching orbit)",
+   "Mount Everest 8,849 m (Survey of India / Nepal 2020 joint measurement); 115/8.8 = 13x"
+  ],
+  "note": "Every ISRO launch is watched live by millions of Indians and the 'heat shield separation' call is heard on every broadcast, but almost nobody explains why the nose is thrown away. Saturation check 2026-12-19 (YouTube search region IN, hi, short): 0 Hindi Shorts for 'रॉकेट की नुकीली टोपी हवा में क्यों गिरा देते हैं payload fairing', 'heat shield separation rocket hindi' returned only unrelated re-entry/landing Shorts (heat shield separation not covered). Rejected as saturated: ISRO Sriharikota launch site (25+), ship anchor (20+ this month), runway numbers (15+), railway token ring (15+), hydrogen train (20+ incl. news). Bridge bearings (0) dropped: no usable Commons footage.",
+  "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session. Shaam row should read Live (Instagram/Facebook; YouTube pending)."
  }
 ]
