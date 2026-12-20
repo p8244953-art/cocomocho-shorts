@@ -1,0 +1,201 @@
+{
+ "title": "Ship Bow Thruster Explained 🚢 | जहाज़ बग़ल में कैसे चलता है? #shorts",
+ "hook_text": "जहाज़ बग़ल में कैसे चला?!",
+ "clips": [
+  {
+   "id": "c1",
+   "start": 75,
+   "dur": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "commons": "File:MS Rotterdam - Holland America Line - 4K Drone Footage -.webm",
+   "license": "CC BY 3.0",
+   "credit": "Swart",
+   "source": "https://commons.wikimedia.org/wiki/File:MS_Rotterdam_-_Holland_America_Line_-_4K_Drone_Footage_-.webm",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "start": 56,
+   "dur": 8,
+   "focus": [
+    0.25,
+    0.5
+   ],
+   "commons": "File:Goodbye Helsinki! (2010) - Cruise Ship NORWEGIAN SUN.webm",
+   "license": "CC BY 3.0",
+   "credit": "Kauko Helavuo",
+   "source": "https://commons.wikimedia.org/wiki/File:Goodbye_Helsinki!_(2010)_-_Cruise_Ship_NORWEGIAN_SUN.webm",
+   "representative": true
+  },
+  {
+   "id": "c3",
+   "start": 112,
+   "dur": 8,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "commons": "File:MS Rotterdam - Holland America Line - 4K Drone Footage -.webm",
+   "license": "CC BY 3.0",
+   "credit": "Swart",
+   "source": "https://commons.wikimedia.org/wiki/File:MS_Rotterdam_-_Holland_America_Line_-_4K_Drone_Footage_-.webm",
+   "representative": true
+  },
+  {
+   "id": "c4",
+   "start": 20,
+   "dur": 11,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "commons": "File:MS Rotterdam - Holland America Line - 4K Drone Footage -.webm",
+   "license": "CC BY 3.0",
+   "credit": "Swart",
+   "source": "https://commons.wikimedia.org/wiki/File:MS_Rotterdam_-_Holland_America_Line_-_4K_Drone_Footage_-.webm",
+   "representative": true
+  },
+  {
+   "id": "c5",
+   "start": 72,
+   "dur": 10,
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "commons": "File:Goodbye Helsinki! (2010) - Cruise Ship NORWEGIAN SUN.webm",
+   "license": "CC BY 3.0",
+   "credit": "Kauko Helavuo",
+   "source": "https://commons.wikimedia.org/wiki/File:Goodbye_Helsinki!_(2010)_-_Cruise_Ship_NORWEGIAN_SUN.webm",
+   "representative": true
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "इतना बड़ा जहाज़ बिना किसी धक्के के, बग़ल में कैसे खिसकता है?",
+   "cap": "राज़ छिपा है नाक में!",
+   "shot": "c1"
+  },
+  {
+   "id": 2,
+   "spoken": "राज़ है उसकी नाक में, पानी के नीचे बनी एक सुरंग।",
+   "cap": "नाम: बो थ्रस्टर",
+   "shot": "c2",
+   "arrows": [
+    [
+     0.34,
+     0.91,
+     60
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "spoken": "सुरंग में लगा पंखा एक तरफ़ से पानी खींचकर दूसरी तरफ़ फेंकता है।",
+   "cap": "पानी एक तरफ़ से दूसरी तरफ़",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "एक तरफ़ से पानी खींचो",
+     "दूसरी तरफ़ ज़ोर से फेंको",
+     "नाक उलटी तरफ़ खिसकी"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "पानी इधर जाता है, तो जहाज़ की नाक उधर खिसक जाती है।",
+   "cap": "नाक बग़ल में खिसकती है",
+   "shot": "c5"
+  },
+  {
+   "id": 5,
+   "spoken": "ओएसिस ऑफ़ द सीज़ तीन सौ बासठ मीटर लंबा है, कुतुब मीनार से पाँच गुना!",
+   "cap": "कुतुब मीनार से 5 गुना लंबा",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "कुतुब मीनार",
+     73
+    ],
+    "b": [
+     "ओएसिस ऑफ़ द सीज़",
+     362
+    ],
+    "unit": "मीटर"
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "उसकी नाक में ऐसे चार पंखे हैं, हर एक करीब चौहत्तर सौ हॉर्सपावर का।",
+   "cap": "4 पंखे, हर एक ~7,400 HP",
+   "shot": "c3",
+   "big": "4 × 7,400 HP"
+  },
+  {
+   "id": 7,
+   "spoken": "इसीलिए बड़े जहाज़ बिना टगबोट के भी किनारे लग जाते हैं! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "टगबोट की ज़रूरत नहीं!",
+   "shot": "c4"
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 1.5,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "BOW THRUSTER",
+  "main": [
+   "इतना बड़ा जहाज़",
+   "बग़ल में कैसे?!"
+  ],
+  "big": "पानी के नीचे पंखा!",
+  "big_xy": [
+   0.5,
+   0.6
+  ],
+  "arrows": [
+   [
+    0.62,
+    0.84,
+    100
+   ]
+  ]
+ },
+ "why_viral": "Everyone has seen giant cruise/cargo ships glide sideways into a dock in viral port videos, but the bow thruster is rarely explained in Hindi. Saturation check 2026-12-20 (Zapier YouTube search, region IN, hi, short): 'जहाज़ बग़ल में कैसे चलता है bow thruster' returned 0 Hindi Shorts on the question (only English bow-thruster Shorts and 1 Hindi Short on ships reversing). Rejected as saturated today: train OHE wire zig-zag (25+), road studs/cat's eyes (15+), rumble strips (5+ Hindi), axle counter (20), Marine Drive tetrapods (25), loco sand (15+), VCD driver asleep (24), engine spinner spiral (10+), bullet-train undersea tunnel (20+).",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Oasis_of_the_Seas (length 361.8 m overall; 'Docking is assisted by four 5,500-kilowatt (7,380 hp) transverse bow thrusters')",
+  "https://www.wartsila.com/marine/customer-segments/references/cruise/oasis-of-the-seas ('four 5.5 MW Wärtsilä transverse thrusters, which are among the largest in the world')",
+  "https://en.wikipedia.org/wiki/Oasis-class_cruise_ship (4 × 5,500 kW Wärtsilä CT3500 bow thrusters; 361.8 m)",
+  "https://en.wikipedia.org/wiki/Maneuvering_thruster (tunnel thrusters built into the bow below the waterline; impeller creates thrust either way; may allow the ship to dock without tugboats)",
+  "https://www.marineinsight.com/bow-thrusters-construction-and-working/ (takes suction from one side and throws it out the other, moving the ship the opposite way; below waterline; removes need for two tugs; for low speeds)",
+  "https://www.worldatlas.com/lakes/how-great-lakes-freighters-dock-without-tugboats.html (propeller in a tube through the hull below the waterline; pushes water out one side and the bow moves the other way; dock without a tugboat)",
+  "Qutub Minar 72.5 m (ASI); 362/73 ≈ 5"
+ ],
+ "tags": [
+  "bow thruster",
+  "ship docking",
+  "cruise ship",
+  "Oasis of the Seas",
+  "tunnel thruster",
+  "ship facts",
+  "जहाज़",
+  "समुद्री जहाज़",
+  "engineering facts",
+  "hindi facts",
+  "marine engineering",
+  "shorts"
+ ],
+ "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 226 credits (~20,856 left), 35.5 s",
+ "description": "Ship bow thruster (tunnel thruster) explained in Hindi: how giant cruise ships like Oasis of the Seas move sideways and dock without tugboats | बड़ा जहाज़ बग़ल में कैसे चलता है? बो थ्रस्टर का राज़\n\nजहाज़ की नाक में पानी के नीचे एक सुरंग होती है, जिसमें लगा पंखा एक तरफ़ से पानी खींचकर दूसरी तरफ़ फेंकता है, और नाक उलटी तरफ़ खिसक जाती है।\n362 मीटर लंबे ओएसिस ऑफ़ द सीज़ में ऐसे 4 बो थ्रस्टर हैं, हर एक 5,500 किलोवाट (करीब 7,400 हॉर्सपावर) का। इसीलिए बड़े जहाज़ बिना टगबोट के भी किनारे लग जाते हैं।\n\nSources: Wärtsilä, Marine Insight, Wikipedia (Oasis of the Seas).\n\nCredits (Wikimedia Commons, representative footage): Video \"MS Rotterdam - Holland America Line - 4K Drone Footage\" by Swart, CC BY 3.0; \"Goodbye Helsinki! (2010) - Cruise Ship NORWEGIAN SUN\" by Kauko Helavuo, CC BY 3.0. Voice: ElevenLabs (Samay - Clear Social Media Explainer). Graphics: original.\n\n#shorts #engineeringfacts #ship #hindifacts #cruiseship"
+}
