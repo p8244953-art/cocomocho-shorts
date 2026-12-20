@@ -498,9 +498,10 @@
   "youtube": null,
   "youtube_pending": true,
   "youtube_attempts_ist": [
-   "2026-12-19 07:58"
+   "2026-12-19 07:58",
+   "2026-12-20 07:42"
   ],
-  "youtube_error": "Not attempted: runbook upload budget (attempts in last 24 h at 16:10 IST: 12-15 18:42, 18:52, 18:53, 12-16 12:00 = 4, limit 4). Budget frees after 18:53 IST today. short.mp4, thumb.jpg, script.json (title, description, tags), credits.txt pushed. Pending queue (oldest first): 2026-12-15-s3, 2026-12-15-s4-b, 2026-12-16-s1, 2026-12-16-s3. | 2026-12-19 07:58 IST retry (from 2026-12-19-s1 run, budget count 2 before it): Zapier answered \"('This action has been throttled without retry.', None)\"; still pending.",
+  "youtube_error": "Not attempted: runbook upload budget (attempts in last 24 h at 16:10 IST: 12-15 18:42, 18:52, 18:53, 12-16 12:00 = 4, limit 4). Budget frees after 18:53 IST today. short.mp4, thumb.jpg, script.json (title, description, tags), credits.txt pushed. Pending queue (oldest first): 2026-12-15-s3, 2026-12-15-s4-b, 2026-12-16-s1, 2026-12-16-s3. | 2026-12-19 07:58 IST retry (from 2026-12-19-s1 run, budget count 2 before it): Zapier answered \"('This action has been throttled without retry.', None)\"; still pending. | 2026-12-20 07:42 IST retry (from 2026-12-20-s1 run, budget count 2 before it): throttled again ('This action has been throttled without retry.'); still pending.",
   "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
   "instagram": "https://www.instagram.com/reel/DhAaCioIG0Y/ (first try 'still processing', not posted after 2 min per new_media; second try posted; one Reel only; username eng_fact_ verified)",
   "ig_media_id": "18116914232240069",
@@ -760,5 +761,33 @@
   ],
   "note": "Every ISRO launch is watched live by millions of Indians and the 'heat shield separation' call is heard on every broadcast, but almost nobody explains why the nose is thrown away. Saturation check 2026-12-19 (YouTube search region IN, hi, short): 0 Hindi Shorts for 'रॉकेट की नुकीली टोपी हवा में क्यों गिरा देते हैं payload fairing', 'heat shield separation rocket hindi' returned only unrelated re-entry/landing Shorts (heat shield separation not covered). Rejected as saturated: ISRO Sriharikota launch site (25+), ship anchor (20+ this month), runway numbers (15+), railway token ring (15+), hydrogen train (20+ incl. news). Bridge bearings (0) dropped: no usable Commons footage.",
   "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session. Shaam row should read Live (Instagram/Facebook; YouTube pending)."
+ },
+ {
+  "date": "2026-12-20",
+  "time_ist": "08:08",
+  "run": "2026-12-20-s1",
+  "slot": 1,
+  "topic": "Why Boeing 787 engines have sawtooth edges (chevrons): they mix the fast hot exhaust with the slower outside air more gently, cutting jet noise ~3 dB (NASA Glenn; 'two lawnmowers vs one') for only ~0.25% thrust loss (NASA 1998 tests); discovered at NASA in the 1990s",
+  "title": "Boeing 787 Engine Chevrons Explained ✈️ | इंजन के पीछे दाँते क्यों? #shorts",
+  "status": "POSTED on Instagram + Facebook; YouTube pending (Zapier YouTube throttled at 07:42 IST on the pending 2026-12-16-s3 upload; per runbook no further YouTube call this run)",
+  "length_s": 36.9,
+  "visuals": "3 Commons clips: Turkish 787-9 GEnx engine (KCVelaga, CC BY-SA 4.0, vertical), China Southern 787 at Auckland showing chevrons (Noel Jones, CC BY-SA 2.0, used twice incl. hook crop), Jetstar 787 taxiing (Jetstar Airways, CC BY-SA 2.0) + 2 INFO graphics (steps; counter 3 dB). Commons API mostly 429 this run; clips found via Category:Videos of Boeing 787.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 230 credits (~21,080 left); take 37.0 s so lines sped up 4.5% (atempo 1.045)",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [],
+  "youtube_error": "Not attempted: Zapier youtube_upload_video answered 'throttled without retry' at 07:42 IST for the pending 2026-12-16-s3 upload in this same run; runbook says do not retry in the run. Budget before that call: 2 attempts in last 24 h.",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
+  "instagram": "https://www.instagram.com/reel/DhJ0-YCx2z_/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_)",
+  "ig_media_id": "18119556509155996",
+  "facebook": "engfact Page video 2343521532856785",
+  "ready_files": "runs/2026-12-20-s1/short.mp4, thumb.jpg, script.json, credits.txt, reel_ig_720.mp4",
+  "sources": [
+   "https://www.nasa.gov/centers-and-facilities/glenn/nasas-chevron-technology-quiets-the-skies/ (sawtooth discovered at NASA Glenn in the 1990s; mixes hot core air with cooler fan air; 'three-decibel noise decrease ... two lawnmowers and one'; 1998 engine tests thrust loss 0.25%; 787 Dreamliner and 737 MAX use chevrons; GEnx)",
+   "https://www.nasa.gov/aeronautics/shhhh-keep-it-down-please (chevrons improve exhaust jet mixing, reduce noise inside and outside)",
+   "https://boeing.mediaroom.com/2005-11-14-Boeing-and-Industry-Partners-Prove-Quiet-Technologies-for-Commercial-Jets (Boeing QTD2: chevron exhaust configurations up to 2 dB improvement)",
+   "https://migflug.com/afterburner/chevron-nozzles-nasa-sawtooth-jet-engine-noise-787/ (second source: ~3 dB, 0.25% thrust cost, mixing hot core with cooler fan air)"
+  ],
+  "note": "Everyone who flies or watches plane-spotting clips sees the sawtooth back edge on 787 engines; aviation 'why' Shorts do well (crosswind/tyre Shorts). Saturation check 2026-12-20 (YouTube search region IN, short): 0 Hindi Shorts on 'इंजन के पीछे दाँते / chevron' (two queries). Rejected: Atal Tunnel escape tunnel (5+ recent Hindi Shorts on Atal Tunnel incl. fire/escape in Dec)."
  }
 ]
