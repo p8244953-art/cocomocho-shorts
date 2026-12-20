@@ -1,0 +1,175 @@
+{
+ "title": "Boeing 787 Engine Chevrons Explained ✈️ | इंजन के पीछे दाँते क्यों? #shorts",
+ "hook_text": "इंजन के पीछे दाँते क्यों?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Engine of Boeing 787-9 Dreamliner.webm",
+   "start": 0,
+   "dur": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY-SA 4.0",
+   "credit": "KCVelaga",
+   "source": "https://commons.wikimedia.org/wiki/File:Engine_of_Boeing_787-9_Dreamliner.webm"
+  },
+  {
+   "id": "c2",
+   "commons": "File:China Southern inaugural Boeing 787 flight to Auckland.ogv",
+   "start": 0,
+   "dur": 85,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY-SA 2.0",
+   "credit": "Noel Jones",
+   "source": "https://commons.wikimedia.org/wiki/File:China_Southern_inaugural_Boeing_787_flight_to_Auckland.ogv"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Jetstar Boeing 787.ogv",
+   "start": 0,
+   "dur": 62,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY-SA 2.0",
+   "credit": "Jetstar Airways from Melbourne, Australia",
+   "source": "https://commons.wikimedia.org/wiki/File:Jetstar_Boeing_787.ogv"
+  },
+  {
+   "id": "c2h",
+   "commons": "File:China Southern inaugural Boeing 787 flight to Auckland.ogv",
+   "start": 8.3,
+   "dur": 5,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY-SA 2.0",
+   "credit": "Noel Jones",
+   "source": "https://commons.wikimedia.org/wiki/File:China_Southern_inaugural_Boeing_787_flight_to_Auckland.ogv"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "ड्रीमलाइनर के इंजन के पीछे ये दाँते क्यों बने होते हैं?",
+   "cap": "ये आइडिया नासा का है!",
+   "shot": "c2h"
+  },
+  {
+   "id": 2,
+   "spoken": "इन्हें शेवरॉन कहते हैं, नासा ने इन्हें नब्बे के दशक में खोजा।",
+   "cap": "नाम: शेवरॉन",
+   "shot": "c1"
+  },
+  {
+   "id": 3,
+   "spoken": "इंजन की तेज़ गर्म हवा, बाहर की धीमी हवा से टकराकर ज़ोर से गरजती है।",
+   "cap": "टक्कर से पैदा होता है शोर",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "तेज़ गर्म हवा",
+     "धीमी बाहरी हवा",
+     "टक्कर = गरज"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "ये दाँते दोनों हवाओं को धीरे-धीरे मिलाते हैं, तो गरज कम हो जाती है।",
+   "cap": "हवा धीरे-धीरे मिलती है",
+   "shot": "c3",
+   "clip_from": 20
+  },
+  {
+   "id": 5,
+   "spoken": "नासा के टेस्ट में शोर करीब तीन डेसिबल घटा, जैसे दो मशीनों की जगह एक।",
+   "cap": "3 डेसिबल = आधी आवाज़ की ताक़त",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 3,
+    "unit": "डेसिबल",
+    "label": "शोर कम",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "और बदले में इंजन की ताक़त घटी, सिर्फ़ पाव प्रतिशत।",
+   "cap": "ताक़त का नुकसान बस 0.25%",
+   "shot": "c1",
+   "clip_from": 5,
+   "big": "0.25%"
+  },
+  {
+   "id": 7,
+   "spoken": "यानी ये दाँते सजावट नहीं, शोर घटाने की तरकीब हैं! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "सजावट नहीं, साइलेंसर!",
+   "shot": "c2",
+   "clip_from": 47
+  }
+ ],
+ "thumb": {
+  "shot": "c2h",
+  "t": 1.7,
+  "zoom": 1.2,
+  "center": [
+   0.6,
+   0.6
+  ],
+  "top": "BOEING 787",
+  "main": [
+   "इंजन के पीछे",
+   "ये दाँते क्यों?!"
+  ],
+  "big": "3 डेसिबल कम!",
+  "big_xy": [
+   0.5,
+   0.71
+  ],
+  "arrows": [
+   [
+    0.6,
+    0.53,
+    200
+   ]
+  ]
+ },
+ "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 230 credits; sped up 4.5% (atempo 1.045) to fit 38 s",
+ "description": "Boeing 787 Dreamliner engine chevrons (sawtooth nozzle edges) explained in Hindi: NASA noise-reduction technology | ड्रीमलाइनर के इंजन के पीछे ये दाँते (शेवरॉन) क्यों होते हैं?\n\nइंजन से निकलती तेज़ गर्म हवा जब बाहर की धीमी हवा से टकराती है, तो ज़ोर का शोर पैदा होता है।\nशेवरॉन नाम के ये दाँते दोनों हवाओं को धीरे-धीरे मिलाते हैं। नासा के टेस्ट में शोर करीब 3 डेसिबल घटा, और इंजन की ताक़त सिर्फ़ 0.25% घटी।\n\nSources: NASA Glenn Research Center, NASA Aeronautics, Boeing.\n\nCredits (Wikimedia Commons): Videos \"Engine of Boeing 787-9 Dreamliner\" by KCVelaga, CC BY-SA 4.0; \"China Southern inaugural Boeing 787 flight to Auckland\" by Noel Jones, CC BY-SA 2.0; \"Jetstar Boeing 787\" by Jetstar Airways, CC BY-SA 2.0. Voice: ElevenLabs (Samay - Clear Social Media Explainer). Graphics: original.\n\n#shorts #engineeringfacts #aviation #boeing787 #hindifacts",
+ "tags": [
+  "Boeing 787",
+  "Dreamliner",
+  "engine chevrons",
+  "jet engine",
+  "chevron nozzle",
+  "NASA",
+  "aircraft noise",
+  "हवाई जहाज़",
+  "इंजन",
+  "engineering facts",
+  "hindi facts",
+  "aviation facts"
+ ],
+ "why_viral": "Everyone who flies or watches plane-spotting clips sees the sawtooth back edge on 787 engines; aviation 'why' Shorts do well (crosswind/tyre Shorts). Saturation check 2026-12-20 (YouTube search region IN, short): 0 Hindi Shorts on 'इंजन के पीछे दाँते / chevron' (two queries). Rejected: Atal Tunnel escape tunnel (5+ recent Hindi Shorts on Atal Tunnel incl. fire/escape in Dec).",
+ "sources": [
+  "https://www.nasa.gov/centers-and-facilities/glenn/nasas-chevron-technology-quiets-the-skies/ (sawtooth discovered at NASA Glenn in the 1990s; mixes hot core air with cooler fan air; 'three-decibel noise decrease ... two lawnmowers and one'; 1998 engine tests thrust loss 0.25%; 787 Dreamliner and 737 MAX use chevrons; GEnx)",
+  "https://www.nasa.gov/aeronautics/shhhh-keep-it-down-please (chevrons improve exhaust jet mixing, reduce noise inside and outside)",
+  "https://boeing.mediaroom.com/2005-11-14-Boeing-and-Industry-Partners-Prove-Quiet-Technologies-for-Commercial-Jets (Boeing QTD2: chevron exhaust configurations up to 2 dB improvement)",
+  "https://migflug.com/afterburner/chevron-nozzles-nasa-sawtooth-jet-engine-noise-787/ (second source: ~3 dB, 0.25% thrust cost, mixing hot core with cooler fan air)"
+ ]
+}
