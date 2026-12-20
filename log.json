@@ -792,5 +792,37 @@
     ],
     "note": "Everyone who flies or watches plane-spotting clips sees the sawtooth back edge on 787 engines; aviation 'why' Shorts do well (crosswind/tyre Shorts). Saturation check 2026-12-20 (YouTube search region IN, short): 0 Hindi Shorts on 'इंजन के पीछे दाँते / chevron' (two queries). Rejected: Atal Tunnel escape tunnel (5+ recent Hindi Shorts on Atal Tunnel incl. fire/escape in Dec).",
     "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session (same as earlier runs). Subah row should read Live (Instagram/Facebook; YouTube pending); rows 3-5 not reset."
+  },
+  {
+    "date": "2026-12-20",
+    "time_ist": "16:12",
+    "run": "2026-12-20-s3",
+    "slot": 3,
+    "topic": "How giant ships move sideways and dock without tugboats: bow (tunnel) thruster, a propeller in a tunnel through the bow below the waterline pulls water from one side and throws it out the other, so the bow moves the opposite way; Oasis of the Seas (361.8 m, ~5x Qutub Minar) has four 5,500 kW (~7,400 hp) Wärtsilä bow thrusters",
+    "title": "Ship Bow Thruster Explained 🚢 | जहाज़ बग़ल में कैसे चलता है? #shorts",
+    "status": "POSTED on YouTube (Eng Fact) + Instagram + Facebook",
+    "length_s": 37.1,
+    "visuals": "2 Commons clips (representative): MS Rotterdam 4K drone footage (Swart, CC BY 3.0) used 3 times; Norwegian Sun leaving Helsinki (Kauko Helavuo, CC BY 3.0) used twice + 2 INFO graphics (steps; compare Qutub Minar 73 vs Oasis 362 m). Commons search 'too busy'/429 all run; clips found via Category:Videos of passenger ships; bow-thruster photo could not be downloaded (429) so no photo.",
+    "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 226 credits (~20,856 left), 35.5 s",
+    "youtube": "https://www.youtube.com/shorts/c8HnITo-9ws",
+    "youtube_pending": false,
+    "youtube_attempts_ist": [
+      "2026-12-20 16:11"
+    ],
+    "youtube_note": "Budget before the call: 2 attempts in last 24 h (07:42, 15:40). Custom thumbnail refused (no permission: channel not phone-verified); cover = first frame.",
+    "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - verified via videos.list",
+    "instagram": "https://www.instagram.com/reel/DhKtjgHTrPk/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_)",
+    "ig_media_id": "18143152696729330",
+    "facebook": "engfact Page video 1463247009298008",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oasis_of_the_Seas (length 361.8 m overall; 'Docking is assisted by four 5,500-kilowatt (7,380 hp) transverse bow thrusters')",
+      "https://www.wartsila.com/marine/customer-segments/references/cruise/oasis-of-the-seas ('four 5.5 MW Wärtsilä transverse thrusters, which are among the largest in the world')",
+      "https://en.wikipedia.org/wiki/Oasis-class_cruise_ship (4 × 5,500 kW Wärtsilä CT3500 bow thrusters; 361.8 m)",
+      "https://en.wikipedia.org/wiki/Maneuvering_thruster (tunnel thrusters built into the bow below the waterline; impeller creates thrust either way; may allow the ship to dock without tugboats)",
+      "https://www.marineinsight.com/bow-thrusters-construction-and-working/ (takes suction from one side and throws it out the other, moving the ship the opposite way; below waterline; removes need for two tugs; for low speeds)",
+      "https://www.worldatlas.com/lakes/how-great-lakes-freighters-dock-without-tugboats.html (propeller in a tube through the hull below the waterline; pushes water out one side and the bow moves the other way; dock without a tugboat)",
+      "Qutub Minar 72.5 m (ASI); 362/73 ≈ 5"
+    ],
+    "note": "Everyone has seen giant cruise/cargo ships glide sideways into a dock in viral port videos, but the bow thruster is rarely explained in Hindi. Saturation check 2026-12-20 (Zapier YouTube search, region IN, hi, short): 'जहाज़ बग़ल में कैसे चलता है bow thruster' returned 0 Hindi Shorts on the question (only English bow-thruster Shorts and 1 Hindi Short on ships reversing). Rejected as saturated today: train OHE wire zig-zag (25+), road studs/cat's eyes (15+), rumble strips (5+ Hindi), axle counter (20), Marine Drive tetrapods (25), loco sand (15+), VCD driver asleep (24), engine spinner spiral (10+), bullet-train undersea tunnel (20+). Also this run: uploaded the pending 2026-12-16-s3 zinc-anode Short (HNalfsJnb6s) at 15:40 IST."
   }
 ]
