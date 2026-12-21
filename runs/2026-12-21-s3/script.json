@@ -1,0 +1,201 @@
+{
+ "title": "Why Airplane Wings Have Static Wicks ✈️ | पंख के पीछे ये डंडियाँ क्यों? #shorts",
+ "hook_text": "पंख के पीछे ये डंडियाँ क्यों?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Shock wave above A320 wing (1).webm",
+   "start": 0,
+   "dur": 6,
+   "focus": [
+    0.0,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY 4.0",
+   "credit": "Olivier Cleynen",
+   "source": "https://commons.wikimedia.org/wiki/File:Shock_wave_above_A320_wing_(1).webm"
+  },
+  {
+   "id": "c2",
+   "commons": "File:Southwest Airlines Boeing 737-700.webm",
+   "start": 22,
+   "dur": 7,
+   "focus": [
+    0.15,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY-SA 4.0",
+   "credit": "Tomás Del Coro",
+   "source": "https://commons.wikimedia.org/wiki/File:Southwest_Airlines_Boeing_737-700.webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Plane flaps.webm",
+   "start": 20,
+   "dur": 8,
+   "focus": [
+    0.0,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 2.0",
+   "credit": "Chris Sampson",
+   "source": "https://commons.wikimedia.org/wiki/File:Plane_flaps.webm"
+  },
+  {
+   "id": "c4",
+   "commons": "File:Southwest Airlines Boeing 737-700.webm",
+   "start": 55,
+   "dur": 9,
+   "focus": [
+    0.2,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY-SA 4.0",
+   "credit": "Tomás Del Coro",
+   "source": "https://commons.wikimedia.org/wiki/File:Southwest_Airlines_Boeing_737-700.webm"
+  }
+ ],
+ "photos": [
+  {
+   "id": "p1",
+   "commons": "File:Winglet Airbus A319-132.jpg",
+   "focus": [
+    0.67,
+    0.5
+   ],
+   "representative": true,
+   "file": "photos/p1.jpg",
+   "license": "CC BY-SA 3.0",
+   "credit": "Till Niermann",
+   "source": "https://commons.wikimedia.org/wiki/File:Winglet_Airbus_A319-132.jpg"
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "हवाई जहाज़ के पंख के पीछे ये छोटी डंडियाँ क्यों लगी होती हैं?",
+   "cap": "इनके बिना रेडियो बिगड़ जाए!",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.57,
+     0.385,
+     225
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "उड़ते समय जहाज़ बारिश, बर्फ़ और धूल के कणों से टकराता है।",
+   "cap": "बारिश, बर्फ़, धूल से टक्कर",
+   "shot": "c2"
+  },
+  {
+   "id": 3,
+   "spoken": "हर टक्कर से बिजली जमा होती है, एक लाख वोल्ट से भी ज़्यादा!",
+   "cap": "1 लाख+ वोल्ट स्टैटिक चार्ज",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 100000,
+    "unit": "वोल्ट",
+    "label": "से भी ज़्यादा स्टैटिक चार्ज",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "ये बिजली रेडियो में सीटी जैसा शोर भरती है, और कंपास तक बिगाड़ देती है।",
+   "cap": "रेडियो में शोर, कंपास ग़लत",
+   "shot": "c3"
+  },
+  {
+   "id": 5,
+   "spoken": "इसीलिए पंखों और पूँछ के पीछे लगाए जाते हैं, स्टैटिक विक्स।",
+   "cap": "नाम: स्टैटिक विक्स",
+   "shot": "p1",
+   "arrows": [
+    [
+     0.24,
+     0.565,
+     190
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "spoken": "इनकी नुकीली नोक बिजली को धीरे-धीरे, चुपचाप हवा में छोड़ देती है।",
+   "cap": "बिजली चुपचाप हवा में",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "कण टकराए",
+     "बिजली जमा हुई",
+     "विक की नुकीली नोक",
+     "चुपचाप हवा में"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "यानी ये डंडियाँ जहाज़ की बिजली की नाली हैं! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "जहाज़ की बिजली की नाली!",
+   "shot": "c4"
+  }
+ ],
+ "thumb": {
+  "shot": "p1",
+  "t": 0,
+  "zoom": 1.0,
+  "center": [
+   0.55,
+   0.5
+  ],
+  "top": "STATIC WICKS",
+  "main": [
+   "पंख के पीछे",
+   "ये डंडियाँ क्यों?!"
+  ],
+  "big": "1 लाख+ वोल्ट!",
+  "big_xy": [
+   0.5,
+   0.71
+  ],
+  "arrows": [
+   [
+    0.44,
+    0.575,
+    200
+   ]
+  ]
+ },
+ "why_viral": "Everyone who has flown has seen the little rods on the trailing edge of the wing from the window seat, but almost nobody knows what they are. Saturation check 2026-12-21 (Zapier YouTube search, region IN, hi, short) for 'हवाई जहाज़ के पंख के पीछे पतली छड़ें static wick': only 1 result, an English Short; 0 Hindi Shorts. Rejected as saturated today: train OHE wire zig-zag (20+), loco sand (25), lighthouse Fresnel (10+), VCD loco pilot asleep (20+), floating solar (20+), container twist lock (25), rockets launch east / Sriharikota (~10).",
+ "sources": [
+  "https://www.aviationpros.com/engines-components/aircraft-airframe-accessories/avionics/article/10386443/precipitation-static-combating-noise-and-other-effects ('Aircraft charging will occur as an airplane flies through freezing rain, ice crystals, dust, sand, or snow'; 'More than 500,000 volts have been measured on general aviation aircraft in flight'; symptoms incl. loss of VHF comms, high-pitched squeal, erroneous compass; 'Static dischargers bleed off charge quietly')",
+  "https://www.theautopian.com/the-skinny-rods-you-see-hanging-off-airplane-wings-do-a-big-job-to-keep-you-safe/ ('When the charge reaches 100,000 to 200,000 volts'; wicks 'bleed static discharge into the air around an aircraft at a controlled rate')",
+  "https://www.eoas.ubc.ca/courses/atsc113/flying/met_concepts/04-met_concepts/04b-h-Tstorm_hazards/Xinfo_Pstatic.html (FAA AIM 7-5-11: particles rain, snow, dust charge the skin; 'Erroneous magnetic compass readings (30 percent in error)'; dischargers on trailing outboard wing and horizontal tail surfaces plus tip of the vertical stabilizer; tiny corona points, resistively attached)",
+  "https://www.hko.gov.hk/en/education/weather/thunderstorm-and-lightning/00732-The-Aerial-Battle-Aircraft-vs-Thunder-God.html (wingtips and tail ends carry 'static discharge wicks' that release static electricity into the atmosphere)",
+  "https://ntrs.nasa.gov/api/citations/19910023312/downloads/19910023312.pdf (Naval Air Test Center P-3B P-static tests: failed dischargers caused P-static noise)"
+ ],
+ "tags": [
+  "static wick",
+  "static discharger",
+  "airplane wing",
+  "aviation facts",
+  "precipitation static",
+  "हवाई जहाज़",
+  "aeroplane facts",
+  "engineering facts",
+  "hindi facts",
+  "plane",
+  "shorts"
+ ],
+ "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 227 credits (~20,401 left), 37.3 s take",
+ "credits_dedup": "Photos and videos via Wikimedia Commons:\nWinglet Airbus A319-132.jpg: Till Niermann, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Winglet_Airbus_A319-132.jpg)\nShock wave above A320 wing (1).webm: Olivier Cleynen, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Shock_wave_above_A320_wing_(1).webm)\nSouthwest Airlines Boeing 737-700.webm: Tomás Del Coro, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Southwest_Airlines_Boeing_737-700.webm)\nPlane flaps.webm: Chris Sampson, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Plane_flaps.webm)\nVoice: ElevenLabs: Samay - Clear Social Media Explainer. Music & SFX: original.",
+ "description": "Airplane static wicks (static dischargers) explained in Hindi: why aircraft wings and tails have small rods on the trailing edge | हवाई जहाज़ के पंख के पीछे ये छोटी डंडियाँ क्यों? स्टैटिक विक्स का राज़\n\nउड़ते समय जहाज़ बारिश, बर्फ़ और धूल के कणों से टकराता है और उस पर स्टैटिक बिजली जमा होती है, कई बार एक लाख वोल्ट से भी ज़्यादा।\nये बिजली रेडियो में शोर भरती है और कंपास तक बिगाड़ सकती है। पंखों और पूँछ के पीछे लगे स्टैटिक विक्स इसे नुकीली नोक से धीरे-धीरे, चुपचाप हवा में छोड़ देते हैं।\n\nSources: FAA Aeronautical Information Manual 7-5-11 (precipitation static), Aviation Pros, Hong Kong Observatory.\n\nCredits: Photos and videos via Wikimedia Commons:\nWinglet Airbus A319-132.jpg: Till Niermann, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Winglet_Airbus_A319-132.jpg)\nShock wave above A320 wing (1).webm: Olivier Cleynen, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Shock_wave_above_A320_wing_(1).webm)\nSouthwest Airlines Boeing 737-700.webm: Tomás Del Coro, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Southwest_Airlines_Boeing_737-700.webm)\nPlane flaps.webm: Chris Sampson, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Plane_flaps.webm)\nVoice: ElevenLabs: Samay - Clear Social Media Explainer. Music & SFX: original. Graphics: original.\n\n#shorts #aviation #engineeringfacts #hindifacts #aeroplane"
+}
