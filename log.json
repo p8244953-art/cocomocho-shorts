@@ -589,10 +589,11 @@
   "length_s": 38.3,
   "visuals": "3 NASA public-domain Commons clips of the Artemis II rollout (KSC timelapse used twice, KSC JBS01 VAB exit, KSC rover cam) + 2 INFO graphics (counter 3,000 टन; compare walking 5.0 vs crawler 1.6 km/h). Commons 429 on and off, all clips downloaded.",
   "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 234 credits (~22,945 left), no speed-up",
-  "youtube": null,
-  "youtube_pending": true,
+  "youtube": "https://www.youtube.com/shorts/8ViDaPcGJhg",
+  "youtube_pending": false,
   "youtube_attempts_ist": [
-   "2026-12-17 12:10"
+   "2026-12-17 12:10",
+   "2026-12-21 16:15"
   ],
   "youtube_error": "Zapier youtube_upload_video: ('The server returned 429 (Too Many Requests)', 60). Budget before the call: 3 attempts in last 24 h (12-16 22:45, 23:03, 12-17 07:58). short.mp4, thumb.jpg, script.json (title, description, tags), credits.txt pushed. Pending queue (oldest first): 2026-12-15-s4-b, 2026-12-16-s1, 2026-12-16-s3, 2026-12-17-s2.",
   "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
@@ -608,7 +609,8 @@
    "Conversions: 6.6 million lb = 2,994 t (~3,000 t); 18 million lb = 8,165 t; 1 mph = 1.6 km/h; 4.2 mi = 6.8 km; walking ~5 km/h"
   ],
   "note": "Saturation check: 2 Hindi Shorts on NASA crawler (2023, 2024). Rejected: power-line marker balls (8+), bridge expansion joints (10+), OHE tension weights (20+), water tank height (20), Atal Setu flamingo barriers (8+), train sanding (20+), bow thruster (~5), static wicks (~6-7).",
-  "sheet": "Not updated: the owner's Sheet (Claude Docs 3cea1b09-...) answered 'access denied / not shared' from this scheduled cloud session"
+  "sheet": "Not updated: the owner's Sheet (Claude Docs 3cea1b09-...) answered 'access denied / not shared' from this scheduled cloud session",
+  "youtube_note": "Uploaded from pending queue in run 2026-12-21-s3 at 16:15 IST; channel Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) verified via videos.list. Budget before the call: 1 attempt in last 24 h (08:15)."
  },
  {
   "date": "2026-12-17",
@@ -859,5 +861,35 @@
   ],
   "note": "Every rocket-launch slow-mo (Apollo, Artemis, ISRO) shows white chunks raining off the rocket amid fire, and people ask 'why ice on a burning rocket?'. Saturation check 2026-12-21 (Zapier YouTube search, region IN, short): 'रॉकेट से बर्फ़ क्यों गिरती है लॉन्च' returned 1 Hindi Short on the question; 'rocket launch ice falling why hindi cryogenic' returned 0. Rejected as saturated today: ship anchor (15+ Hindi Shorts), bridge expansion-joint teeth (8+), container twist locks (25), Nilgiri rack railway (25), metro third rail (5+ this month), Gajraj elephant AI (8+), submarine DSRV rescue (12+, in the news), plane tail hole/APU (10+); static wicks (~7) kept as backup.",
   "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session (same as earlier runs). Subah row should read Live (Instagram/Facebook; YouTube pending); rows 3-5 not reset."
+ },
+ {
+  "date": "2026-12-21",
+  "time_ist": "16:17",
+  "run": "2026-12-21-s3",
+  "slot": 3,
+  "topic": "Why airplane wings have small rods on the trailing edge (static wicks / static dischargers): flying through rain, snow, ice crystals and dust charges the airframe (precipitation static), to 100,000+ volts (500,000+ V measured on GA aircraft, Aviation Pros; 100,000-200,000 V, The Autopian); it causes radio noise/VHF loss and compass errors (FAA AIM 7-5-11: up to 30%); wicks on the trailing edges of wings, tail and fin tip bleed the charge quietly into the air through sharp, resistively attached points",
+  "title": "Why Airplane Wings Have Static Wicks ✈️ | पंख के पीछे ये डंडियाँ क्यों? #shorts",
+  "status": "POSTED on YouTube (Eng Fact) + Instagram + Facebook",
+  "length_s": 36.7,
+  "visuals": "3 Commons clips (wing-view videos by individuals): Shock wave above A320 wing (1) (Olivier Cleynen, CC BY 4.0) showing a real static wick for the hook; Southwest 737-700 departure (Tomás Del Coro, CC BY-SA 4.0, representative, used twice, logo-free parts); Plane flaps at Gatwick (Chris Sampson, CC BY 2.0, cropped to avoid airline logo) + 1 photo (Winglet Airbus A319-132, Till Niermann, CC BY-SA 3.0, many wicks; also thumbnail) + 2 INFO graphics (counter 1,00,000 वोल्ट; steps). Commons search 'too busy' all run; clips found via Category:Videos of aircraft / cabin window views.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 227 credits (~20,401 left), 37.3 s take",
+  "youtube": "https://www.youtube.com/shorts/iNi0YFEmBo0",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2026-12-21 16:16"
+  ],
+  "youtube_note": "Budget before the call: 2 attempts in last 24 h (08:15, 16:15 pending 12-17-s2). Custom thumbnail refused ('doesn't have permissions to upload and set custom video thumbnails', channel not phone-verified); cover = first frame.",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) verified via videos.list",
+  "instagram": "https://www.instagram.com/reel/DhNS0YLhM-F/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18098550023185359",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1915021802846323",
+  "why_viral": "Everyone who has flown has seen the little rods on the trailing edge of the wing from the window seat, but almost nobody knows what they are. Saturation check 2026-12-21 (Zapier YouTube search, region IN, hi, short) for 'हवाई जहाज़ के पंख के पीछे पतली छड़ें static wick': only 1 result, an English Short; 0 Hindi Shorts. Rejected as saturated today: train OHE wire zig-zag (20+), loco sand (25), lighthouse Fresnel (10+), VCD loco pilot asleep (20+), floating solar (20+), container twist lock (25), rockets launch east / Sriharikota (~10).",
+  "sources": [
+   "https://www.aviationpros.com/engines-components/aircraft-airframe-accessories/avionics/article/10386443/precipitation-static-combating-noise-and-other-effects ('Aircraft charging will occur as an airplane flies through freezing rain, ice crystals, dust, sand, or snow'; 'More than 500,000 volts have been measured on general aviation aircraft in flight'; symptoms incl. loss of VHF comms, high-pitched squeal, erroneous compass; 'Static dischargers bleed off charge quietly')",
+   "https://www.theautopian.com/the-skinny-rods-you-see-hanging-off-airplane-wings-do-a-big-job-to-keep-you-safe/ ('When the charge reaches 100,000 to 200,000 volts'; wicks 'bleed static discharge into the air around an aircraft at a controlled rate')",
+   "https://www.eoas.ubc.ca/courses/atsc113/flying/met_concepts/04-met_concepts/04b-h-Tstorm_hazards/Xinfo_Pstatic.html (FAA AIM 7-5-11: particles rain, snow, dust charge the skin; 'Erroneous magnetic compass readings (30 percent in error)'; dischargers on trailing outboard wing and horizontal tail surfaces plus tip of the vertical stabilizer; tiny corona points, resistively attached)",
+   "https://www.hko.gov.hk/en/education/weather/thunderstorm-and-lightning/00732-The-Aerial-Battle-Aircraft-vs-Thunder-God.html (wingtips and tail ends carry 'static discharge wicks' that release static electricity into the atmosphere)",
+   "https://ntrs.nasa.gov/api/citations/19910023312/downloads/19910023312.pdf (Naval Air Test Center P-3B P-static tests: failed dischargers caused P-static noise)"
+  ]
  }
 ]
