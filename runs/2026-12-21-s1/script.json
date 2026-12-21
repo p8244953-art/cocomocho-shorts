@@ -1,0 +1,195 @@
+{
+ "title": "Why Ice Falls Off Rockets at Launch 🚀 | रॉकेट से बर्फ़ क्यों गिरती है? #shorts",
+ "hook_text": "रॉकेट से बर्फ़ क्यों गिरी?!",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Apollo 11 launch, video of engines at 500 fps (camera E-8).ogv",
+   "start": 79,
+   "dur": 7,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "representative": false,
+   "license": "Public domain",
+   "credit": "NASA/Kennedy Space Center",
+   "source": "https://commons.wikimedia.org/wiki/File:Apollo_11_launch,_video_of_engines_at_500_fps_(camera_E-8).ogv"
+  },
+  {
+   "id": "c2",
+   "commons": "File:Apollo 11 launch, video of engines at 500 fps (camera E-8).ogv",
+   "start": 1,
+   "dur": 7,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "representative": false,
+   "license": "Public domain",
+   "credit": "NASA/Kennedy Space Center",
+   "source": "https://commons.wikimedia.org/wiki/File:Apollo_11_launch,_video_of_engines_at_500_fps_(camera_E-8).ogv"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Artemis I Launch from NASA Causeway (Slo Mo) (GX010506).webm",
+   "start": 36,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "Public domain",
+   "credit": "NASA Marshall Space Flight Center",
+   "source": "https://commons.wikimedia.org/wiki/File:Artemis_I_Launch_from_NASA_Causeway_(Slo_Mo)_(GX010506).webm"
+  },
+  {
+   "id": "c4",
+   "commons": "File:ISRO Chandrayaan - 2 Video.webm",
+   "start": 132.1,
+   "dur": 3.8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "GODL-India",
+   "credit": "Indian Space Research Organisation",
+   "source": "https://commons.wikimedia.org/wiki/File:ISRO_Chandrayaan_-_2_Video.webm"
+  },
+  {
+   "id": "c5",
+   "commons": "File:Apollo 11 launch, video of engines at 500 fps (camera E-8).ogv",
+   "start": 96,
+   "dur": 10,
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "representative": false,
+   "license": "Public domain",
+   "credit": "NASA/Kennedy Space Center",
+   "source": "https://commons.wikimedia.org/wiki/File:Apollo_11_launch,_video_of_engines_at_500_fps_(camera_E-8).ogv"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "लॉन्च होते रॉकेट से ये बर्फ़ के टुकड़े क्यों गिरते हैं?",
+   "cap": "आग के बीच बर्फ़ की बारिश!",
+   "shot": "c1"
+  },
+  {
+   "id": 2,
+   "spoken": "राज़ है टंकी में भरी तरल ऑक्सीजन, जो बेहद ठंडी होती है।",
+   "cap": "अंदर भरी है तरल ऑक्सीजन",
+   "shot": "c2"
+  },
+  {
+   "id": 3,
+   "spoken": "घर का फ़्रीज़र माइनस अठारह डिग्री, और तरल ऑक्सीजन माइनस एक सौ तिरासी!",
+   "cap": "फ़्रीज़र से 10 गुना ठंडी",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "घर का फ़्रीज़र",
+     18
+    ],
+    "b": [
+     "तरल ऑक्सीजन",
+     183
+    ],
+    "unit": "°C",
+    "prefix": "-"
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "इतनी ठंडी टंकी को छूते ही, हवा की नमी जमकर बर्फ़ बन जाती है।",
+   "cap": "हवा की नमी बनी बर्फ़",
+   "shot": "c3"
+  },
+  {
+   "id": 5,
+   "spoken": "फिर लॉन्च के ज़ोरदार झटकों से, ये परत टूटकर नीचे गिरती है।",
+   "cap": "झटकों से टूटी बर्फ़ की परत",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "हवा की नमी",
+     "ठंडी टंकी पर जमी",
+     "झटकों से टूटकर गिरी"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "भारत के LVM3 में तो तरल हाइड्रोजन भी है, माइनस दो सौ तिरेपन डिग्री!",
+   "cap": "इसरो LVM3 का क्रायो स्टेज",
+   "shot": "c4",
+   "big": "-253°C"
+  },
+  {
+   "id": 7,
+   "spoken": "यानी ये बर्फ़ रॉकेट की नहीं, हमारी हवा की नमी है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "बर्फ़ = हवा की नमी!",
+   "shot": "c5"
+  }
+ ],
+ "thumb": {
+  "shot": "c3",
+  "t": 4.0,
+  "zoom": 1.6,
+  "center": [
+   0.5,
+   0.68
+  ],
+  "top": "ROCKET LAUNCH",
+  "main": [
+   "आग के बीच",
+   "बर्फ़ क्यों गिरी?!"
+  ],
+  "big": "-183°C ठंड!",
+  "big_xy": [
+   0.5,
+   0.7
+  ],
+  "arrows": [
+   [
+    0.4,
+    0.5,
+    30
+   ]
+  ]
+ },
+ "why_viral": "Every rocket-launch slow-mo (Apollo, Artemis, ISRO) shows white chunks raining off the rocket amid fire, and people ask 'why ice on a burning rocket?'. Saturation check 2026-12-21 (Zapier YouTube search, region IN, short): 'रॉकेट से बर्फ़ क्यों गिरती है लॉन्च' returned 1 Hindi Short on the question; 'rocket launch ice falling why hindi cryogenic' returned 0. Rejected as saturated today: ship anchor (15+ Hindi Shorts), bridge expansion-joint teeth (8+), container twist locks (25), Nilgiri rack railway (25), metro third rail (5+ this month), Gajraj elephant AI (8+), submarine DSRV rescue (12+, in the news), plane tail hole/APU (10+); static wicks (~7) kept as backup.",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/File:Apollo_11_launch,_video_of_engines_at_500_fps_(camera_E-8).ogv (NASA KSC description: 'ice that had formed around the rocket (due to the extremely cold liquid oxygen inside) can be seen falling off')",
+  "https://www.howitworksdaily.com/when-rockets-lift-off-why-do-fragments-of-ice-fall-off-it/ (fuel much colder than air causes water vapour to condense on the tank and freeze into ice; intense forces at launch make the ice fall away)",
+  "https://headedforspace.com/why-ice-forms-on-a-rocket/ (humid air meets cold tank and deposits as ice; vibration and airflow at launch loosen it; LOX below -183 °C, LH2 -253 °C)",
+  "https://www.nasa.gov/centers-and-facilities/marshall/engineers-chill-space-launch-system-rocket-engines-before-launch/ (liquid hydrogen at minus 423 °F = -253 °C; liquid oxygen at minus 297 °F = -183 °C)",
+  "https://www.isro.gov.in/ISRO_EN/LVM3CE20cryogenicengine.html (LVM3 cryogenic upper stage C25, CE-20 engine works with LOX-LH2 propellants)",
+  "https://en.wikipedia.org/wiki/Liquid-propellant_rocket (LH2 stored around 20 K / -253 °C; 'Ice can also form on the outside of the tank, and later fall')",
+  "https://webarchive.library.unt.edu/web/20080916230938/http://www.fda.gov/consumer/updates/foodstorage072108.pdf and https://health.state.mn.us/people/foodsafety/store/coldstore.html (home freezer 0 °F = -18 °C); 183/18 ≈ 10"
+ ],
+ "tags": [
+  "rocket launch",
+  "ice falling from rocket",
+  "liquid oxygen",
+  "cryogenic",
+  "Apollo 11",
+  "ISRO LVM3",
+  "rocket science",
+  "रॉकेट",
+  "इसरो",
+  "engineering facts",
+  "hindi facts",
+  "shorts"
+ ],
+ "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 228 credits (~20,628 left), 36.5 s take",
+ "description": "Why ice falls off rockets at launch (Apollo 11 Saturn V, Artemis, ISRO LVM3 cryogenic stage) explained in Hindi | लॉन्च के वक़्त रॉकेट से बर्फ़ क्यों गिरती है?\n\nरॉकेट की टंकियों में तरल ऑक्सीजन (करीब -183°C) और तरल हाइड्रोजन (-253°C) भरी होती है। इतनी ठंडी टंकी को छूते ही हवा की नमी जमकर बर्फ़ की परत बन जाती है।\nलॉन्च के ज़ोरदार झटकों से ये परत टूटकर गिरती है, यानी ये बर्फ़ रॉकेट की नहीं, हमारी हवा की नमी है! भारत के LVM3 का C25 क्रायोजेनिक स्टेज भी LOX-LH2 से चलता है।\n\nSources: NASA, ISRO, How It Works.\n\nCredits (Wikimedia Commons): Video \"Apollo 11 launch, video of engines at 500 fps (camera E-8)\" by NASA/Kennedy Space Center, public domain; \"Artemis I Launch from NASA Causeway (Slo Mo)\" by NASA Marshall Space Flight Center, public domain; \"ISRO Chandrayaan - 2 Video\" by ISRO, GODL-India. Voice: ElevenLabs (Samay - Clear Social Media Explainer). Graphics: original.\n\n#shorts #rocket #isro #engineeringfacts #hindifacts"
+}

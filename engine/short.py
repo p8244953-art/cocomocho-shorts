@@ -417,7 +417,7 @@ def info_frame(cur, lt):
             bw = int((W - 160) * float(val) / mx * max(0, k)); col = YEL if n == len(items) - 1 else (230, 70, 60)
             if bw > 4:
                 cv2.rectangle(fr, (80, y + 120), (80 + bw, y + 230), col, -1, cv2.LINE_AA)
-            vs = fit(fmt_num(float(val) * max(0, k), int(info.get('decimals', 0))) + (' ' + unit if unit else ''), mfont(), 66, WHITE, 420, 8)
+            vs = fit(info.get('prefix', '') + fmt_num(float(val) * max(0, k), int(info.get('decimals', 0))) + (' ' + unit if unit else ''), mfont(), 66, WHITE, 420, 8)
             blend(fr, vs, W - 80 - vs.shape[1], y + 10, min(1, max(0, k) * 3))
     elif kind == 'steps':
         items = info.get('items', []); n = max(1, len(items)); gap = min(0.9, (dur - 0.4) / n)
