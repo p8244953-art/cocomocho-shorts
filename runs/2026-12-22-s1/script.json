@@ -1,0 +1,195 @@
+{
+ "title": "Runway Numbers Meaning ✈️ | रनवे पर 27 क्यों लिखा होता है? #shorts",
+ "hook_text": "रनवे पर ये नंबर क्यों?!",
+ "why_viral": "Everyone who flies or watches plane-spotting clips sees the giant numbers painted at the runway ends, few know they are compass headings. Saturation check 2026-12-22 (Zapier YouTube search, region IN, hi, short) for 'रनवे पर लिखे नंबर का मतलब': only 3 Hindi Shorts on the question (2021, 2025, Oct 2026), well under the 8 limit. Dropped first: OHE zig-zag wire (25 Hindi Shorts in the last 2 months), loco sanding (25), red ship bottoms (25), tower crane climbing (18). India angle: Delhi IGI's runways 10/28 and 11/29.",
+ "description": "Runway numbers explained: why airport runways are numbered 27, 09, 10/28 (Delhi IGI) - magnetic compass heading. रनवे पर लिखे नंबर का असली मतलब।",
+ "tags": [
+  "runway numbers",
+  "runway numbers meaning",
+  "airport runway",
+  "aviation facts",
+  "रनवे नंबर",
+  "एयरपोर्ट",
+  "हवाई जहाज़",
+  "Delhi airport",
+  "pilot",
+  "engineering facts",
+  "hindi facts",
+  "shorts"
+ ],
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:WATCH- Last Landing 747 At St Maarten (Maho beach) (SXM).webm",
+   "start": 26.5,
+   "dur": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "Aviation Lovers",
+   "source": "https://commons.wikimedia.org/wiki/File:WATCH-_Last_Landing_747_At_St_Maarten_(Maho_beach)_(SXM).webm"
+  },
+  {
+   "id": "c2",
+   "commons": "File:LECU RWY27.webm",
+   "start": 57,
+   "dur": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY-SA 3.0",
+   "credit": "Marostegui",
+   "source": "https://commons.wikimedia.org/wiki/File:LECU_RWY27.webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Tempelhofer Feld.webm",
+   "start": 0,
+   "dur": 6,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY-SA 3.0",
+   "credit": "Mormig",
+   "source": "https://commons.wikimedia.org/wiki/File:Tempelhofer_Feld.webm"
+  },
+  {
+   "id": "c4",
+   "commons": "File:WATCH- Last Landing 747 At St Maarten (Maho beach) (SXM).webm",
+   "start": 70,
+   "dur": 6,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "Aviation Lovers",
+   "source": "https://commons.wikimedia.org/wiki/File:WATCH-_Last_Landing_747_At_St_Maarten_(Maho_beach)_(SXM).webm"
+  },
+  {
+   "id": "c5",
+   "commons": "File:LECU RWY27.webm",
+   "start": 63,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC BY-SA 3.0",
+   "credit": "Marostegui",
+   "source": "https://commons.wikimedia.org/wiki/File:LECU_RWY27.webm"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "रनवे पर ये बड़े नंबर क्यों लिखे होते हैं?",
+   "cap": "हर नंबर में छिपी है एक डिग्री!",
+   "shot": "c1"
+  },
+  {
+   "id": 2,
+   "spoken": "ये गिनती नहीं, ये कंपास की दिशा है!",
+   "cap": "नंबर = कंपास की दिशा",
+   "shot": "c2"
+  },
+  {
+   "id": 3,
+   "spoken": "रनवे दो सौ सत्तर डिग्री की ओर है, तो ज़ीरो हटाओ, बना सत्ताईस!",
+   "cap": "270° का 27",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "दिशा 270°",
+     "आख़िरी 0 हटाओ",
+     "रनवे 27"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "उसी रनवे के दूसरे सिरे पर लिखा होता है नौ!",
+   "cap": "दूसरा सिरा: रनवे 09",
+   "shot": "c3"
+  },
+  {
+   "id": 5,
+   "spoken": "दोनों में हमेशा अठारह का फ़र्क़, यानी ठीक उल्टी दिशा!",
+   "cap": "27 − 9 = 18, यानी 180°",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 18,
+    "unit": "",
+    "label": "दोनों सिरों का फ़र्क़ = 180°",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "दिल्ली एयरपोर्ट के रनवे दस अट्ठाईस और ग्यारह उनतीस भी ऐसे ही बने।",
+   "cap": "दिल्ली: रनवे 10/28, 11/29",
+   "shot": "c4"
+  },
+  {
+   "id": 7,
+   "spoken": "चुंबकीय उत्तर खिसका, तो अमेरिका के टैम्पा में रनवे अठारह बना उन्नीस!",
+   "cap": "टैम्पा 2011: रनवे 18 बना 19",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "चुंबकीय उत्तर खिसका",
+     "दिशा बदली",
+     "रनवे 18 बना 19"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "spoken": "यानी रनवे का नंबर ही उसका कंपास है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "रनवे नंबर = उसका कंपास!",
+   "shot": "c5"
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 2.2,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "एयरपोर्ट रनवे",
+  "main": [
+   "रनवे पर ये नंबर",
+   "क्यों लिखते हैं?!"
+  ],
+  "big": "27 = 270°",
+  "big_xy": [
+   0.5,
+   0.66
+  ],
+  "arrows": []
+ },
+ "sources": [
+  "https://skybrary.aero/articles/runway-designators (designator = whole number nearest one tenth of the magnetic azimuth; opposite ends differ by 18; L/C/R)",
+  "https://www.aopa.org/news-and-media/all-news/2018/june/flight-training-magazine/what-am-i-runway-markings ('Hard-surface runways are numbered by their magnetic headings to the nearest 10 degrees')",
+  "https://phys.org/news/2011-01-tampa-airport-runways-renumbered-due.amp (Tampa 18R/36L renamed 19R/1L for magnetic north pole movement)",
+  "https://www.popsci.com/technology/article/2011-01/shifting-magnetic-north-forces-tampa-airport-close-runways-repaint-heading-designations",
+  "https://www.oneindia.com/2008/10/30/igi-airports-new-runway-11-29-becomes-operational-1225382676.html (Delhi IGI runway 11-29)",
+  "https://dailypioneer.com/2024/state-editions/10-28-runway-at-igia-now-operational--dial.html (Delhi IGI runway 10/28)"
+ ],
+ "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 222 credits (~20,179 left), 35.2 s take"
+}
