@@ -925,5 +925,33 @@
    "https://dailypioneer.com/2024/state-editions/10-28-runway-at-igia-now-operational--dial.html (Delhi IGI runway 10/28)"
   ],
   "sheet": "Not updated: the owner's Sheet (Claude Docs 3cea1b09-...) answered 'access denied / not shared' from this scheduled cloud session"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": 3,
+  "time_ist": "16:12",
+  "run": "2026-12-22-s3",
+  "topic": "Why a metro train cannot move if even one door is open (door / propulsion interlock): Mumbai Metro Line 3 has 8 cars x 4 doors per side = 32 doors a side; every door must be closed and locked before traction power (FTA SA-22-1); sensitive door edges reopen the door when something is caught; Metro Trains Melbourne 2014 (ATSB RO-2014-005): the traction interlock timed out after 60 s and a train departed with doors open, fixed fleet-wide",
+  "title": "Metro Door Interlock Explained 🚇 | एक दरवाज़ा खुला तो मेट्रो क्यों नहीं चलती? #shorts",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [
+   "2026-12-22 16:05"
+  ],
+  "youtube_error": "youtube_upload_video: ('This action has been throttled without retry.', None). Budget before the call: 3 attempts in last 24 h (12-21 16:15, 16:16; 12-22 08:20). New Short went first; pending 2026-12-17-s3, 12-19-s1, 12-19-s3, 12-20-s1, 12-21-s1, 12-22-s1 not tried. Upload text ready in script.json (title, yt_description, tags).",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 239 credits (~19,940 left), 36.2 s take",
+  "instagram": "https://www.instagram.com/reel/DhP2IMuNJkT/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18159532378550366",
+  "facebook": "Posted on Page engfact (1522858324241633), id 2178347526132401",
+  "visuals": "Commons clips (Kolkata Metro CC0, R211 door CC BY-SA 4.0, Twin Cities door CC BY 3.0) + 3 INFO graphics",
+  "duration_s": 37.4,
+  "sources": [
+   "https://www.transit.dot.gov/sites/fta.dot.gov/files/2022-10/FTA-Safety-Advisory-22-1-Rail-Car-Passenger-Door-Inspection-and-Function-Testing.pdf (propulsion interlocks: 'a vehicle cannot move if any interlocked door is not completely closed'; sensitive door edges reopen the door when fouled)",
+   "https://www.atsb.gov.au/safety-issues/RO-2014-005-SI-01 (Metro Trains Melbourne, RO-2014-005: traction interlock deactivated after 60 s, train departed with carriage doors open; fixed fleet-wide)",
+   "https://corporate.mmrcl.com/sites/default/files/MMRC-MML-3-About%20Train%20Trial%20Runs-August%202022-1_1.pdf (Mumbai Metro Line 3: eight cars, four doors on each side of each car)",
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=1553627 (Mumbai metro coaches: 4 doors on each side)",
+   "https://www.psuconnect.in/psu-news/dmrc-records-highest-ever-82-45-lakh-passenger-boardings-in-a-single-day/65045 (Delhi Metro 82,44,903 boardings on 17 Sep 2026)"
+  ]
  }
 ]
