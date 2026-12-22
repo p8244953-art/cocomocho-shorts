@@ -1,0 +1,174 @@
+{
+ "title": "Metro Door Interlock Explained 🚇 | एक दरवाज़ा खुला तो मेट्रो क्यों नहीं चलती? #shorts",
+ "hook_text": "दरवाज़ा खुला, मेट्रो रुकी?!",
+ "why_viral": "Crores of Indians ride metros every day (Delhi Metro record 82.44 lakh boardings on 17 Sep 2026) and everyone has seen a train wait for one stuck door, few know it is a propulsion interlock. Saturation check 2026-12-22 (Zapier YouTube search, region IN, hi, short) for 'मेट्रो के दरवाज़े बंद हुए बिना ट्रेन क्यों नहीं चलती': only 1-2 Hindi Shorts on this question (others are about driverless metro, door beep, emergency opening), under the 8 limit. Dropped first: two pantographs on loco (4+ Hindi Shorts this quarter and many more), bridge expansion-joint teeth (5+ in December), railway gate interlocking (5+). India angle: Mumbai Metro Line 3 (8 cars x 4 doors per side) and a Kolkata Metro clip.",
+ "description": "Metro door interlock explained: why a metro train (Mumbai Metro, Delhi Metro, Kolkata Metro) cannot move if even one door is open. मेट्रो के दरवाज़ों का इंटरलॉक।",
+ "tags": [
+  "metro door",
+  "metro door interlock",
+  "metro train",
+  "Mumbai Metro",
+  "Delhi Metro",
+  "मेट्रो",
+  "मेट्रो के दरवाज़े",
+  "railway engineering",
+  "engineering facts",
+  "hindi facts",
+  "shorts"
+ ],
+ "clips": [
+  {
+   "id": "c2",
+   "commons": "File:R211 Door Closing.webm",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY-SA 4.0",
+   "credit": "Schvaxet",
+   "source": "https://commons.wikimedia.org/wiki/File:R211_Door_Closing.webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Twin Cities METRO Blue Line Doors Closing Chime.webm",
+   "start": 2,
+   "dur": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 3.0",
+   "credit": "chiefbozx",
+   "source": "https://commons.wikimedia.org/wiki/File:Twin_Cities_METRO_Blue_Line_Doors_Closing_Chime.webm"
+  },
+  {
+   "id": "c4",
+   "commons": "File:Dakshineswar bound Kolkata Metro train arriving Mahatma Gandhi Road station.webm",
+   "start": 9,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC0",
+   "credit": "Projjalm",
+   "source": "https://commons.wikimedia.org/wiki/File:Dakshineswar_bound_Kolkata_Metro_train_arriving_Mahatma_Gandhi_Road_station.webm"
+  },
+  {
+   "id": "c5",
+   "commons": "File:Dakshineswar bound Kolkata Metro train arriving Mahatma Gandhi Road station.webm",
+   "start": 14.5,
+   "dur": 3.5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": false,
+   "license": "CC0",
+   "credit": "Projjalm",
+   "source": "https://commons.wikimedia.org/wiki/File:Dakshineswar_bound_Kolkata_Metro_train_arriving_Mahatma_Gandhi_Road_station.webm",
+   "note": "c4 13.5-17 s slowed 2.4x locally"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "मेट्रो का एक दरवाज़ा भी खुला हो, तो ट्रेन चलती क्यों नहीं?",
+   "cap": "एक दरवाज़ा खुला = ट्रेन ठप!",
+   "shot": "c4",
+   "clip_from": 3.5
+  },
+  {
+   "id": 2,
+   "spoken": "मुंबई मेट्रो लाइन तीन की ट्रेन में एक तरफ़ बत्तीस दरवाज़े हैं!",
+   "cap": "8 डिब्बे × 4 दरवाज़े",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 32,
+    "unit": "दरवाज़े",
+    "label": "एक तरफ़, 8 डिब्बों में",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 3,
+   "spoken": "हर दरवाज़ा सिग्नल भेजता है कि वो पूरा बंद हुआ या नहीं।",
+   "cap": "हर दरवाज़ा भेजता है सिग्नल",
+   "shot": "c3"
+  },
+  {
+   "id": 4,
+   "spoken": "सारे बंद और लॉक, तभी मोटर को बिजली मिलती है। इसे कहते हैं इंटरलॉक!",
+   "cap": "इंटरलॉक: पहले दरवाज़े, फिर मोटर",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "सारे दरवाज़े बंद",
+     "लॉक पक्का",
+     "मोटर को बिजली"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "spoken": "किनारे पर हाथ या बैग फँसा, तो दरवाज़ा फिर से खुल जाता है।",
+   "cap": "फँसा? दरवाज़ा फिर खुलेगा",
+   "shot": "c2"
+  },
+  {
+   "id": 6,
+   "spoken": "मेलबर्न में ये लॉक साठ सेकंड बाद खुद हट जाता था, और ट्रेन खुले दरवाज़ों के साथ चल पड़ी!",
+   "cap": "मेलबर्न 2014: खुले दरवाज़े, चलती ट्रेन!",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 60,
+    "unit": "सेकंड",
+    "label": "बाद लॉक खुद हट जाता था",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "इसलिए एक भी दरवाज़ा खुला, तो मेट्रो हिलेगी ही नहीं! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "एक खुला दरवाज़ा = ट्रेन ठप!",
+   "shot": "c5"
+  }
+ ],
+ "thumb": {
+  "shot": "c2",
+  "t": 1.5,
+  "zoom": 1.05,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "मेट्रो इंजीनियरिंग",
+  "main": [
+   "एक दरवाज़ा खुला,",
+   "मेट्रो क्यों रुकी?!"
+  ],
+  "big": "32 दरवाज़े!",
+  "big_xy": [
+   0.5,
+   0.66
+  ],
+  "arrows": []
+ },
+ "sources": [
+  "https://www.transit.dot.gov/sites/fta.dot.gov/files/2022-10/FTA-Safety-Advisory-22-1-Rail-Car-Passenger-Door-Inspection-and-Function-Testing.pdf (propulsion interlocks: 'a vehicle cannot move if any interlocked door is not completely closed'; sensitive door edges reopen the door when fouled)",
+  "https://www.atsb.gov.au/safety-issues/RO-2014-005-SI-01 (Metro Trains Melbourne, RO-2014-005: traction interlock deactivated after 60 s, train departed with carriage doors open; fixed fleet-wide)",
+  "https://corporate.mmrcl.com/sites/default/files/MMRC-MML-3-About%20Train%20Trial%20Runs-August%202022-1_1.pdf (Mumbai Metro Line 3: eight cars, four doors on each side of each car)",
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=1553627 (Mumbai metro coaches: 4 doors on each side)",
+  "https://www.psuconnect.in/psu-news/dmrc-records-highest-ever-82-45-lakh-passenger-boardings-in-a-single-day/65045 (Delhi Metro 82,44,903 boardings on 17 Sep 2026)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
