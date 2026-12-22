@@ -625,8 +625,10 @@
   "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 214 credits (~22,730 left), no speed-up",
   "youtube": null,
   "youtube_pending": true,
-  "youtube_attempts_ist": [],
-  "youtube_error": "Not attempted: runbook upload budget (attempts in last 24 h at 16:08 IST: 12-16 22:45, 23:03, 12-17 07:58, 12:10 = 4, limit 4). Budget frees after 22:45 IST today. Files pushed. Pending queue (oldest first): 2026-12-15-s4-b, 2026-12-16-s1, 2026-12-16-s3, 2026-12-17-s2, 2026-12-17-s3.",
+  "youtube_attempts_ist": [
+   "2026-12-22 08:20"
+  ],
+  "youtube_error": "Not attempted: runbook upload budget (attempts in last 24 h at 16:08 IST: 12-16 22:45, 23:03, 12-17 07:58, 12:10 = 4, limit 4). Budget frees after 22:45 IST today. Files pushed. Pending queue (oldest first): 2026-12-15-s4-b, 2026-12-16-s1, 2026-12-16-s3, 2026-12-17-s2, 2026-12-17-s3. | 2026-12-22 08:20 IST: pending upload tried first by run 2026-12-22-s1 (24-h count was 2): \"This action has been throttled without retry.\" Not retried.",
   "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
   "instagram": "https://www.instagram.com/reel/DhC-ySWB7Ze/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
   "ig_media_id": "18224605423357917",
@@ -892,5 +894,35 @@
    "https://ntrs.nasa.gov/api/citations/19910023312/downloads/19910023312.pdf (Naval Air Test Center P-3B P-static tests: failed dischargers caused P-static noise)"
   ],
   "sheet": "Not updated: Claude Docs read of Sheet 3cea1b09-... answered verdict 'deny' (access) from this scheduled cloud session (same as s1 today). Rows to add: Views Report (2026-12-21 Shaam static wicks /shorts/iNi0YFEmBo0; also 2026-12-17 Dopahar crawler /shorts/8ViDaPcGJhg); Aaj ke Shorts row Shaam = Live."
+ },
+ {
+  "date": "2026-12-22",
+  "time_ist": "08:27",
+  "run": "2026-12-22-s1",
+  "slot": 1,
+  "topic": "Why runways have big numbers: the designator is the magnetic heading rounded to 10 degrees with the last zero dropped (270 deg -> 27); the opposite end differs by 18 (27/09); Delhi IGI runways 10/28 and 11/29; magnetic north drift made Tampa renumber 18R/36L to 19R/1L in 2011",
+  "title": "Runway Numbers Meaning ✈️ | रनवे पर 27 क्यों लिखा होता है? #shorts",
+  "status": "POSTED on Instagram + Facebook; YouTube pending (Zapier youtube_upload_video throttled on the pending 2026-12-17-s3 upload just before; not retried per runbook)",
+  "length_s": 35.1,
+  "visuals": "3 Commons sources, 5 clip cuts: Maho beach 747 landing (Aviation Lovers, CC BY 3.0, representative, hook + runway shot), LECU RWY27 cockpit approach to a real runway 27 (Marostegui, CC BY-SA 3.0, used twice; '27' painted number visible at the end), Tempelhofer Feld drone over runway threshold (Mormig, CC BY-SA 3.0, representative) + 3 INFO graphics (steps 270->27; counter 18; steps Tampa 18->19). Commons search 'too busy' all run; clips found via Category:Videos of aircraft / airplanes / aircraft cockpits. Thumbnail from the 747 approach frame.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 222 credits (~20,179 left), 35.2 s take",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [],
+  "youtube_error": "Not attempted: the YouTube connector answered 'This action has been throttled without retry.' at 2026-12-22 08:20 IST on the pending 2026-12-17-s3 upload (24-h count before it was 2: 12-21 16:15, 16:16). Per runbook no further YouTube calls this run. Upload text ready in script.json (title, yt_description, tags).",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
+  "instagram": "https://www.instagram.com/reel/DhPBZoxStYI/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18401436697164744",
+  "facebook": "Posted on Page engfact (1522858324241633), id 946380198464458",
+  "ready_files": "runs/2026-12-22-s1/short.mp4, thumb.jpg, script.json, credits.txt, reel_ig_720.mp4",
+  "why_viral": "Everyone who flies or watches plane-spotting clips sees the giant numbers painted at the runway ends, few know they are compass headings. Saturation check 2026-12-22 (Zapier YouTube search, region IN, hi, short) for 'रनवे पर लिखे नंबर का मतलब': only 3 Hindi Shorts on the question (2021, 2025, Oct 2026), well under the 8 limit. Dropped first: OHE zig-zag wire (25 Hindi Shorts in the last 2 months), loco sanding (25), red ship bottoms (25), tower crane climbing (18). India angle: Delhi IGI's runways 10/28 and 11/29.",
+  "sources": [
+   "https://skybrary.aero/articles/runway-designators (designator = whole number nearest one tenth of the magnetic azimuth; opposite ends differ by 18; L/C/R)",
+   "https://www.aopa.org/news-and-media/all-news/2018/june/flight-training-magazine/what-am-i-runway-markings ('Hard-surface runways are numbered by their magnetic headings to the nearest 10 degrees')",
+   "https://phys.org/news/2011-01-tampa-airport-runways-renumbered-due.amp (Tampa 18R/36L renamed 19R/1L for magnetic north pole movement)",
+   "https://www.popsci.com/technology/article/2011-01/shifting-magnetic-north-forces-tampa-airport-close-runways-repaint-heading-designations",
+   "https://www.oneindia.com/2008/10/30/igi-airports-new-runway-11-29-becomes-operational-1225382676.html (Delhi IGI runway 11-29)",
+   "https://dailypioneer.com/2024/state-editions/10-28-runway-at-igia-now-operational--dial.html (Delhi IGI runway 10/28)"
+  ]
  }
 ]
