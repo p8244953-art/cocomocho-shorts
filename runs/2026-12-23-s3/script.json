@@ -1,0 +1,202 @@
+{
+ "title": "Snow Blower Machine Kaise Kaam Karti Hai ❄️ | बर्फ़ 45 मीटर दूर कैसे?! #shorts",
+ "hook_text": "बर्फ़ इतनी दूर कैसे?!",
+ "tags": [
+  "snow blower",
+  "rotary snow blower",
+  "snow cutter",
+  "how snow blower works",
+  "Zojila Pass",
+  "BRO",
+  "स्नो ब्लोअर",
+  "बर्फ़ हटाने की मशीन",
+  "ज़ोजिला",
+  "engineering facts",
+  "hindi facts",
+  "shorts"
+ ],
+ "clips": [],
+ "photos": [
+  {
+   "id": "p1",
+   "commons": "File:Eng Fact snow blower illustration",
+   "file": "photos/p1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original illustration"
+  },
+  {
+   "id": "p2",
+   "commons": "File:Eng Fact snow blower illustration (auger)",
+   "file": "photos/p2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original illustration"
+  },
+  {
+   "id": "p3",
+   "commons": "File:Eng Fact snow blower illustration (chute)",
+   "file": "photos/p3.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original illustration"
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "ये मशीन बर्फ़ को पैंतालीस मीटर दूर कैसे फेंकती है?",
+   "cap": "बर्फ़ की उड़ान: 45 मीटर तक!",
+   "shot": "p1",
+   "arrows": [
+    [
+     0.74,
+     0.42,
+     -60
+    ]
+   ],
+   "big": "45 M",
+   "big_y": 0.3
+  },
+  {
+   "id": 2,
+   "spoken": "इसे स्नो ब्लोअर कहते हैं, और इसके अंदर दो हिस्से काम करते हैं।",
+   "cap": "स्नो ब्लोअर = दो हिस्से",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "स्नो ब्लोअर",
+     "हिस्सा 1: ऑगर",
+     "हिस्सा 2: इम्पेलर"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "spoken": "आगे घूमता पेंच, यानी ऑगर, बर्फ़ काटकर बीच में धकेलता है।",
+   "cap": "ऑगर: काटो और बीच में लाओ",
+   "shot": "p2",
+   "arrows": [
+    [
+     0.5,
+     0.62,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "spoken": "फिर पीछे तेज़ घूमता पंखा, यानी इम्पेलर, उसे चिमनी से बाहर उड़ा देता है।",
+   "cap": "इम्पेलर: तेज़ पंखा फेंकता है",
+   "shot": "p3",
+   "arrows": [
+    [
+     0.55,
+     0.75,
+     -90
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "spoken": "रनवे वाली बड़ी मशीन बर्फ़ को दो क्रिकेट पिच से भी दूर फेंकती है।",
+   "cap": "45 मीटर = 2 पिच से ज़्यादा",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "क्रिकेट पिच",
+     20
+    ],
+    "b": [
+     "बर्फ़ की उड़ान",
+     45
+    ],
+    "unit": "मीटर"
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "और एक घंटे में करीब सात हज़ार टन बर्फ़ हटा देती है!",
+   "cap": "1 घंटे में ~7,000 टन बर्फ़",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 7000,
+    "unit": "टन",
+    "label": "1 घंटे में (करीब)",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "भारत में बीआरओ ऐसे स्नो कटर से साढ़े ग्यारह हज़ार फ़ुट ऊँचा ज़ोजिला दर्रा खुला रखता है।",
+   "cap": "ज़ोजिला: 11,643 फ़ुट ऊँचा",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 11643,
+    "unit": "फ़ुट",
+    "label": "ज़ोजिला दर्रा",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 8,
+   "spoken": "तो बर्फ़ को पेंच काटता है, और पंखा फेंकता है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "पेंच काटे, पंखा फेंके!",
+   "shot": "p1"
+  }
+ ],
+ "thumb": {
+  "shot": "p1",
+  "t": 0,
+  "zoom": 1.15,
+  "center": [
+   0.6,
+   0.5
+  ],
+  "top": "स्नो ब्लोअर",
+  "main": [
+   "बर्फ़ इतनी दूर",
+   "कैसे फेंकी?!"
+  ],
+  "big": "45 मीटर!",
+  "big_xy": [
+   0.5,
+   0.66
+  ],
+  "arrows": [
+   [
+    0.8,
+    0.5,
+    -125
+   ]
+  ]
+ },
+ "sources": [
+  "https://www.aebi-schmidt.com/nb-no/produkter/mb/snofresere/mb4/",
+  "https://www.aviationpros.com/aoa/article/21244598/mb-airport-maintenance-products-mb4-high-speed-runway-snowblower-moves-7500-tons-of-snow-per-hour",
+  "https://engineerfix.com/how-does-a-snow-blower-work/",
+  "https://www.jackssmallengines.com/diy/how-snow-blowers-work",
+  "https://www.cat.com/en_ZA/products/new/attachments/snow-products/snow-blowers/130301.html",
+  "https://www.greaterkashmir.com/kashmir/zojila-pass-defies-winter-closure-this-season",
+  "https://www.tribuneindia.com/news/j-k/bros-relentless-efforts-keeps-zojila-pass-open-in-winters-despite-heavy-snowfall-official-467695/amp",
+  "https://newsonair.gov.in/over-1000-commuters-rescued-from-snowbound-zojila-pass-along-srinagar-leh-highway-in-sub-zero-temperatures/"
+ ],
+ "why_viral": "Snow season: Zojila Pass is in the news this month (AIR, 13 Dec 2026: 1,000+ commuters rescued from snowbound Zojila; BRO keeps the Srinagar-Leh road open with snow cutters). Snow-blower clips are hugely watched as satisfying footage in India (Gulmarg/Manali/Atal Tunnel snow cutter clips), but almost none explain HOW the machine throws snow (auger + impeller). Saturation check 2026-12-23 (Zapier YouTube search, region IN, hi, short) 'बर्फ हटाने वाली मशीन सड़क कैसे साफ करती है snow cutter BRO': only plain footage clips, ~0-2 Hindi explainers of the mechanism. Dropped: OHE catenary zig-zag (25 Hindi Shorts).",
+ "facts_notes": "MB4 (MB / Aebi Schmidt): up to 7,500 (US) tons/hour = ~6,800 tonnes, said 'करीब सात हज़ार टन'; throws up to 150 ft (~45 m) per Aebi Schmidt page. Zojila 11,643 ft (Greater Kashmir 2026, Tribune 2023). Tribune 2023: BRO used 20+ heavy equipment incl. four snow cutters at Zojila. Two-stage: auger feeds to centre, impeller throws via chute (Engineer Fix, Jack's Small Engines, Cat).",
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "yt_description": "How does a snow blower (rotary snow blower / snow cutter) work? Auger + impeller explained, and how BRO keeps Zojila Pass open | स्नो ब्लोअर बर्फ़ 45 मीटर दूर कैसे फेंकता है?\nआगे लगा घूमता पेंच (ऑगर) बर्फ़ काटकर बीच में लाता है, और पीछे तेज़ घूमता पंखा (इम्पेलर) उसे चिमनी से बाहर फेंक देता है।\nएयरपोर्ट रनवे की बड़ी MB4 मशीन बर्फ़ को करीब 45 मीटर (150 फ़ुट) तक फेंकती है और एक घंटे में करीब 7,000 टन (7,500 US टन) बर्फ़ हटा सकती है।\nभारत में BRO स्नो कटर मशीनों से 11,643 फ़ुट ऊँचा ज़ोजिला दर्रा (श्रीनगर-लेह हाईवे) सर्दियों में खुला रखता है।\n\nGraphics and snow blower illustration: original (Eng Fact).\nVoice: ElevenLabs: Samay - Clear Social Media Explainer. Music & SFX: original.\n\n#snowblower #ZojilaPass #BRO #engineeringfacts #shorts",
+ "ig_caption": "बर्फ़ 45 मीटर दूर कैसे?! ❄️\nआगे का घूमता पेंच (ऑगर) बर्फ़ काटकर बीच में लाता है, और तेज़ पंखा (इम्पेलर) उसे चिमनी से बाहर उड़ा देता है। बड़ी मशीन एक घंटे में करीब 7,000 टन बर्फ़ हटाती है!\nभारत में BRO ऐसे स्नो कटर से 11,643 फ़ुट ऊँचा ज़ोजिला दर्रा खुला रखता है।\n\nFollow @eng_fact_ for daily engineering facts 🚀\n\nGraphics and snow blower illustration: original (Eng Fact).\nVoice: ElevenLabs: Samay - Clear Social Media Explainer. Music & SFX: original.\n\n#engineering #engineeringfacts #hindifacts #reels #snowblower #snow #zojila #ladakh #BRO #machines #sciencefacts"
+}
