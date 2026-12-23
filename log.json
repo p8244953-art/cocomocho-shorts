@@ -626,9 +626,10 @@
   "youtube": null,
   "youtube_pending": true,
   "youtube_attempts_ist": [
-   "2026-12-22 08:20"
+   "2026-12-22 08:20",
+   "2026-12-23 07:40"
   ],
-  "youtube_error": "Not attempted: runbook upload budget (attempts in last 24 h at 16:08 IST: 12-16 22:45, 23:03, 12-17 07:58, 12:10 = 4, limit 4). Budget frees after 22:45 IST today. Files pushed. Pending queue (oldest first): 2026-12-15-s4-b, 2026-12-16-s1, 2026-12-16-s3, 2026-12-17-s2, 2026-12-17-s3. | 2026-12-22 08:20 IST: pending upload tried first by run 2026-12-22-s1 (24-h count was 2): \"This action has been throttled without retry.\" Not retried.",
+  "youtube_error": "youtube_upload_video throttled again 2026-12-23 07:40 IST ('This action has been throttled without retry.'). Still pending.",
   "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
   "instagram": "https://www.instagram.com/reel/DhC-ySWB7Ze/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
   "ig_media_id": "18224605423357917",
@@ -954,5 +955,36 @@
    "https://www.psuconnect.in/psu-news/dmrc-records-highest-ever-82-45-lakh-passenger-boardings-in-a-single-day/65045 (Delhi Metro 82,44,903 boardings on 17 Sep 2026)"
   ],
   "sheet": "Not updated: Claude Docs answered 'access denied / not shared' for the Sheet from this scheduled run (same as 2026-12-22-s1)."
+ },
+ {
+  "date": "2026-12-23",
+  "time_ist": "08:17",
+  "run": "2026-12-23-s1",
+  "slot": 1,
+  "topic": "Why sparks fly from railway tracks at night: rail grinding train. Indian Railways RGM96 (Loram design) has 96 grinding stones; grinds at 22 km/h (hauls at 100 km/h); removes worn-out profile and fatigue material with micro-cracks; track life up by at least 25%; BEML built the first rake at KGF Rail Coach Unit II (handed over 25 Apr 2023, first RGM96 built outside USA); Railway Board ordered 10 rakes from Loram",
+  "title": "Rail Grinding Train Sparks 🔥 | रात में पटरी पर ये आग क्यों? #shorts",
+  "status": "POSTED on Instagram + Facebook; YouTube pending (Zapier youtube_upload_video throttled on the pending 2026-12-17-s3 upload at 07:40 IST; not retried this run per runbook)",
+  "length_s": 37.5,
+  "visuals": "3 Commons clips, 5 cuts: Schienenschleifzug am Bahnhof Spiez Dez 2023 (Nachtbold, CC0, night spark showers, hook + payoff + thumbnail), Schienenschleifen Köln-Merkenich (Raimond Spekking, CC BY-SA 4.0), Hlubočepy kolejový brus (ŠJů, CC BY 4.0), all representative + 2 INFO graphics (steps; counter 25%). Commons API and upload host answered 429 from 07:45; clips found via category HTML pages and downloaded by retrying upload.wikimedia.org.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 233 credits (~19,100 left); take 38.3 s so lines sped up 6% (atempo 1.06)",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [],
+  "youtube_error": "Not attempted: the YouTube connector answered 'This action has been throttled without retry.' at 2026-12-23 07:40 IST on the pending 2026-12-17-s3 upload (24-h count before it was 2: 12-22 08:20, 16:05). Per runbook no further YouTube calls this run. Upload text ready in script.json (title, yt_description, tags).",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
+  "instagram": "https://www.instagram.com/reel/DhRlNa4i5l8/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18228459862353431",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1649614086851840",
+  "ready_files": "runs/2026-12-23-s1/short.mp4, thumb.jpg, script.json, credits.txt, reel_ig_720.mp4",
+  "why_viral": "Rail grinding trains shower sparks along the track at night; railfans film them and the clips are dramatic, but almost nobody in India knows what they are. India-first and fresh: Railway Board ordered 10 RGM96 rakes from Loram, and BEML built the first one at KGF (Kolar) in 2023, the first RGM96 made outside the USA. Saturation check 2026-12-23 (Zapier YouTube search, region IN, hi, short) for 'रेल पटरी घिसने वाली ट्रेन चिंगारी rail grinding': only 1 Hindi Short on it (Surya Prakash, Sep 2026); the rest were unrelated angle-grinder videos. Dropped before: container twistlock (20+ Hindi Shorts) and OHE neutral section (20+).",
+  "sources": [
+   "https://psuwatch.com/amp/story/defencewatch/beml-hands-over-1st-rake-of-the-rail-grinding-machine-to-loram-usa",
+   "https://mobilityoutlook.com/news/beml-delivers-1st-rake-of-locally-made-rail-grinding-machine",
+   "https://www.psuconnect.in/news/beml-hands-over-1st-rake-of-rail-grinding-machine/37378",
+   "https://metrorailnews.in/m-s-loram-usa-receives-the-first-rake-of-the-rail-grinding-machine-from-beml/",
+   "https://www.globalrailwayreview.com/article/1534/regular-grinding-is-the-key-to-long-rail-life/",
+   "https://www.networkrail.co.uk/running-the-railway/looking-after-the-railway/our-fleet-machines-and-vehicles/track-treatment-fleet/",
+   "https://eparlib.nic.in/bitstream/123456789/458870/1/71349.pdf"
+  ]
  }
 ]
