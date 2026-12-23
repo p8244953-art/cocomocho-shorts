@@ -627,9 +627,10 @@
   "youtube_pending": true,
   "youtube_attempts_ist": [
    "2026-12-22 08:20",
-   "2026-12-23 07:40"
+   "2026-12-23 07:40",
+   "2026-12-23 15:38"
   ],
-  "youtube_error": "youtube_upload_video throttled again 2026-12-23 07:40 IST ('This action has been throttled without retry.'). Still pending.",
+  "youtube_error": "youtube_upload_video throttled again 2026-12-23 07:40 IST ('This action has been throttled without retry.'). Still pending. | 2026-12-23 15:38 IST (2026-12-23-s3 run): 'This action has been throttled without retry.' Still pending.",
   "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
   "instagram": "https://www.instagram.com/reel/DhC-ySWB7Ze/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
   "ig_media_id": "18224605423357917",
@@ -987,5 +988,37 @@
    "https://eparlib.nic.in/bitstream/123456789/458870/1/71349.pdf"
   ],
   "sheet": "Not updated: Claude Docs answered 'access denied / not shared' for the Sheet from this scheduled run (same as 2026-12-22 runs)."
+ },
+ {
+  "date": "2026-12-23",
+  "time_ist": "16:10",
+  "run": "2026-12-23-s3",
+  "slot": 3,
+  "topic": "How a snow blower throws snow so far: two-stage rotary snow blower, auger cuts and feeds snow to the centre, impeller (fast fan) throws it out of the chute; big runway MB4 (MB / Aebi Schmidt) throws up to 150 ft (~45 m) and clears up to 7,500 US tons (~6,800 t) per hour; BRO keeps 11,643 ft Zojila Pass open with snow cutters",
+  "title": "Snow Blower Machine Kaise Kaam Karti Hai ❄️ | बर्फ़ 45 मीटर दूर कैसे?! #shorts",
+  "status": "POSTED on Instagram + Facebook; YouTube pending (Zapier youtube_upload_video throttled on the pending 2026-12-17-s3 upload at 15:38 IST; not retried this run per runbook)",
+  "length_s": 37.7,
+  "visuals": "graphics-only (Commons 429): Commons API and upload.wikimedia.org answered 429 from 15:45 to 16:03 IST (18+ min) for every file; picked ODOT/Montreal clips could not be downloaded. Own drawn snow blower illustration (3 crops) + 4 INFO graphics (steps; compare cricket pitch 20 m vs 45 m; counter 7,000 t; counter 11,643 ft).",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 265 credits (~18,840 left); take 40.3 s so lines sped up ~11.7% (atempo 1.09 x 1.025)",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [],
+  "youtube_error": "Not attempted: the YouTube connector answered 'This action has been throttled without retry.' at 2026-12-23 15:38 IST on the pending 2026-12-17-s3 upload. Upload text ready in script.json (title, yt_description, tags).",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
+  "instagram": "https://www.instagram.com/reel/DhSbYbNsaLM/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18082073099764638",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1425856456112932",
+  "ready_files": "runs/2026-12-23-s3/short.mp4, thumb.jpg, script.json, credits.txt, reel_ig_720.mp4",
+  "why_viral": "Snow season: Zojila Pass is in the news this month (AIR, 13 Dec 2026: 1,000+ commuters rescued from snowbound Zojila; BRO keeps the Srinagar-Leh road open with snow cutters). Snow-blower clips are hugely watched as satisfying footage in India (Gulmarg/Manali/Atal Tunnel snow cutter clips), but almost none explain HOW the machine throws snow (auger + impeller). Saturation check 2026-12-23 (Zapier YouTube search, region IN, hi, short) 'बर्फ हटाने वाली मशीन सड़क कैसे साफ करती है snow cutter BRO': only plain footage clips, ~0-2 Hindi explainers of the mechanism. Dropped: OHE catenary zig-zag (25 Hindi Shorts).",
+  "sources": [
+   "https://www.aebi-schmidt.com/nb-no/produkter/mb/snofresere/mb4/",
+   "https://www.aviationpros.com/aoa/article/21244598/mb-airport-maintenance-products-mb4-high-speed-runway-snowblower-moves-7500-tons-of-snow-per-hour",
+   "https://engineerfix.com/how-does-a-snow-blower-work/",
+   "https://www.jackssmallengines.com/diy/how-snow-blowers-work",
+   "https://www.cat.com/en_ZA/products/new/attachments/snow-products/snow-blowers/130301.html",
+   "https://www.greaterkashmir.com/kashmir/zojila-pass-defies-winter-closure-this-season",
+   "https://www.tribuneindia.com/news/j-k/bros-relentless-efforts-keeps-zojila-pass-open-in-winters-despite-heavy-snowfall-official-467695/amp",
+   "https://newsonair.gov.in/over-1000-commuters-rescued-from-snowbound-zojila-pass-along-srinagar-leh-highway-in-sub-zero-temperatures/"
+  ]
  }
 ]
