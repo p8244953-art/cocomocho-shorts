@@ -1,0 +1,181 @@
+{
+ "title": "Rail Grinding Train Sparks 🔥 | रात में पटरी पर ये आग क्यों? #shorts",
+ "hook_text": "पटरी पर ये आग क्यों?!",
+ "tags": [
+  "rail grinding",
+  "rail grinding train",
+  "RGM96",
+  "BEML",
+  "Indian Railways",
+  "रेल ग्राइंडिंग",
+  "पटरी की घिसाई",
+  "भारतीय रेल",
+  "railway track maintenance",
+  "engineering facts",
+  "hindi facts",
+  "shorts"
+ ],
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Schienenschleifzug am Bahnhof Spiez, Dezember 2023.webm",
+   "start": 5,
+   "dur": 14,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC0",
+   "credit": "Nachtbold",
+   "source": "https://commons.wikimedia.org/wiki/File:Schienenschleifzug_am_Bahnhof_Spiez,_Dezember_2023.webm"
+  },
+  {
+   "id": "c2",
+   "commons": "File:Schienenschleifen Köln-Merkenich.webm",
+   "start": 13,
+   "dur": 10,
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY-SA 4.0",
+   "credit": "Raimond Spekking",
+   "source": "https://commons.wikimedia.org/wiki/File:Schienenschleifen_K%C3%B6ln-Merkenich.webm"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Hlubočepy, kolejový brus.webm",
+   "start": 0,
+   "dur": 6.2,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY 4.0",
+   "credit": "ŠJů",
+   "source": "https://commons.wikimedia.org/wiki/File:Hlubo%C4%8Depy,_kolejov%C3%BD_brus.webm"
+  },
+  {
+   "id": "c4",
+   "commons": "File:Schienenschleifzug am Bahnhof Spiez, Dezember 2023.webm",
+   "start": 17,
+   "dur": 7.5,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC0",
+   "credit": "Nachtbold",
+   "source": "https://commons.wikimedia.org/wiki/File:Schienenschleifzug_am_Bahnhof_Spiez,_Dezember_2023.webm"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "रात में रेल की पटरी पर ये आग की बारिश क्यों?",
+   "cap": "ये आग नहीं, पटरी की घिसाई है!",
+   "shot": "c1"
+  },
+  {
+   "id": 2,
+   "spoken": "भारत की नई ग्राइंडिंग ट्रेन के नीचे छियानवे घूमते पत्थर लगे हैं।",
+   "cap": "RGM96: 96 घिसाई वाले पत्थर",
+   "shot": "c1",
+   "big": "96",
+   "clip_from": 3.5
+  },
+  {
+   "id": 3,
+   "spoken": "लाखों पहियों की मार से पटरी पर बारीक दरारें बनती हैं।",
+   "cap": "पहियों की मार = बारीक दरारें",
+   "shot": "c2"
+  },
+  {
+   "id": 4,
+   "spoken": "मशीन थकी हुई ऊपरी परत छीलकर पटरी का आकार सही करती है।",
+   "cap": "ऊपरी परत छीलो, दरारें गायब",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "पहियों की मार",
+     "बारीक दरारें",
+     "ऊपरी परत घिसी",
+     "पटरी फिर नई"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "spoken": "घिसते वक़्त ये सिर्फ़ बाईस किलोमीटर प्रति घंटे से रेंगती है।",
+   "cap": "घिसाई की रफ़्तार: बस 22 किमी/घंटा",
+   "shot": "c3",
+   "big": "22 KM/H"
+  },
+  {
+   "id": 6,
+   "spoken": "बीईएमएल ने भारत में ये मशीन बनाई, रेलवे ने दस मंगवाईं।",
+   "cap": "BEML ने बनाई, रेलवे ने 10 मंगवाईं",
+   "shot": "c2",
+   "clip_from": 5,
+   "big": "10"
+  },
+  {
+   "id": 7,
+   "spoken": "इससे पटरी की उम्र कम से कम पच्चीस प्रतिशत बढ़ जाती है।",
+   "cap": "पटरी की उम्र: कम से कम +25%",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 25,
+    "unit": "%",
+    "label": "ज़्यादा उम्र (कम से कम)",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 8,
+   "spoken": "यानी ये आग पटरी को जलाती नहीं, बचाती है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "ये आग पटरी को बचाती है!",
+   "shot": "c4"
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 3,
+  "zoom": 1.2,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "रेल ग्राइंडिंग",
+  "main": [
+   "रात में पटरी पर",
+   "ये आग क्यों?!"
+  ],
+  "big": "96 पत्थर!",
+  "big_xy": [
+   0.5,
+   0.66
+  ],
+  "arrows": []
+ },
+ "why_viral": "Rail grinding trains shower sparks along the track at night; railfans film them and the clips are dramatic, but almost nobody in India knows what they are. India-first and fresh: Railway Board ordered 10 RGM96 rakes from Loram, and BEML built the first one at KGF (Kolar) in 2023, the first RGM96 made outside the USA. Saturation check 2026-12-23 (Zapier YouTube search, region IN, hi, short) for 'रेल पटरी घिसने वाली ट्रेन चिंगारी rail grinding': only 1 Hindi Short on it (Surya Prakash, Sep 2026); the rest were unrelated angle-grinder videos. Dropped before: container twistlock (20+ Hindi Shorts) and OHE neutral section (20+).",
+ "sources": [
+  "https://psuwatch.com/amp/story/defencewatch/beml-hands-over-1st-rake-of-the-rail-grinding-machine-to-loram-usa",
+  "https://mobilityoutlook.com/news/beml-delivers-1st-rake-of-locally-made-rail-grinding-machine",
+  "https://www.psuconnect.in/news/beml-hands-over-1st-rake-of-rail-grinding-machine/37378",
+  "https://metrorailnews.in/m-s-loram-usa-receives-the-first-rake-of-the-rail-grinding-machine-from-beml/",
+  "https://www.globalrailwayreview.com/article/1534/regular-grinding-is-the-key-to-long-rail-life/",
+  "https://www.networkrail.co.uk/running-the-railway/looking-after-the-railway/our-fleet-machines-and-vehicles/track-treatment-fleet/",
+  "https://eparlib.nic.in/bitstream/123456789/458870/1/71349.pdf"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "yt_description": "Rail grinding train explained: why sparks fly from railway tracks at night (Indian Railways RGM96 rail grinding machine, built by BEML at KGF for Loram). रेल ग्राइंडिंग ट्रेन: पटरी पर चिंगारियाँ क्यों?\nभारतीय रेल की नई RGM96 ग्राइंडिंग मशीन में 96 घिसाई वाले पत्थर हैं। ये पटरी की ऊपरी थकी हुई परत (बारीक दरारों वाली) घिसकर हटाती है और पटरी का आकार फिर सही करती है।\nघिसाई के समय ये 22 किमी/घंटा से चलती है। BEML ने कोलार (KGF) में पहला रेक बनाया (2023) और रेलवे बोर्ड ने 10 रेक का ऑर्डर दिया है। इससे ट्रैक की उम्र कम से कम 25% बढ़ती है।\n\nPhotos and videos via Wikimedia Commons:\nSchienenschleifzug am Bahnhof Spiez, Dezember 2023.webm: Nachtbold, CC0 (https://commons.wikimedia.org/wiki/File:Schienenschleifzug_am_Bahnhof_Spiez,_Dezember_2023.webm)\nSchienenschleifen Köln-Merkenich.webm: Raimond Spekking, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Schienenschleifen_K%C3%B6ln-Merkenich.webm)\nHlubočepy, kolejový brus.webm: ŠJů, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Hlubo%C4%8Depy,_kolejov%C3%BD_brus.webm)\nVoice: ElevenLabs: Samay - Clear Social Media Explainer. Music & SFX: original.\n\n#railgrinding #IndianRailways #engineeringfacts #hindifacts #shorts",
+ "ig_caption": "रात में पटरी पर ये आग क्यों?! 🔥\nये रेल ग्राइंडिंग ट्रेन है: 96 घूमते पत्थर पटरी की थकी हुई ऊपरी परत घिसकर बारीक दरारें हटाते हैं। BEML ने भारत में बनाई, रेलवे ने 10 मंगवाईं, और पटरी की उम्र कम से कम 25% बढ़ती है।\nFollow @eng_fact_ for daily engineering facts 🚀\n\nPhotos and videos via Wikimedia Commons:\nSchienenschleifzug am Bahnhof Spiez, Dezember 2023.webm: Nachtbold, CC0 (https://commons.wikimedia.org/wiki/File:Schienenschleifzug_am_Bahnhof_Spiez,_Dezember_2023.webm)\nSchienenschleifen Köln-Merkenich.webm: Raimond Spekking, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Schienenschleifen_K%C3%B6ln-Merkenich.webm)\nHlubočepy, kolejový brus.webm: ŠJů, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Hlubo%C4%8Depy,_kolejov%C3%BD_brus.webm)\nVoice: ElevenLabs: Samay - Clear Social Media Explainer. Music & SFX: original.\n\n#engineering #engineeringfacts #hindifacts #reels #indianrailways #railgrinding #railway #BEML #trainfacts #makeinindia #railfan"
+}
