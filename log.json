@@ -628,9 +628,10 @@
   "youtube_attempts_ist": [
    "2026-12-22 08:20",
    "2026-12-23 07:40",
-   "2026-12-23 15:38"
+   "2026-12-23 15:38",
+   "2026-12-24 07:38"
   ],
-  "youtube_error": "youtube_upload_video throttled again 2026-12-23 07:40 IST ('This action has been throttled without retry.'). Still pending. | 2026-12-23 15:38 IST (2026-12-23-s3 run): 'This action has been throttled without retry.' Still pending.",
+  "youtube_error": "youtube_upload_video throttled again 2026-12-24 07:38 IST ('This action has been throttled without retry.'). Budget before the call: 2 attempts in last 24 h (12-23 07:40, 15:38). Still pending.",
   "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
   "instagram": "https://www.instagram.com/reel/DhC-ySWB7Ze/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
   "ig_media_id": "18224605423357917",

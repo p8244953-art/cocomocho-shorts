@@ -1,0 +1,187 @@
+{
+ "title": "Bridge Expansion Joint Explained 🌉 | फ्लाईओवर पर लोहे के दांत क्यों?! #shorts",
+ "hook_text": "पुल पर ये दांत क्यों?!",
+ "tags": [
+  "expansion joint",
+  "bridge expansion joint",
+  "finger joint",
+  "flyover",
+  "thermal expansion",
+  "Atal Setu",
+  "एक्सपेंशन जॉइंट",
+  "फ्लाईओवर",
+  "पुल के दांत",
+  "engineering facts",
+  "hindi facts",
+  "इंजीनियरिंग"
+ ],
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Eng Fact animation - finger expansion joint, top view",
+   "start": 0,
+   "dur": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": ""
+  },
+  {
+   "id": "c2",
+   "commons": "File:Eng Fact animation - flyover deck expands and contracts",
+   "start": 0,
+   "dur": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": ""
+  },
+  {
+   "id": "c3",
+   "commons": "File:Eng Fact animation - deck with no gap cracks",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": ""
+  },
+  {
+   "id": "c4",
+   "commons": "File:Eng Fact animation - long sea bridge with sliding joints",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "representative": true
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "फ्लाईओवर पर ये लोहे के दांत क्यों होते हैं?",
+   "cap": "इनके बिना पुल ख़ुद को तोड़ देगा!",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.5,
+     0.47,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "क्योंकि पुल गर्मी में फैलता है, सर्दी में सिकुड़ता है।",
+   "cap": "गर्मी में लंबा, सर्दी में छोटा",
+   "shot": "c2"
+  },
+  {
+   "id": 3,
+   "spoken": "एक किलोमीटर पुल हर डिग्री पर करीब एक सेंटीमीटर बढ़ता है।",
+   "cap": "1 किमी पुल: हर 1°C पर ~1 सेमी",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 1,
+    "unit": "सेमी",
+    "label": "1 किमी पुल, हर 1°C पर (करीब)",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "चालीस डिग्री के फ़र्क पर, चालीस सेंटीमीटर से ज़्यादा!",
+   "cap": "40°C फ़र्क = 40+ सेमी",
+   "shot": "c2",
+   "clip_from": 5,
+   "big": "40+ CM"
+  },
+  {
+   "id": 5,
+   "spoken": "गैप न हो, तो फैलता पुल ख़ुद को तोड़ सकता है।",
+   "cap": "बिना गैप: धक्का और दरारें",
+   "shot": "c3"
+  },
+  {
+   "id": 6,
+   "spoken": "पुल फैले तो दांत अंदर सरकते हैं, सिकुड़े तो बाहर।",
+   "cap": "फैले तो अंदर, सिकुड़े तो बाहर",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "गर्मी: पुल फैला",
+     "दांत अंदर सरके",
+     "सर्दी: दांत बाहर",
+     "गाड़ी बिना झटके"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "मुंबई के अटल सेतु में भी ऐसे सरकने वाले जोड़ लगे हैं।",
+   "cap": "अटल सेतु: 21.8 किमी, सरकने वाले जोड़",
+   "shot": "c4",
+   "big": "21.8 KM"
+  },
+  {
+   "id": 8,
+   "spoken": "तो ये दांत, पुल की साँस लेने की जगह हैं! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "ये दांत = पुल की साँस!",
+   "shot": "c1",
+   "clip_from": 4
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 0.6,
+  "zoom": 1.2,
+  "center": [
+   0.5,
+   0.4
+  ],
+  "top": "फ्लाईओवर",
+  "main": [
+   "पुल पर ये",
+   "लोहे के दांत क्यों?!"
+  ],
+  "big": "40 सेमी तक!",
+  "big_xy": [
+   0.5,
+   0.53
+  ],
+  "arrows": [
+   [
+    0.5,
+    0.655,
+    -90
+   ]
+  ]
+ },
+ "why_viral": "Everyone in Indian cities drives over the steel 'teeth' on flyovers and feels the bump, but few know they exist because concrete grows about 1 cm per km per degree C. Saturation check 2026-12-24 (Zapier YouTube search, region IN, hi, short, 'पुल पर लोहे के दांत क्यों expansion joint flyover'): only 3 Hindi Shorts ask it (Asli Khel, FactNova, s.k gyan), under the 8 limit. Topics checked and dropped for saturation this run: Gajraj elephant detection (10+), zig-zag overhead wire (20+), loco sanding (20+), ram air turbine (8+). India-first hook (Indian flyovers, Mumbai Atal Setu).",
+ "sources": [
+  "https://www.wisconsindot.gov/dtsdManuals/strct/manuals/bridge/ch28.pdf (WisDOT Bridge Manual ch. 28: thermal coefficient concrete 0.0000060/°F = 10.8e-6/°C, steel 0.0000065/°F; 'Bridges ... need joints to take care of expansion and contraction caused by temperature changes'; finger joints for movements over 4 inches). 1 km x 10.8e-6 x 1°C = 1.08 cm; x 40°C = 43 cm (own arithmetic)",
+  "https://practical.engineering/blog/2018/8/1/why-do-bridges-move (steel and concrete coefficients nearly identical; a bridge restrained from moving would see forces that 'would probably lead to failure of the structural members')",
+  "https://www.mageba-group.com/at/data/docs/en_AT/52310/Refsheet-Mumbai-Trans-Harbour-Link-EN.pdf?v=1.5 (Mumbai Trans Harbour Link: 21.8 km, India's longest sea bridge; mageba TENSA MODULAR expansion joints and 273 spherical bearings with sliding movement up to 250 mm)",
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=1995650 (PIB, Jan 2024: Atal Setu, 21.8 km, India's longest bridge / sea bridge)"
+ ],
+ "description": "Why do flyovers and bridges have steel teeth (finger expansion joints)? Thermal expansion of bridges explained, with Mumbai Atal Setu (MTHL) | फ्लाईओवर पर लोहे के दांत क्यों होते हैं?\nकंक्रीट का पुल गर्मी में फैलता और सर्दी में सिकुड़ता है: एक किलोमीटर पुल हर एक डिग्री पर करीब एक सेंटीमीटर बढ़ता है, चालीस डिग्री के फ़र्क पर चालीस सेंटीमीटर से ज़्यादा।\nबीच में गैप न हो तो फैलता पुल ख़ुद पर इतना ज़ोर डालता है कि टूट सकता है। इसलिए जोड़ पर आपस में फँसे लोहे के दांत लगाए जाते हैं, जो पुल को सरकने देते हैं और गाड़ी को बिना झटके निकलने देते हैं।\n21.8 किमी लंबे अटल सेतु (मुंबई ट्रांस हार्बर लिंक) में भी ऐसे सरकने वाले (मॉड्यूलर) एक्सपेंशन जॉइंट लगे हैं।",
+ "visuals_note": "graphics-only (Commons 429): Commons API and upload.wikimedia.org answered 429 from 07:45 IST for 15+ min; own animations + 2 INFO graphics",
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
