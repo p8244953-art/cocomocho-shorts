@@ -1,0 +1,213 @@
+{
+ "title": "Alang Ship Breaking Yard Gujarat 🚢 | जहाज़ को किनारे पर क्यों चढ़ाते हैं?! #shorts",
+ "hook_text": "जहाज़ किनारे पर क्यों?!",
+ "tags": [
+  "Alang ship breaking yard",
+  "Alang Gujarat",
+  "ship recycling",
+  "ship beaching",
+  "Seawise Giant",
+  "अलंग",
+  "जहाज़ तोड़ने का यार्ड",
+  "जहाज़ किनारे पर",
+  "गुजरात",
+  "engineering facts",
+  "hindi facts",
+  "shorts"
+ ],
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Eng Fact animation - giant ship runs onto the beach at high tide",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "commons": "File:Eng Fact animation - row of ships beached along a long shore (aerial)",
+   "start": 0,
+   "dur": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "representative": true
+  },
+  {
+   "id": "c4",
+   "commons": "File:Eng Fact animation - high tide rises about 10 m",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": ""
+  },
+  {
+   "id": "c3",
+   "commons": "File:Eng Fact animation - tide goes out, ship on the sand is cut up",
+   "start": 0,
+   "dur": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "representative": true
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "इतने बड़े जहाज़ को जानबूझकर किनारे पर क्यों चढ़ा देते हैं?",
+   "cap": "458 मीटर का जहाज़ भी यहीं आया!",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.86,
+     0.56,
+     135
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये है गुजरात का अलंग, जहाँ दुनिया के पुराने जहाज़ तोड़े जाते हैं।",
+   "cap": "अलंग, गुजरात: 1983 से",
+   "shot": "c2",
+   "arrows": []
+  },
+  {
+   "id": 3,
+   "spoken": "दुनिया के करीब एक तिहाई पुराने जहाज़ यहीं रीसायकल होते हैं।",
+   "cap": "दुनिया का करीब 1/3 हिस्सा",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 33,
+    "unit": "%",
+    "label": "दुनिया की शिप रीसायकलिंग (करीब)",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "राज़ है यहाँ का ज्वार: समुद्र का पानी दस मीटर तक ऊपर चढ़ता है।",
+   "cap": "ज्वार: 10 मीटर तक ऊपर",
+   "shot": "c4",
+   "big": "10 M",
+   "big_y": 0.3
+  },
+  {
+   "id": 5,
+   "spoken": "ऊँचे ज्वार पर जहाज़ को सीधे ढलान वाले किनारे पर चला देते हैं।",
+   "cap": "ऊँचा ज्वार = जहाज़ किनारे पर",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "ऊँचा ज्वार आया",
+     "जहाज़ किनारे पर",
+     "पानी उतरा",
+     "कटाई शुरू"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "पानी उतरते ही जहाज़ ज़मीन पर टिक जाता है, फिर टुकड़ों में कटता है।",
+   "cap": "पानी उतरा, जहाज़ ज़मीन पर",
+   "shot": "c3",
+   "arrows": [
+    [
+     0.62,
+     0.6,
+     135
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "spoken": "दुनिया का सबसे बड़ा जहाज़, सीवाइज़ जायंट, भी यहीं काटा गया था।",
+   "cap": "सीवाइज़ जायंट: 458 मीटर",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "कुतुब मीनार",
+     73
+    ],
+    "b": [
+     "सीवाइज़ जायंट",
+     458
+    ],
+    "unit": "मीटर"
+   }
+  },
+  {
+   "id": 8,
+   "spoken": "यानी यहाँ ज्वार ही सबसे बड़ी क्रेन है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "ज्वार = सबसे बड़ी क्रेन",
+   "shot": "c3"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Alang_Ship_Breaking_Yard (lead: since 1983; ships beached on mud flats at high tide; 'more than a third' of retired ships; Seawise Giant broken up at Alang)",
+  "https://www.aljazeera.com/news/2025/12/15/no-work-indias-alang-the-worlds-largest-graveyard-of-ships-is-dying (operations began 1983; 'about a third of the global ship recycling volume'; 'ships are driven ashore at high tide'; 153 plots on 10 km)",
+  "https://jmbaxi.com/newsletter/issue-xxii/demolition-of-vessels-at-alang-a-brief-look.html (first ship anchored 12 Feb 1983, beached next day; 10 km, 153 plots)",
+  "https://www.marineinsight.com/shipping-news/worlds-largest-shipbreaking-yard-sees-sharp-decline-in-ship-dismantling/ ('Ships are intentionally run aground during high tide and dismantled as the tide recedes')",
+  "https://indiaenvironmentportal.org.in/news-clippings/why-alang (Down To Earth 1998: 'The beach is low and tides are as high as 10 metres')",
+  "https://www.iims.org.uk/alang-the-indian-graveyard-of-ships/ ('tidal range of around 13 metres'; 'natural slope of the beach makes it easy for a ship to be run on shore')",
+  "https://lloydslist.maritimeintelligence.informa.com/LL053897/Up-for-the-scrap-in-defence-of-beaching-ships-for-recycling (beach 10 km long, 'very high tidal gradient, leaving vessels out of the water during low tide')",
+  "https://www.guinnessworldrecords.com/world-records/78049-largest-ship-ever-scrapped (Mont aka Seawise Giant, 458 m, 564,763 t dwt, scrapped at Alang 2010)",
+  "https://www.marineinsight.com/maritime-history/knock-nevis-the-journey-of-the-worlds-largest-ship-from-japan-to-alangindia/ (Knock Nevis/Seawise Giant 458.45 m, last voyage to Alang Jan 2010, scrapped)",
+  "https://en.wikipedia.org/wiki/Qutb_Minar (Qutub Minar 72.5 m, ~73 m)",
+  "https://www.marineinsight.com/maritime-history/knock-nevis-the-journey-of-the-worlds-largest-ship-from-japan-to-alangindia/ + Guinness 'largest ship ever scrapped' (world's largest ship)"
+ ],
+ "why_viral": "Fresh India-first topic: Alang (Gujarat), the ship graveyard, in the news (EU green-listing of Alang yards, PIB Aug 2026; Al Jazeera on its decline). Question 'why do they run ships onto the beach on purpose' with a huge number (458 m Seawise Giant vs Qutub Minar). Saturation check 2026-12-24 (Zapier YouTube search, region IN, hi, short, 'अलंग जहाज़ किनारे पर कैसे चढ़ाते हैं'): only ~4 related Hindi Shorts (The Why Factor, Ek Naksha Ek Sawaal, 60 Second Truths Hindi, The Enterprise Decode), under 8. Dropped this run for saturation: OHE tension weights (15+), petrol nozzle auto-stop (20+), thermite rail welding (20+), round tanks (15+), Gaganyaan 10 parachutes (12+); Skyroot Vikram-1 heavily covered.",
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "thumb": {
+  "shot": "c1",
+  "t": 8.5,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "अलंग, गुजरात",
+  "main": [
+   "इतना बड़ा जहाज़",
+   "किनारे पर क्यों?!"
+  ],
+  "big": "458 मीटर!",
+  "big_xy": [
+   0.5,
+   0.71
+  ],
+  "arrows": [
+   [
+    0.8,
+    0.56,
+    135
+   ]
+  ]
+ },
+ "visuals_note": "Commons API answered 429 'too many requests' from 15:42 IST; Short built from original Eng Fact animations + INFO graphics"
+}
