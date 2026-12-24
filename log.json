@@ -629,9 +629,10 @@
    "2026-12-22 08:20",
    "2026-12-23 07:40",
    "2026-12-23 15:38",
-   "2026-12-24 07:38"
+   "2026-12-24 07:38",
+   "2026-12-24 15:38"
   ],
-  "youtube_error": "youtube_upload_video throttled again 2026-12-24 07:38 IST ('This action has been throttled without retry.'). Budget before the call: 2 attempts in last 24 h (12-23 07:40, 15:38). Still pending.",
+  "youtube_error": "youtube_upload_video throttled again 2026-12-24 15:38 IST ('This action has been throttled without retry.'). Budget before the call: 1 attempt in last 24 h (12-24 07:38). Still pending.",
   "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
   "instagram": "https://www.instagram.com/reel/DhC-ySWB7Ze/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
   "ig_media_id": "18224605423357917",
@@ -1051,5 +1052,40 @@
    "https://pib.gov.in/PressReleasePage.aspx?PRID=1995650 (PIB, Jan 2024: Atal Setu, 21.8 km, India's longest bridge / sea bridge)"
   ],
   "sheet": "Not updated: Claude Docs read of the Sheet answered 'deny / access' from this scheduled run (same as 2026-12-23)."
+ },
+ {
+  "date": "2026-12-24",
+  "time_ist": "16:05",
+  "run": "2026-12-24-s3",
+  "slot": 3,
+  "topic": "Why ships are run onto the beach on purpose at Alang, Gujarat (ship beaching for recycling): high tide up to ~10 m (DTE; IIMS ~13 m tidal range), ships driven ashore at high tide and dismantled as the tide recedes; about a third of the world's ship recycling (Wikipedia, Al Jazeera); since 1983; Seawise Giant/Knock Nevis 458 m scrapped there 2010 (Guinness)",
+  "title": "Alang Ship Breaking Yard Gujarat 🚢 | जहाज़ को किनारे पर क्यों चढ़ाते हैं?! #shorts",
+  "status": "POSTED on Instagram + Facebook; YouTube pending (Zapier youtube_upload_video throttled on the pending 2026-12-17-s3 upload at 15:38 IST; not retried this run per runbook)",
+  "length_s": 37.7,
+  "visuals": "graphics-only (Commons 429): Commons API answered 429 'too many requests' from 15:42 IST to at least 15:57 IST; 4 original Eng Fact animations (ship runs onto beach at high tide, aerial row of beached ships - representative, tide rising 10 m with ruler, tide out + cutting) + 3 INFO graphics (counter 33%, steps, compare Qutub Minar 73 m vs Seawise Giant 458 m)",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 258 credits (~18,360 left); take 41.1 s so lines sped up ~13% (atempo 1.10 x 1.03)",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [],
+  "youtube_error": "Not attempted: the YouTube connector answered 'This action has been throttled without retry.' at 2026-12-24 15:38 IST on the pending 2026-12-17-s3 upload (24-h count before it was 1). Upload text ready in script.json (title, description, tags).",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
+  "instagram": "https://www.instagram.com/reel/DhU_O_fBJEU/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "17982921699177694",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1157057543788834",
+  "ready_files": "runs/2026-12-24-s3/short.mp4, thumb.jpg, script.json, credits.txt, reel_ig_720.mp4",
+  "why_viral": "Fresh India-first topic: Alang (Gujarat), the ship graveyard, in the news (EU green-listing of Alang yards, PIB Aug 2026; Al Jazeera on its decline). Question 'why do they run ships onto the beach on purpose' with a huge number (458 m Seawise Giant vs Qutub Minar). Saturation check 2026-12-24 (Zapier YouTube search, region IN, hi, short, 'अलंग जहाज़ किनारे पर कैसे चढ़ाते हैं'): only ~4 related Hindi Shorts (The Why Factor, Ek Naksha Ek Sawaal, 60 Second Truths Hindi, The Enterprise Decode), under 8. Dropped this run for saturation: OHE tension weights (15+), petrol nozzle auto-stop (20+), thermite rail welding (20+), round tanks (15+), Gaganyaan 10 parachutes (12+); Skyroot Vikram-1 heavily covered.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alang_Ship_Breaking_Yard (lead: since 1983; ships beached on mud flats at high tide; 'more than a third' of retired ships; Seawise Giant broken up at Alang)",
+   "https://www.aljazeera.com/news/2025/12/15/no-work-indias-alang-the-worlds-largest-graveyard-of-ships-is-dying (operations began 1983; 'about a third of the global ship recycling volume'; 'ships are driven ashore at high tide'; 153 plots on 10 km)",
+   "https://jmbaxi.com/newsletter/issue-xxii/demolition-of-vessels-at-alang-a-brief-look.html (first ship anchored 12 Feb 1983, beached next day; 10 km, 153 plots)",
+   "https://www.marineinsight.com/shipping-news/worlds-largest-shipbreaking-yard-sees-sharp-decline-in-ship-dismantling/ ('Ships are intentionally run aground during high tide and dismantled as the tide recedes')",
+   "https://indiaenvironmentportal.org.in/news-clippings/why-alang (Down To Earth 1998: 'The beach is low and tides are as high as 10 metres')",
+   "https://www.iims.org.uk/alang-the-indian-graveyard-of-ships/ ('tidal range of around 13 metres'; 'natural slope of the beach makes it easy for a ship to be run on shore')",
+   "https://lloydslist.maritimeintelligence.informa.com/LL053897/Up-for-the-scrap-in-defence-of-beaching-ships-for-recycling (beach 10 km long, 'very high tidal gradient, leaving vessels out of the water during low tide')",
+   "https://www.guinnessworldrecords.com/world-records/78049-largest-ship-ever-scrapped (Mont aka Seawise Giant, 458 m, 564,763 t dwt, scrapped at Alang 2010)",
+   "https://www.marineinsight.com/maritime-history/knock-nevis-the-journey-of-the-worlds-largest-ship-from-japan-to-alangindia/ (Knock Nevis/Seawise Giant 458.45 m, last voyage to Alang Jan 2010, scrapped)",
+   "https://en.wikipedia.org/wiki/Qutb_Minar (Qutub Minar 72.5 m, ~73 m)",
+   "https://www.marineinsight.com/maritime-history/knock-nevis-the-journey-of-the-worlds-largest-ship-from-japan-to-alangindia/ + Guinness 'largest ship ever scrapped' (world's largest ship)"
+  ]
  }
 ]
