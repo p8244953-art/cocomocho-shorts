@@ -1,0 +1,188 @@
+{
+ "title": "Kashi Ropeway Varanasi Gondola Explained 🚠 | रस्सी नहीं रुकती, केबिन कैसे रुकती?! #shorts",
+ "hook_text": "रस्सी नहीं रुकती, केबिन कैसे?!",
+ "tags": [
+  "Kashi ropeway",
+  "Varanasi ropeway",
+  "urban ropeway India",
+  "detachable gondola",
+  "cable car",
+  "काशी रोपवे",
+  "वाराणसी रोपवे",
+  "बनारस रोपवे",
+  "केबल कार",
+  "engineering facts",
+  "hindi facts",
+  "shorts"
+ ],
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Eng Fact animation - gondola cabins glide over a Varanasi-style skyline (illustration)",
+   "start": 0,
+   "dur": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c1.mp4",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "commons": "File:Eng Fact animation - haul rope loop between two stations, cabins slow in stations",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c2.mp4"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Eng Fact animation - cabin grip lets go of the moving rope in the station",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c3.mp4"
+  },
+  {
+   "id": "c4",
+   "commons": "File:Eng Fact animation - passengers board, grip closes on the rope, cabin speeds out",
+   "start": 0,
+   "dur": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c4.mp4"
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "रस्सी एक पल भी नहीं रुकती, तो केबिन स्टेशन पर रुकती कैसे है?",
+   "cap": "रस्सी की रफ़्तार: 21 किमी/घंटा!",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.5,
+     0.385,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये है बनारस का काशी रोपवे, भारत का पहला शहरी रोपवे।",
+   "cap": "काशी रोपवे, वाराणसी: 5 स्टेशन",
+   "shot": "c1",
+   "clip_from": 4.5
+  },
+  {
+   "id": 3,
+   "spoken": "इसमें करीब एक सौ अड़तालीस केबिन हैं, हर केबिन में दस लोग।",
+   "cap": "148 केबिन × 10 लोग",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 148,
+    "unit": "केबिन",
+    "label": "हर केबिन में 10 लोग",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "स्टील की रस्सी लूप में छह मीटर प्रति सेकंड से घूमती रहती है।",
+   "cap": "6 मीटर/सेकंड = 21 किमी/घंटा",
+   "shot": "c2"
+  },
+  {
+   "id": 5,
+   "spoken": "स्टेशन में घुसते ही केबिन की पकड़ खुलकर रस्सी छोड़ देती है।",
+   "cap": "रस्सी चलती रहती है, केबिन अलग!",
+   "shot": "c3"
+  },
+  {
+   "id": 6,
+   "spoken": "वहाँ केबिन आधा मीटर प्रति सेकंड तक धीमी होती है, लोग आराम से चढ़ते हैं।",
+   "cap": "स्टेशन में: 0.5 m/s तक",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "स्टेशन में",
+     0.5
+    ],
+    "b": [
+     "रस्सी पर",
+     6
+    ],
+    "unit": "m/s",
+    "decimals": 1
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "फिर केबिन दोबारा रस्सी पकड़कर निकल जाती है, रस्सी को रुकना ही नहीं पड़ता! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "रस्सी को रुकना ही नहीं पड़ता!",
+   "shot": "c4"
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 2.0,
+  "zoom": 1.25,
+  "center": [
+   0.5,
+   0.4
+  ],
+  "top": "काशी रोपवे",
+  "main": [
+   "रस्सी नहीं रुकती,",
+   "केबिन कैसे रुकी?!"
+  ],
+  "big": "21 KM/H",
+  "big_xy": [
+   0.5,
+   0.7
+  ],
+  "arrows": [
+   [
+    0.47,
+    0.555,
+    0
+   ]
+  ]
+ },
+ "sources": [
+  "https://www.bartholet.swiss/en/milestone-achieved-in-varanasi/",
+  "https://www.simagazin.com/en/si-alpin/topics/cableway-technology/indias-first-urban-cable-car/",
+  "https://theprint.in/ground-reports/bridges-are-falling-metros-are-stalling-varanasi-ropeway-is-the-fix-for-an-ancient-city/2781110",
+  "https://bartholet.swiss/en/ropeway-systems/gondola-lifts/",
+  "https://www.strmtg.developpement-durable.gouv.fr/en/gondola-lift-continuous-movement-unidirectional-a132.html",
+  "https://en.wikipedia.org/wiki/Kashi_ropeway",
+  "https://en.wikipedia.org/wiki/Aerial_lift"
+ ],
+ "why_viral": "Fresh India-first topic: Varanasi's Kashi ropeway, India's first urban (public transport) ropeway (Bartholet, SI Magazin), in trials with opening awaited; big city interest. New angle nobody explains: the rope never stops, yet cabins stop at stations (monocable detachable gondola: grip lets go, cabin slows to <=0.5 m/s, re-grips at 6 m/s). Saturation check 2026-12-25 (Zapier YouTube search, region IN, hi, short, 'रोपवे केबिन स्टेशन पर कैसे रुकती है रस्सी चलती रहती'): only 2 Hindi Shorts ask it (Hairaan hindi, FactFlashHub), under the 8 limit. Dropped this run for saturation: transformer humming (15+), lighthouse Fresnel lens (10+), insulator discs (10+).",
+ "description": "Kashi Ropeway Varanasi, India's first urban ropeway: how a detachable gondola cabin stops at stations while the rope never stops | काशी रोपवे: रस्सी नहीं रुकती, फिर केबिन कैसे रुकती है?\nबनारस का काशी रोपवे भारत का पहला शहरी रोपवे है: 5 स्टेशन, करीब 148 केबिन, हर केबिन में 10 लोग। स्टील की रस्सी लूप में 6 मीटर प्रति सेकंड (21 किमी/घंटा) से लगातार घूमती है।\nस्टेशन में केबिन की पकड़ खुलकर रस्सी छोड़ देती है (मोनो-केबल डिटैचेबल गोंडोला), केबिन करीब 0.5 मीटर/सेकंड तक धीमी होती है, लोग चढ़ते हैं, और केबिन फिर रस्सी पकड़कर निकल जाती है।",
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
