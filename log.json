@@ -1122,5 +1122,37 @@
    "https://infotechnology.fhwa.dot.gov/ground-penetrating-radar-asphalt-thickness-assessment/"
   ],
   "sheet": "Not updated: Claude Docs read of the Sheet answered 'access denied / not shared with this conversation' (same as previous runs)."
+ },
+ {
+  "date": "2026-12-25",
+  "time_ist": "15:56",
+  "run": "2026-12-25-s3",
+  "slot": 3,
+  "topic": "How Varanasi's Kashi ropeway (India's first urban ropeway, Bartholet) cabins stop at stations while the haul rope never stops: monocable detachable gondola (ThePrint: cabins detach from the main cable while boarding); rope loop runs at 6 m/s ~21 km/h (Bartholet, SI Magazin); in the station the cabin slows to max 0.5 m/s (STRMTG, monocable gondolas), then re-grips and accelerates; ~148 ten-person cabins (SI, ThePrint), 5 stations, 3,660 m, up to 3,000 pphpd; in trials, opening awaited",
+  "title": "Kashi Ropeway Varanasi Gondola Explained 🚠 | रस्सी नहीं रुकती, केबिन कैसे रुकती?! #shorts",
+  "status": "POSTED on YouTube, Instagram, Facebook",
+  "length_s": 37.0,
+  "visuals": "graphics-only (Commons 429): Commons API answered 429 from 15:39 IST through 15:55 IST; 4 original Eng Fact animations (cabins over Varanasi-style skyline - representative, rope loop between stations, grip lets go in the station, boarding + re-grip and exit; script runs/2026-12-25-s3/anim.py) + 2 INFO graphics (counter 148 cabins; compare 0.5 vs 6 m/s)",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 237 credits (~14,760 left); take 37.2 s so lines sped up 4% (atempo 1.04)",
+  "youtube": "https://www.youtube.com/shorts/mxVduNAqK0Y",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2026-12-25 15:53"
+  ],
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA), verified by videos.list",
+  "thumbnail": "custom thumbnail refused: 'The authenticated user doesn't have permissions to upload and set custom video thumbnails' (channel not phone-verified); cover = first frame",
+  "instagram": "https://www.instagram.com/reel/DhXjNzyB8Hb/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18134982646829648",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1029438946906748",
+  "why_viral": "Fresh India-first topic: Varanasi's Kashi ropeway, India's first urban (public transport) ropeway (Bartholet, SI Magazin), in trials with opening awaited; big city interest. New angle nobody explains: the rope never stops, yet cabins stop at stations (monocable detachable gondola: grip lets go, cabin slows to <=0.5 m/s, re-grips at 6 m/s). Saturation check 2026-12-25 (Zapier YouTube search, region IN, hi, short, 'रोपवे केबिन स्टेशन पर कैसे रुकती है रस्सी चलती रहती'): only 2 Hindi Shorts ask it (Hairaan hindi, FactFlashHub), under the 8 limit. Dropped this run for saturation: transformer humming (15+), lighthouse Fresnel lens (10+), insulator discs (10+).",
+  "sources": [
+   "https://www.bartholet.swiss/en/milestone-achieved-in-varanasi/",
+   "https://www.simagazin.com/en/si-alpin/topics/cableway-technology/indias-first-urban-cable-car/",
+   "https://theprint.in/ground-reports/bridges-are-falling-metros-are-stalling-varanasi-ropeway-is-the-fix-for-an-ancient-city/2781110",
+   "https://bartholet.swiss/en/ropeway-systems/gondola-lifts/",
+   "https://www.strmtg.developpement-durable.gouv.fr/en/gondola-lift-continuous-movement-unidirectional-a132.html",
+   "https://en.wikipedia.org/wiki/Kashi_ropeway",
+   "https://en.wikipedia.org/wiki/Aerial_lift"
+  ]
  }
 ]
