@@ -1,0 +1,183 @@
+{
+ "title": "i-PAVe Highway Inspection Vehicle India 🛣️ | सड़क के अंदर की खराबी कैसे पकड़ी?! #shorts",
+ "hook_text": "सड़क के अंदर क्या छिपा?!",
+ "tags": [
+  "i-PAVe",
+  "highway inspection vehicle",
+  "MoRTH",
+  "ground penetrating radar",
+  "traffic speed deflectometer",
+  "road survey vehicle India",
+  "सड़क जाँच गाड़ी",
+  "नेशनल हाईवे",
+  "गड्ढे",
+  "engineering facts",
+  "hindi facts",
+  "shorts"
+ ],
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Eng Fact animation - i-PAVe style survey van scanning a highway at speed (side view)",
+   "start": 0,
+   "dur": 11.5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "commons": "File:Eng Fact animation - radar pulses reflect from each road layer",
+   "start": 0,
+   "dur": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "representative": true
+  },
+  {
+   "id": "c3",
+   "commons": "File:Eng Fact animation - heavy wheel deflects the road, lasers measure the dip",
+   "start": 0,
+   "dur": 7.5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "representative": true
+  },
+  {
+   "id": "c4",
+   "commons": "File:Eng Fact animation - scanned highway map marks hidden weak spots (top view)",
+   "start": 0,
+   "dur": 7.5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "representative": true
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "सड़क के अंदर छिपी खराबी, अस्सी की स्पीड पर कैसे पकड़ती है ये गाड़ी?",
+   "cap": "चलते-चलते सड़क की जाँच!",
+   "shot": "c1",
+   "big": "80 KM/H",
+   "big_y": 0.3,
+   "arrows": [
+    [
+     0.55,
+     0.64,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "नाम है आई-पेव, जो ट्रैफ़िक रोके बिना हाईवे स्कैन करती है।",
+   "cap": "i-PAVe: नागपुर-हैदराबाद हाईवे, 12 दिसंबर",
+   "shot": "c1",
+   "clip_from": 4
+  },
+  {
+   "id": 3,
+   "spoken": "इसमें तीन जासूस हैं: कैमरा, लेज़र और रडार।",
+   "cap": "3 जासूस एक गाड़ी में",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "कैमरा: दरार, गड्ढे",
+     "लेज़र: सड़क की ताकत",
+     "रडार: अंदर की परतें"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "रडार की तरंगें सड़क में उतरती हैं, और हर परत से टकराकर लौटती हैं।",
+   "cap": "हर परत से लौटती गूँज",
+   "shot": "c2"
+  },
+  {
+   "id": 5,
+   "spoken": "भारी पहिये के नीचे सड़क ज़रा सी दबती है, लेज़र ये दबना नापते हैं।",
+   "cap": "कमज़ोर सड़क ज़्यादा दबती है",
+   "shot": "c3"
+  },
+  {
+   "id": 6,
+   "spoken": "पहले ट्रायल में दो हज़ार किलोमीटर हाईवे जाँचे जाएँगे।",
+   "cap": "बारिश से पहले 1000 + बाद में 1000 किमी",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 2000,
+    "unit": "किमी",
+    "label": "पहले ट्रायल में हाईवे",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "यानी गड्ढा बनने से पहले ही पकड़! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "गड्ढा बनने से पहले ही पकड़!",
+   "shot": "c4"
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 2.0,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "i-PAVe, भारत",
+  "main": [
+   "सड़क के अंदर",
+   "क्या छिपा?!"
+  ],
+  "big": "80 KM/H पर स्कैन!",
+  "big_xy": [
+   0.5,
+   0.68
+  ],
+  "arrows": [
+   [
+    0.55,
+    0.64,
+    90
+   ]
+  ]
+ },
+ "why_viral": "Fresh India-first news topic: MoRTH's i-PAVe (Intelligent Pavement Assessment Vehicle) was shown on the Nagpur-Hyderabad NH at Rui Khairi on 12 Dec 2026 (Business Today, MaxAbout, Indian Infrastructure 17 Dec): scans highways at up to 80 km/h without stopping traffic, finds hidden weakness before it becomes visible. Everyone in India hates potholes; nobody has explained how a van sees inside the road. Saturation check 2026-12-25 (Zapier YouTube search, region IN, hi, short, 'सड़क के अंदर छिपी दरार पकड़ने वाली गाड़ी NHAI'): 0 Hindi Shorts on it. Dropped this run for saturation: bullet train 970 t girder launcher (10+), OHE tension weights (15+), ship anchor (25+), ram air turbine (8+), Falkirk Wheel (15+).",
+ "sources": [
+  "https://www.businesstoday.in/india/story/gadkari-unveils-vehicle-that-can-inspect-highways-at-80-kmph-without-stopping-traffic-572796-2026-12-12",
+  "https://autos.maxabout.com/news/morth-showcases-i-pave-highway-inspection-vehicle-that-scans-at-up-to-80-kmh",
+  "https://indianinfrastructure.com/news/morth-trials-rs-60-crore-i-pave-vehicle-to-detect-hidden-defects-across-2000-lane-km-of-national-highways-12917129",
+  "https://infotechnology.fhwa.dot.gov/traffic-speed-deflection-devices-tsdds/",
+  "https://infotechnology.fhwa.dot.gov/ground-penetrating-radar-asphalt-thickness-assessment/"
+ ],
+ "description": "i-PAVe (Intelligent Pavement Assessment Vehicle): India's highway inspection vehicle that scans national highways at up to 80 km/h | i-PAVe: सड़क के अंदर की खराबी पकड़ने वाली गाड़ी\nसड़क परिवहन मंत्रालय (MoRTH) की नई गाड़ी i-PAVe ट्रैफ़िक रोके बिना, 80 किमी/घंटा तक की स्पीड पर हाईवे की जाँच करती है। 12 दिसंबर 2026 को इसे नागपुर-हैदराबाद हाईवे पर दिखाया गया।\nकैमरे और लेज़र दरारें, गड्ढे और सड़क की ताकत नापते हैं (Traffic Speed Deflectometer), और ग्राउंड पेनिट्रेटिंग रडार अंदर की परतें देखता है। पहले ट्रायल में 2,000 किमी हाईवे: 1,000 बारिश से पहले, 1,000 बाद में।",
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "visuals_note": "Commons API answered 429 too many requests from 07:41 IST past 07:56 (15+ min); Short built from original Eng Fact animations + INFO graphics"
+}
