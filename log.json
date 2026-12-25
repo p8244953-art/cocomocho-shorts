@@ -619,22 +619,23 @@
   "slot": 3,
   "topic": "Why trucks ride on trains: Konkan Railway Roll-on Roll-off (RoRo) since 26 Jan 1999; ~50 trucks per rake on flat BRN wagons; driver and cleaner travel along sleeping in their cabins; Kolad-Verna (417 km) delivery within 12 h vs at least ~24 h by road; saves diesel, less pollution; ~4 lakh trucks by Jan 2015",
   "title": "Trucks on Train Konkan Railway RoRo 🚛 | ट्रक ट्रेन पर क्यों चढ़ते हैं? #shorts",
-  "status": "POSTED on Instagram + Facebook; YouTube pending (not attempted: 24 h upload budget full)",
+  "status": "POSTED on YouTube (pending upload done 2026-12-25 15:40 IST), Instagram, Facebook",
   "length_s": 33.5,
   "visuals": "photos-only + 2 INFO graphics (counter 50 ट्रक; compare road 24 vs RoRo 12 घंटे): 5 real Commons photos of Konkan RoRo trains (Vinayaraj x3, Arne Hückelheim, Rajaramraok; all CC BY-SA 3.0) from Category:Rolling roads (RoRo) by the Konkan Railway. No video clip of the subject exists on Commons; Commons search answered 'too busy'/429 all run, found via category listing.",
   "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 214 credits (~22,730 left), no speed-up",
-  "youtube": null,
-  "youtube_pending": true,
+  "youtube": "https://www.youtube.com/shorts/8N8JAW4w1Tg",
+  "youtube_pending": false,
   "youtube_attempts_ist": [
    "2026-12-22 08:20",
    "2026-12-23 07:40",
    "2026-12-23 15:38",
    "2026-12-24 07:38",
    "2026-12-24 15:38",
-   "2026-12-25 07:39"
+   "2026-12-25 07:39",
+   "2026-12-25 15:40"
   ],
-  "youtube_error": "youtube_upload_video throttled again 2026-12-25 07:39 IST ('This action has been throttled without retry.'). Budget before the call: 2 attempts in last 24 h (12-24 07:38, 15:38). Still pending.",
-  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
+  "youtube_error": null,
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA), verified by videos.list",
   "instagram": "https://www.instagram.com/reel/DhC-ySWB7Ze/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
   "ig_media_id": "18224605423357917",
   "facebook": "engfact Page video 1855571755804623",
@@ -647,7 +648,9 @@
    "https://d.indiarailinfo.com/faq/post/1720 (driver and cleaner travel along; ramp loading on BRN wagons)"
   ],
   "note": "Saturation check: ~2-3 Hindi Shorts ask why trucks ride trains (mostly vlogs). Rejected: OHE zig-zag wire (18+), ship bottom red (20+), road studs (10+), Falkirk Wheel (6+ this month).",
-  "sheet": "Not updated: the owner's Sheet (Claude Docs 3cea1b09-...) answered 'access denied / not shared' from this scheduled cloud session"
+  "sheet": "Not updated: the owner's Sheet (Claude Docs 3cea1b09-...) answered 'access denied / not shared' from this scheduled cloud session",
+  "youtube_uploaded_ist": "2026-12-25 15:40",
+  "thumbnail": "custom thumbnail refused: 'The authenticated user doesn't have permissions to upload and set custom video thumbnails' (channel not phone-verified); cover = first frame"
  },
  {
   "date": "2026-12-18",
