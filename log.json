@@ -630,9 +630,10 @@
    "2026-12-23 07:40",
    "2026-12-23 15:38",
    "2026-12-24 07:38",
-   "2026-12-24 15:38"
+   "2026-12-24 15:38",
+   "2026-12-25 07:39"
   ],
-  "youtube_error": "youtube_upload_video throttled again 2026-12-24 15:38 IST ('This action has been throttled without retry.'). Budget before the call: 1 attempt in last 24 h (12-24 07:38). Still pending.",
+  "youtube_error": "youtube_upload_video throttled again 2026-12-25 07:39 IST ('This action has been throttled without retry.'). Budget before the call: 2 attempts in last 24 h (12-24 07:38, 15:38). Still pending.",
   "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
   "instagram": "https://www.instagram.com/reel/DhC-ySWB7Ze/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
   "ig_media_id": "18224605423357917",
@@ -1088,5 +1089,34 @@
    "https://www.marineinsight.com/maritime-history/knock-nevis-the-journey-of-the-worlds-largest-ship-from-japan-to-alangindia/ + Guinness 'largest ship ever scrapped' (world's largest ship)"
   ],
   "sheet": "Not updated: Claude Docs read of the Sheet (3cea1b09-...) answered deny/access from this scheduled session (same as 2026-12-24-s1)."
+ },
+ {
+  "date": "2026-12-25",
+  "time_ist": "08:02",
+  "run": "2026-12-25-s1",
+  "slot": 1,
+  "topic": "How India's i-PAVe (Intelligent Pavement Assessment Vehicle) finds hidden road defects at up to 80 km/h without stopping traffic: cameras + lasers for cracks/potholes (NSV), Traffic Speed Deflectometer lasers measure how much the road dips under a heavy axle, ground penetrating radar pulses reflect from each pavement layer; shown on the Nagpur-Hyderabad NH (Rui Khairi) on 12 Dec 2026; pilot on 2,000 km of national highways (1,000 before and 1,000 after the monsoon)",
+  "title": "i-PAVe Highway Inspection Vehicle India 🛣️ | सड़क के अंदर की खराबी कैसे पकड़ी?! #shorts",
+  "status": "POSTED on Instagram + Facebook; YouTube pending (Zapier youtube_upload_video throttled on the pending 2026-12-17-s3 upload at 07:39 IST; not retried this run per runbook)",
+  "length_s": 34.0,
+  "visuals": "graphics-only (Commons 429): Commons API answered 429 'too many requests' from 07:41 IST to past 07:56 IST; 4 original Eng Fact animations (survey van scanning highway side view with radar pulses, radar echoes from each road layer with trace, heavy wheel deflection measured by lasers, top-view scanned highway marking weak spots; script runs/2026-12-25-s1/anim.py) + 2 INFO graphics (steps; counter 2,000 km)",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 212 credits (~15,000 left), 33.5 s take",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [],
+  "youtube_error": "Not attempted: the YouTube connector answered 'This action has been throttled without retry.' at 2026-12-25 07:39 IST on the pending 2026-12-17-s3 upload (24-h count before it was 2). Upload text ready in script.json (title, yt_description, tags).",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
+  "instagram": "https://www.instagram.com/reel/DhWtCUcKGBj/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "17950571727377857",
+  "facebook": "Posted on Page engfact (1522858324241633), id 2931959237191384",
+  "ready_files": "runs/2026-12-25-s1/short.mp4, thumb.jpg, script.json, credits.txt, reel_ig_720.mp4",
+  "why_viral": "Fresh India-first news topic: MoRTH's i-PAVe (Intelligent Pavement Assessment Vehicle) was shown on the Nagpur-Hyderabad NH at Rui Khairi on 12 Dec 2026 (Business Today, MaxAbout, Indian Infrastructure 17 Dec): scans highways at up to 80 km/h without stopping traffic, finds hidden weakness before it becomes visible. Everyone in India hates potholes; nobody has explained how a van sees inside the road. Saturation check 2026-12-25 (Zapier YouTube search, region IN, hi, short, 'सड़क के अंदर छिपी दरार पकड़ने वाली गाड़ी NHAI'): 0 Hindi Shorts on it. Dropped this run for saturation: bullet train 970 t girder launcher (10+), OHE tension weights (15+), ship anchor (25+), ram air turbine (8+), Falkirk Wheel (15+).",
+  "sources": [
+   "https://www.businesstoday.in/india/story/gadkari-unveils-vehicle-that-can-inspect-highways-at-80-kmph-without-stopping-traffic-572796-2026-12-12",
+   "https://autos.maxabout.com/news/morth-showcases-i-pave-highway-inspection-vehicle-that-scans-at-up-to-80-kmh",
+   "https://indianinfrastructure.com/news/morth-trials-rs-60-crore-i-pave-vehicle-to-detect-hidden-defects-across-2000-lane-km-of-national-highways-12917129",
+   "https://infotechnology.fhwa.dot.gov/traffic-speed-deflection-devices-tsdds/",
+   "https://infotechnology.fhwa.dot.gov/ground-penetrating-radar-asphalt-thickness-assessment/"
+  ]
  }
 ]
