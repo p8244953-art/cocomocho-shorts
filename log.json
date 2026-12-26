@@ -1188,5 +1188,34 @@
    "https://aviationa2z.com/index.php/2026/12/21/noida-airports-3900-metre-runway-could-soon-handle-flights-in-extreme-fog/ (news hook: Noida airport CAT III clearance expected, fog cancellations 17 Dec 2026)"
   ],
   "sheet": "not updated: Claude Docs read of the Sheet (3cea1b09-...) answered verdict deny / access from this scheduled run (same as 2026-12-25-s3); Views Report row and Aaj ke Shorts (Subah = Live on IG/FB, YouTube pending; reset Dopahar/Shaam/Raat) not written"
+ },
+ {
+  "date": "2026-12-26",
+  "time_ist": "16:00",
+  "run": "2026-12-26-s3",
+  "slot": 3,
+  "topic": "Why tall chimneys are painted in red/orange and white bands (aviation obstacle marking): warning for pilots, contrast keeps them visible in haze (FAA AC 70/7460-1M 3.2); ICAO Annex 14 6.2.3.3: bands ~1/7 of the height (up to 210 m) or 30 m whichever is less, odd number so both ends are the darker colour; at night red obstacle lights, high-intensity white flashing on structures above 150 m",
+  "title": "Why Chimneys Have Red White Stripes 🏭 | चिमनी पर लाल-सफेद पट्टियाँ क्यों?! #shorts",
+  "status": "POSTED on YouTube (Eng Fact), Instagram and Facebook",
+  "length_s": 37.4,
+  "visuals": "original Eng Fact animations (Commons API answered 429 / timed out on most searches 15:40-15:50 IST, and Commons had no fitting banded-chimney clips): 4 animations (dusk banded chimney with smoke and plane; haze contrast test plain vs banded; blueprint 7 bands; night obstacle lights; script runs/2026-12-26-s3/anim.py) + 2 INFO graphics (counter 7 bands; compare cricket pitch 20 m vs one band 30 m)",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 252 credits (~14,237 left); take 39.6 s so lines sped up ~11% (atempo 1.08 x 1.025)",
+  "youtube": "https://www.youtube.com/shorts/1pallSUm7Eo",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2026-12-26 16:00"
+  ],
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) verified via videos.list snippet",
+  "thumbnail": "custom thumbnail refused: 'The authenticated user doesn't have permissions to upload and set custom video thumbnails' (cover is the first frame anyway)",
+  "instagram": "https://www.instagram.com/reel/DhaI6vFBtH7/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18129562441937215",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1475067711411013",
+  "also": "Uploaded pending 2026-12-19-s1 (crosswind crab) at 15:54 IST: https://www.youtube.com/shorts/JeYAup6a-SE",
+  "why_viral": "Daily-life sight all over India (thermal power plant and factory chimneys, many 275 m tall), but almost no Hindi Short explains it. Saturation check 2026-12-26 (Zapier YouTube search, region IN, hi, short, 'चिमनी लाल सफेद रंग की क्यों होती है'): only 1 Short asks it (NP Online Television, a Nepali channel, Jun 2026); the rest were kitchen chimneys. Fog season (pilots, visibility) ties in with this morning's runway lights Short. Dropped this run for saturation: ship lift / taking ships out of water (8+: FACTRADAR, VON FACTS, Nami, Engineering Ki Duniya, Project decode...), railway crossing gate interlocking (15+); chimney helical strakes has 3-4 Hindi Shorts and repeats the Stockbridge vortex topic.",
+  "sources": [
+   "https://www.flashtechnology.com/wp-content/uploads/2017/09/ICAO-Annex-14-Chapter-6-2013.pdf (ICAO Annex 14 Vol I Ch 6, 6.2.3.3: alternating contrasting bands, width ~1/7 of the longest dimension or 30 m whichever is less; orange and white; bands at the extremities of the darker colour; Table 6-4 note: odd number of bands; 6.1 note: marking reduces hazards to aircraft by indicating obstacles; low-intensity red lights, high-intensity white flashing for objects above 150 m)",
+   "https://www.faa.gov/documentLibrary/media/Advisory_Circular/Advisory_Circular_70_7460_1M.pdf (FAA AC 70/7460-1M: 3.2 alternate aviation orange and white 'as the contrast in colors provides maximum visibility'; 3.4.4 smokestacks get alternate bands; 3.4.5 bands ~1/7 of height up to 700 ft, max 100 ft (30.48 m) wide, odd number, top and bottom orange; 4.3 flashing red lights at night, 7.1 high-intensity flashing white)",
+   "https://en.wikipedia.org/wiki/List_of_tallest_structures_in_India (lead only: many Indian power-plant chimneys ~275 m, not used on screen)"
+  ]
  }
 ]
