@@ -1,0 +1,188 @@
+{
+ "title": "Runway Approach Lights Rabbit Explained ✈️ | रनवे से पहले लाइट दौड़ती क्यों है?! #shorts",
+ "hook_text": "रनवे से पहले लाइट क्यों दौड़ती?!",
+ "description": "Runway approach lighting system (ALS) with sequenced flashing lights, the 'rabbit': why lights run towards the runway at airports like Delhi | रनवे से पहले लाइट दौड़ती क्यों दिखती है?\n\nरात या कोहरे में लैंडिंग से पहले दिखने वाली ये दौड़ती रोशनी अप्रोच लाइट सिस्टम है। बड़े (प्रिसिज़न) रनवे पर ये रनवे से 2400 से 3000 फ़ुट (करीब 730-900 मीटर) पहले से शुरू होता है (FAA)।\nएक आम ALSF-2 सिस्टम में 15 फ़्लैशर होते हैं, जो सबसे दूर वाले से शुरू होकर रनवे की तरफ़ एक-एक करके चमकते हैं, सेकंड में दो बार। पायलट को ये रनवे की तरफ़ भागता रोशनी का गोला दिखता है।\nइसी से पायलट इंस्ट्रूमेंट वाली उड़ान से आँखों से देखकर लैंडिंग पर आता है। दिल्ली के CAT III रनवे पर 50 मीटर विज़िबिलिटी तक लैंडिंग होती है।",
+ "tags": [
+  "approach lights",
+  "runway lights",
+  "approach lighting system",
+  "sequenced flashing lights",
+  "rabbit lights runway",
+  "fog landing",
+  "Delhi airport fog",
+  "रनवे लाइट",
+  "हवाई जहाज़ लैंडिंग",
+  "कोहरे में लैंडिंग",
+  "aviation facts",
+  "engineering facts"
+ ],
+ "why_viral": "Fresh angle on a sight every flyer sees: the 'running' strobe lights before the runway (ALS sequenced flashers, the 'rabbit'). Timely: Delhi/Noida winter fog season now (Noida airport CAT III approval expected, AviationA2Z 21 Dec 2026; flight cancellations 17 Dec). Saturation check 2026-12-26 (Zapier YouTube search, region IN, hi, short, 'रनवे से पहले भागती हुई लाइट क्यों होती है approach lights rabbit' and 'रनवे की लाइट आगे की तरफ भागती क्यों है'): 0 Hindi Shorts ask it (only 1 generic 'runway lights' Short). Dropped this run for saturation: locomotive sanders (25+), escalator brushes (25+), bullet train undersea tunnel (20+), hydrogen train (20+), Marine Drive tetrapods (8+).",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Eng Fact animation - pilot's-eye night approach, sequenced flashers run to the runway (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c1.mp4",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "commons": "File:Eng Fact animation - plan view of an approach light system with 15 sequenced flashers",
+   "start": 0,
+   "dur": 13,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c2.mp4"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Eng Fact animation - the same approach in thick fog (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c3.mp4",
+   "representative": true
+  },
+  {
+   "id": "c4",
+   "commons": "File:Eng Fact animation - a jet follows the running light and touches down (illustration)",
+   "start": 0,
+   "dur": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c4.mp4",
+   "representative": true
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "रनवे से पहले ये लाइट दौड़ती हुई क्यों दिखती है?",
+   "cap": "सेकंड में दो बार दौड़ती है!",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.57,
+     0.6,
+     165
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये है अप्रोच लाइट सिस्टम, दिल्ली जैसे बड़े एयरपोर्ट पर रनवे से पहले लाइटों की कतार।",
+   "cap": "अप्रोच लाइट सिस्टम (ALS)",
+   "shot": "c2"
+  },
+  {
+   "id": 3,
+   "spoken": "बड़े रनवे पर ये करीब सात सौ तीस मीटर लंबी होती है, यानी दस कुतुब मीनार जितनी!",
+   "cap": "2400 फ़ुट = करीब 730 मीटर",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "कुतुब मीनार",
+     73
+    ],
+    "b": [
+     "अप्रोच लाइट",
+     730
+    ],
+    "unit": "मीटर"
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "इसमें पंद्रह फ़्लैशर होते हैं, जो सबसे दूर वाले से शुरू होकर एक-एक करके चमकते हैं।",
+   "cap": "15 फ़्लैशर, एक के बाद एक",
+   "shot": "c2",
+   "clip_from": 4.5
+  },
+  {
+   "id": 5,
+   "spoken": "सेकंड में दो बार! तो पायलट को रोशनी का गोला रनवे की तरफ़ भागता दिखता है।",
+   "cap": "रोशनी का गोला रनवे की ओर!",
+   "shot": "c3"
+  },
+  {
+   "id": 6,
+   "spoken": "कोहरे में बादल से निकलते ही पायलट इसी के सहारे, आँखों से देखकर लैंडिंग पर आता है।",
+   "cap": "मशीन से आँखों तक",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "बादल से बाहर",
+     "दौड़ती लाइट दिखी",
+     "रनवे की सीध",
+     "आँखों से लैंडिंग"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "यानी ये लाइट दौड़ती नहीं, पायलट को रनवे का रास्ता दिखाती है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "पायलट को रनवे का रास्ता!",
+   "shot": "c4"
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 5.27,
+  "zoom": 1.25,
+  "center": [
+   0.5,
+   0.42
+  ],
+  "top": "एयरपोर्ट का राज़",
+  "main": [
+   "रनवे से पहले",
+   "लाइट क्यों दौड़ती?!"
+  ],
+  "big": "सेकंड में 2 बार!",
+  "big_xy": [
+   0.5,
+   0.66
+  ],
+  "arrows": [
+   [
+    0.57,
+    0.6,
+    165
+   ]
+  ]
+ },
+ "sources": [
+  "https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/techops/navservices/lsg/als (ALSF-2: 2400-3000 ft for precision runways; lights at 100 ft intervals out to 2400 ft; 15 flashers flash in sequence from farthest to nearest; 'ball of light traveling towards the runway at high speed (twice a second)'; transition from instrument flight to visual flight; CAT I/II/III)",
+  "https://www.gleim.com/aviation/faraim/index.php?leafNum=aim2_1 (copy of FAA AIM 2-1-1: ALS 2400-3000 ft precision, 1400-1500 ft non-precision; sequenced flashing lights 'ball of light traveling towards the runway at high speed (twice a second)'; basic means to transition from instrument to visual flight)",
+  "https://theprint.in/theprint-essential/delhis-2nd-cat-iii-runway-to-be-functional-soon-whats-it-how-it-helps-low-visibility-operations/1928687 (Delhi CAT III runways: landings at visibility as low as 50 m; specialised approach light systems in low visibility)",
+  "https://aviationa2z.com/index.php/2026/12/21/noida-airports-3900-metre-runway-could-soon-handle-flights-in-extreme-fog/ (news hook: Noida airport CAT III clearance expected, fog cancellations 17 Dec 2026)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
