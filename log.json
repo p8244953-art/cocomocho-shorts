@@ -726,8 +726,10 @@
   "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 242 credits (~22,005 left); take 37.4 s so lines sped up 5% (atempo 1.05)",
   "youtube": null,
   "youtube_pending": true,
-  "youtube_attempts_ist": [],
-  "youtube_error": "Not attempted: the run's first YouTube call (pending 2026-12-16-s3 at 07:58 IST) answered 'This action has been throttled without retry'; runbook says no further YouTube calls this run.",
+  "youtube_attempts_ist": [
+   "2026-12-26 07:40"
+  ],
+  "youtube_error": "2026-12-26 07:40 IST retry from 2026-12-26-s1: youtube_upload_video answered \"('The server returned 429 (Too Many Requests)', 60)\" (24-h count before it was 2). Still pending.",
   "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
   "instagram": "https://www.instagram.com/reel/DhHQgGXoB0G/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_)",
   "ig_media_id": "18224064016354063",
@@ -1155,5 +1157,33 @@
    "https://en.wikipedia.org/wiki/Aerial_lift"
   ],
   "sheet": "Not updated: the owner's Sheet (Claude Docs 3cea1b09-...) answered 'access denied / not shared' from this scheduled cloud session"
+ },
+ {
+  "date": "2026-12-26",
+  "time_ist": "08:12",
+  "run": "2026-12-26-s1",
+  "slot": 1,
+  "topic": "Why runway approach lights seem to run towards the runway (approach lighting system, sequenced flashing lights / 'rabbit'): ALS extends 2400-3000 ft (~730-900 m) before precision runways; typical ALSF-2 has 15 flashers that fire in sequence from the farthest to the nearest, appearing as a ball of light travelling to the runway twice a second (FAA ALSF-2 page, FAA AIM 2-1-1); basic means to transition from instrument to visual flight; Delhi CAT III runways allow landings at visibility as low as 50 m (ThePrint)",
+  "title": "Runway Approach Lights Rabbit Explained ✈️ | रनवे से पहले लाइट दौड़ती क्यों है?! #shorts",
+  "status": "POSTED on Instagram + Facebook; YouTube pending (Zapier youtube_upload_video answered 429 Too Many Requests at 07:40 IST on the pending 2026-12-19-s1 upload; not retried this run per runbook)",
+  "length_s": 37.5,
+  "visuals": "graphics-only (Commons 429): Commons API answered 429 from ~07:44 IST through 07:58 IST and later; 4 original Eng Fact animations (pilot's-eye night approach with running flashers - representative, plan view of the ALS with 15 sequenced flashers and 730 m ruler, same approach in fog - representative, jet landing over the lights - representative; script runs/2026-12-26-s1/anim.py) + 2 INFO graphics (compare Qutub Minar 73 m vs 730 m; steps)",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 273 credits (~14,490 left); take 40.5 s so lines sped up 13% (atempo 1.13)",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [],
+  "youtube_error": "Not attempted: the YouTube connector answered 429 Too Many Requests at 2026-12-26 07:40 IST on the pending 2026-12-19-s1 upload (24-h count before it was 2). Upload text ready in script.json (title, description, tags).",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
+  "instagram": "https://www.instagram.com/reel/DhZSxYHTyZI/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18029897936954979",
+  "facebook": "Posted on Page engfact (1522858324241633), id 2113398772696825",
+  "ready_files": "runs/2026-12-26-s1/short.mp4, thumb.jpg, script.json, credits.txt, reel_ig_720.mp4",
+  "why_viral": "Fresh angle on a sight every flyer sees: the 'running' strobe lights before the runway (ALS sequenced flashers, the 'rabbit'). Timely: Delhi/Noida winter fog season now (Noida airport CAT III approval expected, AviationA2Z 21 Dec 2026; flight cancellations 17 Dec). Saturation check 2026-12-26 (Zapier YouTube search, region IN, hi, short, 'रनवे से पहले भागती हुई लाइट क्यों होती है approach lights rabbit' and 'रनवे की लाइट आगे की तरफ भागती क्यों है'): 0 Hindi Shorts ask it (only 1 generic 'runway lights' Short). Dropped this run for saturation: locomotive sanders (25+), escalator brushes (25+), bullet train undersea tunnel (20+), hydrogen train (20+), Marine Drive tetrapods (8+).",
+  "sources": [
+   "https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/techops/navservices/lsg/als (ALSF-2: 2400-3000 ft for precision runways; lights at 100 ft intervals out to 2400 ft; 15 flashers flash in sequence from farthest to nearest; 'ball of light traveling towards the runway at high speed (twice a second)'; transition from instrument flight to visual flight; CAT I/II/III)",
+   "https://www.gleim.com/aviation/faraim/index.php?leafNum=aim2_1 (copy of FAA AIM 2-1-1: ALS 2400-3000 ft precision, 1400-1500 ft non-precision; sequenced flashing lights 'ball of light traveling towards the runway at high speed (twice a second)'; basic means to transition from instrument to visual flight)",
+   "https://theprint.in/theprint-essential/delhis-2nd-cat-iii-runway-to-be-functional-soon-whats-it-how-it-helps-low-visibility-operations/1928687 (Delhi CAT III runways: landings at visibility as low as 50 m; specialised approach light systems in low visibility)",
+   "https://aviationa2z.com/index.php/2026/12/21/noida-airports-3900-metre-runway-could-soon-handle-flights-in-extreme-fog/ (news hook: Noida airport CAT III clearance expected, fog cancellations 17 Dec 2026)"
+  ]
  }
 ]
