@@ -724,10 +724,11 @@
   "length_s": 36.9,
   "visuals": "3 Commons clips filmed by individuals: easyJet A319 crabbed approach at Madeira (José Rui Aguiar, CC BY 3.0), TAP A321 Madeira crosswind landing (José Rui Aguiar, CC BY 3.0), UTair ATR 72 Lviv strong crosswind (Oleg Volkov, CC BY-SA 4.0) + 2 INFO graphics (counter 13 डिग्री; steps crab/de-crab)",
   "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 242 credits (~22,005 left); take 37.4 s so lines sped up 5% (atempo 1.05)",
-  "youtube": null,
-  "youtube_pending": true,
+  "youtube": "https://www.youtube.com/shorts/JeYAup6a-SE",
+  "youtube_pending": false,
   "youtube_attempts_ist": [
-   "2026-12-26 07:40"
+   "2026-12-26 07:40",
+   "2026-12-26 15:54"
   ],
   "youtube_error": "2026-12-26 07:40 IST retry from 2026-12-26-s1: youtube_upload_video answered \"('The server returned 429 (Too Many Requests)', 60)\" (24-h count before it was 2). Still pending.",
   "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
@@ -743,7 +744,8 @@
    "30 kt = 55.6 km/h (unit conversion)"
   ],
   "note": "Everyone who flies or watches airport videos has seen planes coming in sideways in wind; crosswind landing clips go viral constantly, but few Hindi Shorts explain it. Saturation check 2026-12-19 (YouTube search region IN, hi, short): ~4 Hindi Shorts on 'प्लेन टेढ़ा होकर क्यों उतरता है / crosswind landing' (SkyIntel, SVEMIR, Science Kaise, Be the Perfect), under 8. Rejected as saturated: containers on ships not falling (25+ Hindi Shorts, many this month), train neutral section (20+). Chimney helical strakes had 0 Shorts but no usable Commons footage (Commons 429s).",
-  "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session. Subah row should read Live (Instagram/Facebook; YouTube pending); Dopahar/Shaam/Raat should be reset to 'Aane wala'."
+  "sheet": "Not updated: Claude Docs read of the Sheet returned 'access denied' from this scheduled cloud session. Subah row should read Live (Instagram/Facebook; YouTube pending); Dopahar/Shaam/Raat should be reset to 'Aane wala'.",
+  "youtube_note": "Uploaded from pending by 2026-12-26-s3 run at 15:54 IST; channelId UCK588er8Y9ms6PUUXMvuHcA verified; custom thumbnail refused (no permission / phone verification)"
  },
  {
   "date": "2026-12-19",

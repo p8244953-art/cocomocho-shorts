@@ -1,0 +1,187 @@
+{
+ "title": "Why Chimneys Have Red White Stripes 🏭 | चिमनी पर लाल-सफेद पट्टियाँ क्यों?! #shorts",
+ "hook_text": "चिमनी पर लाल-सफेद पट्टी क्यों?!",
+ "description": "Why tall factory and power plant chimneys are painted in red/orange and white bands: aviation obstacle marking (ICAO Annex 14, FAA) | चिमनी पर लाल-सफेद पट्टियाँ क्यों होती हैं?\n\nये सजावट नहीं, पायलटों के लिए चेतावनी है। नारंगी और सफेद का कंट्रास्ट ऊँची चिमनी को धुंध और आसमान में भी दूर से दिखाता है।\nICAO नियम: हर पट्टी ऊँचाई का करीब 1/7 (ज़्यादा से ज़्यादा 30 मीटर), पट्टियों की गिनती विषम, ताकि सबसे ऊपर और नीचे गहरा रंग हो।\nरात में पेंट नहीं दिखता, इसलिए ऊपर लाल बत्तियाँ लगती हैं; बहुत ऊँचे ढाँचों पर तेज़ सफेद फ़्लैश।",
+ "tags": [
+  "chimney red white stripes",
+  "why chimneys are red and white",
+  "aviation obstruction marking",
+  "obstacle lights",
+  "ICAO Annex 14",
+  "power plant chimney",
+  "चिमनी",
+  "लाल सफेद पट्टी",
+  "पायलट",
+  "engineering facts",
+  "hindi facts",
+  "aviation facts"
+ ],
+ "why_viral": "Daily-life sight all over India (thermal power plant and factory chimneys, many 275 m tall), but almost no Hindi Short explains it. Saturation check 2026-12-26 (Zapier YouTube search, region IN, hi, short, 'चिमनी लाल सफेद रंग की क्यों होती है'): only 1 Short asks it (NP Online Television, a Nepali channel, Jun 2026); the rest were kitchen chimneys. Fog season (pilots, visibility) ties in with this morning's runway lights Short. Dropped this run for saturation: ship lift / taking ships out of water (8+: FACTRADAR, VON FACTS, Nami, Engineering Ki Duniya, Project decode...), railway crossing gate interlocking (15+); chimney helical strakes has 3-4 Hindi Shorts and repeats the Stockbridge vortex topic.",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Eng Fact animation - banded chimney at dusk, smoke, a plane crossing (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c1.mp4",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "commons": "File:Eng Fact animation - in haze a plain chimney vanishes, a banded one stays visible (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c2.mp4",
+   "representative": true
+  },
+  {
+   "id": "c3",
+   "commons": "File:Eng Fact animation - blueprint: seven bands, darker colour at both ends",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c3.mp4"
+  },
+  {
+   "id": "c4",
+   "commons": "File:Eng Fact animation - night: red obstacle lights blink, a plane passes (illustration)",
+   "start": 0,
+   "dur": 11,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c4.mp4",
+   "representative": true
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "फैक्ट्री की ऊँची चिमनी पर लाल-सफेद पट्टियाँ क्यों होती हैं?",
+   "cap": "ये सजावट नहीं है!",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.64,
+     0.42,
+     200
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये पायलटों के लिए चेतावनी है, ताकि धुंध में भी चिमनी दूर से दिख जाए।",
+   "cap": "पायलटों के लिए चेतावनी",
+   "shot": "c2",
+   "clip_from": 1.5
+  },
+  {
+   "id": 3,
+   "spoken": "नियम कहता है: हर पट्टी ऊँचाई का करीब सातवाँ हिस्सा, यानी सात पट्टियाँ!",
+   "cap": "हर पट्टी = ऊँचाई का 1/7",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 7,
+    "unit": "पट्टियाँ",
+    "label": "ICAO नियम",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "गिनती हमेशा विषम, ताकि सबसे ऊपर और सबसे नीचे गहरा रंग आए।",
+   "cap": "ऊपर-नीचे गहरा रंग",
+   "shot": "c3",
+   "clip_from": 2.5
+  },
+  {
+   "id": 5,
+   "spoken": "पर एक पट्टी तीस मीटर से ज़्यादा चौड़ी नहीं, यानी डेढ़ क्रिकेट पिच!",
+   "cap": "ज़्यादा से ज़्यादा 30 मीटर",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "क्रिकेट पिच",
+     20
+    ],
+    "b": [
+     "एक पट्टी",
+     30
+    ],
+    "unit": "मीटर"
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "रात में पेंट नहीं दिखता, तो ऊपर लाल बत्तियाँ जलती हैं, और बहुत ऊँचे ढाँचों पर सफेद फ़्लैश।",
+   "cap": "रात में लाल बत्तियाँ",
+   "shot": "c4"
+  },
+  {
+   "id": 7,
+   "spoken": "यानी लाल-सफेद पट्टी पायलट से कहती है, मैं यहाँ हूँ! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "पायलट, मैं यहाँ हूँ!",
+   "shot": "c1",
+   "clip_from": 4
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 5.0,
+  "zoom": 1.2,
+  "center": [
+   0.52,
+   0.45
+  ],
+  "top": "बिजलीघर का राज़",
+  "main": [
+   "चिमनी पर",
+   "लाल-सफेद पट्टी क्यों?!"
+  ],
+  "big": "7 पट्टियाँ!",
+  "big_xy": [
+   0.5,
+   0.66
+  ],
+  "arrows": [
+   [
+    0.61,
+    0.51,
+    200
+   ]
+  ]
+ },
+ "sources": [
+  "https://www.flashtechnology.com/wp-content/uploads/2017/09/ICAO-Annex-14-Chapter-6-2013.pdf (ICAO Annex 14 Vol I Ch 6, 6.2.3.3: alternating contrasting bands, width ~1/7 of the longest dimension or 30 m whichever is less; orange and white; bands at the extremities of the darker colour; Table 6-4 note: odd number of bands; 6.1 note: marking reduces hazards to aircraft by indicating obstacles; low-intensity red lights, high-intensity white flashing for objects above 150 m)",
+  "https://www.faa.gov/documentLibrary/media/Advisory_Circular/Advisory_Circular_70_7460_1M.pdf (FAA AC 70/7460-1M: 3.2 alternate aviation orange and white 'as the contrast in colors provides maximum visibility'; 3.4.4 smokestacks get alternate bands; 3.4.5 bands ~1/7 of height up to 700 ft, max 100 ft (30.48 m) wide, odd number, top and bottom orange; 4.3 flashing red lights at night, 7.1 high-intensity flashing white)",
+  "https://en.wikipedia.org/wiki/List_of_tallest_structures_in_India (lead only: many Indian power-plant chimneys ~275 m, not used on screen)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
