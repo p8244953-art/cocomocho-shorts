@@ -17,7 +17,8 @@ moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed re
 - Voice: ElevenLabs **Samay - Clear Social Media Explainer** (voice_id `SgjhfihPlST9xrf1Z8gG`, model `eleven_v4`),
   the owner's paid Starter plan (commercial use allowed). Fallback when credits are short: Kokoro `hm_omega`
   (Apache-2.0). Never use any other voice, and never a non-commercial one.
-- Length: 25 to 38 seconds, 6 to 8 lines, each line 5 to 13 words. Short Shorts get watched to the end and replayed,
+- Length: 24 to 30 seconds (owner, 27 Dec 2026: 37 s Shorts were watched only ~50%), 5 to 7 lines, each line 5 to 11 words,
+  about 65 to 85 spoken words in all. Short Shorts get watched to the end and replayed,
   which is what the Shorts feed rewards. Cut every line that does not move the story.
 - NO separate end card. The last line is the payoff on a clip, said in a way that leads back into the first line
   (a loop: e.g. the first line asks "...कैसे?", the last line gives the answer) so viewers rewatch, and then closes
@@ -32,7 +33,7 @@ moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed re
 - A big number appears within the first 10 seconds.
 - No intro, no "नमस्ते दोस्तों". The owner wants EVERY video to end with this spoken line, as the last words of
   the last line, after the payoff: "ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!" (same audio goes to YouTube, Instagram and
-  Facebook, so it says फ़ॉलो on all three). Keep the whole video within 25 to 38 seconds including it.
+  Facebook, so it says फ़ॉलो on all three). Keep the whole video within 24 to 30 seconds including it.
 - The caption under line 1 must NOT repeat the hook text on top: put the most surprising fact or number there.
 
 ## Steps
@@ -120,7 +121,7 @@ moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed re
 7. **Build.** `python3 engine/short.py clips runs/...` and `photos runs/...` (if any), then `probe`.
    Read `out/sheet.jpg` and fix anything wrong: arrow not on the subject (arrow x,y are fractions
    of the 9:16 frame; its tip lands there), caption cut off, big number over the subject, wrong photo.
-   Re-probe until right, then `build`. Check `short.mp4` exists and lasts 25 to 40 s (ffprobe).
+   Re-probe until right, then `build`. Check `short.mp4` exists and lasts 24 to 31 s (ffprobe); if longer, cut lines and rebuild.
    `build` also writes `thumb.jpg` (or run `python3 engine/short.py thumb runs/...` alone). Read thumb.jpg and fix it
    until a stranger would stop scrolling: subject big and sharp, text readable at phone size, arrow on the subject,
    nothing important under the bottom 25%. Rebuild after any change (the cover is the video's first frame too).
@@ -148,10 +149,15 @@ moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed re
      and Facebook. Log every attempt you make in `youtube_attempts_ist` ("YYYY-MM-DD HH:MM" IST).
    - **If the YouTube upload itself fails** (429 Too Many Requests / "throttled", as on 2026-12-15):
      do NOT retry in this run. STILL do Instagram (9b) and Facebook (9c), and log `"youtube_pending": true`.
-     At the START of every run (before making a new Short), look in log.json for entries with `youtube_pending: true`
-     and upload the oldest one first (its short.mp4, title, description, tags are in its run folder / script.json),
-     but only if the 24-hour budget above still leaves room for it AND for this run's new Short; otherwise this run's
-     new Short goes first and the pending one waits. On success set `youtube_pending: false` and its `youtube` link.
+     **ONE YouTube upload per run, and the NEW Short goes first** (owner, 27 Dec 2026: old pending uploads were
+     blocking new ones and two uploads 3 minutes apart competed with each other). So in each run:
+     a) Upload this run's new Short. Make no other YouTube upload call in this run, success or failure.
+     b) Never upload two videos within 3 hours of each other: if log.json shows a successful YouTube upload less than
+        3 hours ago, skip YouTube this run and mark the new Short pending.
+     c) A pending entry is uploaded only by a later run whose own new Short could not be made (no new video), and only
+        if it is under 48 hours old. When an entry with `youtube_pending: true` is older than 48 hours, set
+        `youtube_pending: false` and `"youtube": "skipped (stale backlog, owner 27 Dec 2026)"`; it stays on Instagram/Facebook.
+     On success set `youtube_pending: false` and its `youtube` link.
    - Then set the custom thumbnail: Zapier `youtube_update_video_thumbnail` with video_id and `thumbnail` = the raw
      link of `runs/<id>/thumb.jpg` (under 2 MB). Needs the channel to be phone-verified; if it fails ("verify"/forbidden), log it and go on: the cover is the video's first frame anyway.
 9b. **Instagram Reel (same video, eng_fact_ branding).** After the YouTube upload:
