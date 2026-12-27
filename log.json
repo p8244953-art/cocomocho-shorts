@@ -761,9 +761,10 @@
   "youtube": null,
   "youtube_pending": true,
   "youtube_attempts_ist": [
-   "2026-12-19 16:00"
+   "2026-12-19 16:00",
+   "2026-12-27 07:47"
   ],
-  "youtube_error": "youtube_upload_video: ('This action has been throttled without retry.', None). Budget before the call: 1 attempt in last 24 h (07:58). Pending 2026-12-16-s3/12-17-s2/12-17-s3/12-19-s1 not tried (new Short went first; then throttle stopped further calls).",
+  "youtube_error": "youtube_upload_video answered 429 Too Many Requests at 2026-12-27 07:47 IST (24-h count before it was 2). Still pending.",
   "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
   "instagram": "https://www.instagram.com/reel/DhIHp5lzlMf/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_)",
   "ig_media_id": "17960001192292036",
@@ -1218,5 +1219,35 @@
    "https://en.wikipedia.org/wiki/List_of_tallest_structures_in_India (lead only: many Indian power-plant chimneys ~275 m, not used on screen)"
   ],
   "sheet": "Not updated: Claude Docs answered 'access denied' for the Sheet from this scheduled run (same as 2026-12-26-s1); rows for 2026-12-26-s3 and 2026-12-19-s1 (JeYAup6a-SE) still to add"
+ },
+ {
+  "date": "2026-12-27",
+  "time_ist": "07:52",
+  "run": "2026-12-27-s1",
+  "slot": 1,
+  "topic": "Why big ship propellers have small fins on the hub: Propeller Boss Cap Fins (PBCF) break up the hub vortex behind the rotating propeller and recover energy lost in the slipstream; 3-5% less fuel (MarineLink 2011, PortNews 2015); developed by MOL with West Japan Fluid Engineering Lab and Mikado Propeller, sold since 1987; 3,516 vessels by end 2020, Guinness 'Best-selling Energy-Saving Ship Appendage Brand' (Dec 2021)",
+  "title": "Ship Propeller Boss Cap Fins Explained 🚢 | प्रोपेलर के बीच छोटे पंखे क्यों?! #shorts",
+  "status": "POSTED on Instagram + Facebook; YouTube pending (Zapier youtube_upload_video answered 429 Too Many Requests at 07:47 IST on the pending 2026-12-19-s3 upload; not retried this run per runbook)",
+  "length_s": 33.9,
+  "visuals": "graphics-only (Commons 429): Commons API answered 429 'rate limited' on every search 07:40-07:43 IST; 4 original Eng Fact animations (front view bronze propeller with boss cap fins - representative, side view hub vortex without fins, side view fins breaking the vortex with thrust arrows, container ship at sea - representative; script runs/2026-12-27-s1/anim.py) + 2 INFO graphics (steps; counter 5%)",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 211 credits (~14,026 left), 32.8 s take",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [],
+  "youtube_error": "Not attempted: the YouTube connector answered 429 Too Many Requests at 2026-12-27 07:47 IST on the pending 2026-12-19-s3 upload (24-h count before it was 2). Upload text ready in script.json (title, description, tags).",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
+  "instagram": "https://www.instagram.com/reel/Dhb1glINeWy/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18063191693656894",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1543827464516099",
+  "ready_files": "runs/2026-12-27-s1/short.mp4, thumb.jpg, script.json, credits.txt, reel_ig_720.mp4",
+  "why_viral": "Fresh surprise question on a giant machine: the small fins on the hub of big ship propellers (Propeller Boss Cap Fins). Saturation check 2026-12-27 (Zapier YouTube search, region IN, hi, short, 'जहाज़ के प्रोपेलर के बीच छोटे पंखे क्यों' and English 'ship propeller boss cap fins why'): 0 Hindi Shorts ask it (only English channels: Hidden Design, Ships Explained); ship propeller Shorts in general do well (FactKhoj 3D, Fact Ji, HISTOX in Dec 2026). Dropped this run for saturation: Noney tallest pier bridge (10+), Brahmaputra road-rail tunnel (15+), OHE tension weights on railway poles (20+), loco sandbox (20+), tower crane climbing (15+), chicken gun bird-strike test (~8).",
+  "sources": [
+   "https://www.marinelink.com/news/energysaving-propeller339922 (2011: PBCF developed by MOL, West Japan Fluid Engineering Laboratory and Mikado; 'breaks up the hub vortex generated behind the rotating propeller'; 3-5% reduction in fuel consumption on a large containership; R&D from 1986, sales the following year)",
+   "https://en.portnews.ru/news/200034 (2015: breaks up the hub vortex; 3-5% reduction in fuel consumption; integral part of the propeller, no moving parts)",
+   "https://magazines.marinelink.com/Magazines/MaritimeReporter/200009/content/pbcf-propulsion-efficiency-207443 (2000: 'rectifies the propeller hub vortex and recovers rotational energy otherwise lost in the propeller slip stream'; up to 5% fuel)",
+   "https://www.marinelink.com/news/maritime/mikado-propeller-co-ltd (Guinness World Records 'Best-selling Energy-Saving Ship Appendage Brand (Cumulative)', certificate 23 Dec 2021; 3,748 PBCFs sold to end of Dec 2020 = 3,516 vessels; 3-5% fuel)",
+   "https://maritime-executive.com/corporate/guinness-world-records-certifies-pbcf-as-best-selling-energy-saver (second source for the Guinness record)",
+   "https://www.jstage.jst.go.jp/article/jime/46/3/46_350/_article (Marine Engineering 46(3) 2011: PBCF recovers energy loss at the propeller hub vortex; ~5% fuel at constant speed)"
+  ]
  }
 ]
