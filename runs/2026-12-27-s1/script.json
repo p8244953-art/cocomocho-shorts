@@ -1,0 +1,185 @@
+{
+ "title": "Ship Propeller Boss Cap Fins Explained 🚢 | प्रोपेलर के बीच छोटे पंखे क्यों?! #shorts",
+ "hook_text": "प्रोपेलर पर छोटे पंखे क्यों?!",
+ "description": "Why giant ship propellers have small fins on the hub: Propeller Boss Cap Fins (PBCF) break the hub vortex and save 3-5% fuel | जहाज़ के प्रोपेलर के बीच छोटे पंखे क्यों होते हैं?\n\nघूमता प्रोपेलर अपने बीच वाले हिस्से (बॉस) के पीछे पानी का एक भँवर बनाता है, जिसमें इंजन की ताकत बेकार घूमती रहती है।\nबॉस कैप पर लगे छोटे पंखे (PBCF) इस भँवर को तोड़ देते हैं और वो ऊर्जा वापस धक्के में बदल जाती है: 3 से 5% तक कम ईंधन।\nजापान की MOL ने 1987 से इसे बेचा; 2020 के अंत तक 3,516 जहाज़ों पर, गिनीज़ वर्ल्ड रिकॉर्ड भी।",
+ "tags": [
+  "ship propeller",
+  "propeller boss cap fins",
+  "PBCF",
+  "hub vortex",
+  "ship fuel saving",
+  "marine engineering",
+  "जहाज़ का प्रोपेलर",
+  "जहाज़",
+  "engineering facts",
+  "hindi facts",
+  "ship facts",
+  "इंजीनियरिंग"
+ ],
+ "why_viral": "Fresh surprise question on a giant machine: the small fins on the hub of big ship propellers (Propeller Boss Cap Fins). Saturation check 2026-12-27 (Zapier YouTube search, region IN, hi, short, 'जहाज़ के प्रोपेलर के बीच छोटे पंखे क्यों' and English 'ship propeller boss cap fins why'): 0 Hindi Shorts ask it (only English channels: Hidden Design, Ships Explained); ship propeller Shorts in general do well (FactKhoj 3D, Fact Ji, HISTOX in Dec 2026). Dropped this run for saturation: Noney tallest pier bridge (10+), Brahmaputra road-rail tunnel (15+), OHE tension weights on railway poles (20+), loco sandbox (20+), tower crane climbing (15+), chicken gun bird-strike test (~8).",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Eng Fact animation - giant bronze ship propeller turning, small fins on the hub (illustration)",
+   "start": 0,
+   "dur": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c1.mp4",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "commons": "File:Eng Fact animation - side view: hub vortex trailing behind a propeller without fins",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c2.mp4"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Eng Fact animation - side view: boss cap fins break the hub vortex",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c3.mp4"
+  },
+  {
+   "id": "c4",
+   "commons": "File:Eng Fact animation - container ship sailing at sea (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c4.mp4",
+   "representative": true
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "बड़े जहाज़ के प्रोपेलर के बीच ये छोटे पंखे क्यों लगे होते हैं?",
+   "cap": "इनसे 5% तक ईंधन बचता है!",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.6,
+     0.42,
+     210
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "घूमता प्रोपेलर बीच वाले हिस्से के पीछे पानी का भँवर बनाता है।",
+   "cap": "पीछे बनता है भँवर",
+   "shot": "c2",
+   "clip_from": 0.5
+  },
+  {
+   "id": 3,
+   "spoken": "इस भँवर में इंजन की ताकत बेकार घूमती रहती है।",
+   "cap": "ताकत बर्बाद!",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "प्रोपेलर घूमा",
+     "पीछे भँवर बना",
+     "ताकत बर्बाद"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "ये छोटे पंखे भँवर तोड़ते हैं, और ताकत वापस धक्के में बदलती है।",
+   "cap": "भँवर टूटा, धक्का बढ़ा",
+   "shot": "c3",
+   "clip_from": 0.5
+  },
+  {
+   "id": 5,
+   "spoken": "नतीजा: तीन से पाँच प्रतिशत तक कम ईंधन!",
+   "cap": "3 से 5% कम ईंधन",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 5,
+    "unit": "% तक",
+    "label": "ईंधन की बचत",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "ये पंखे अब साढ़े तीन हज़ार से ज़्यादा जहाज़ों पर लग चुके हैं!",
+   "cap": "3,516 जहाज़, गिनीज़ रिकॉर्ड",
+   "shot": "c4"
+  },
+  {
+   "id": 7,
+   "spoken": "तो ये छोटे पंखे, भँवर से ईंधन बचाने वाले हीरो हैं! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "छोटे पंखे, बड़ी बचत!",
+   "shot": "c1",
+   "clip_from": 5
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 3.0,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.36
+  ],
+  "top": "जहाज़ का राज़",
+  "main": [
+   "प्रोपेलर पर",
+   "छोटे पंखे क्यों?!"
+  ],
+  "big": "5% तक ईंधन बचत!",
+  "big_xy": [
+   0.5,
+   0.71
+  ],
+  "arrows": [
+   [
+    0.6,
+    0.56,
+    215
+   ]
+  ]
+ },
+ "sources": [
+  "https://www.marinelink.com/news/energysaving-propeller339922 (2011: PBCF developed by MOL, West Japan Fluid Engineering Laboratory and Mikado; 'breaks up the hub vortex generated behind the rotating propeller'; 3-5% reduction in fuel consumption on a large containership; R&D from 1986, sales the following year)",
+  "https://en.portnews.ru/news/200034 (2015: breaks up the hub vortex; 3-5% reduction in fuel consumption; integral part of the propeller, no moving parts)",
+  "https://magazines.marinelink.com/Magazines/MaritimeReporter/200009/content/pbcf-propulsion-efficiency-207443 (2000: 'rectifies the propeller hub vortex and recovers rotational energy otherwise lost in the propeller slip stream'; up to 5% fuel)",
+  "https://www.marinelink.com/news/maritime/mikado-propeller-co-ltd (Guinness World Records 'Best-selling Energy-Saving Ship Appendage Brand (Cumulative)', certificate 23 Dec 2021; 3,748 PBCFs sold to end of Dec 2020 = 3,516 vessels; 3-5% fuel)",
+  "https://maritime-executive.com/corporate/guinness-world-records-certifies-pbcf-as-best-selling-energy-saver (second source for the Guinness record)",
+  "https://www.jstage.jst.go.jp/article/jime/46/3/46_350/_article (Marine Engineering 46(3) 2011: PBCF recovers energy loss at the propeller hub vortex; ~5% fuel at constant speed)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
