@@ -1,0 +1,194 @@
+{
+ "title": "Why Highway Dividers Slope at the Bottom 🛣️ | डिवाइडर नीचे से तिरछा क्यों?! #shorts",
+ "hook_text": "डिवाइडर नीचे से तिरछा क्यों?!",
+ "description": "Why concrete highway dividers (New Jersey barrier / concrete median crash barrier) slope at the bottom | हाईवे का कंक्रीट डिवाइडर नीचे से तिरछा क्यों होता है?\n\nइसे न्यू जर्सी बैरियर कहते हैं (IRC:119-2015 में भी यही नाम)। स्टैंडर्ड ऊँचाई 81 सेमी (32 इंच), नीचे 55° की ढलान, ऊपर 84° की लगभग सीधी दीवार।\nतिरछी टक्कर में पहिया नीचे की ढलान पर चढ़ता है, गाड़ी थोड़ी उठती है और वापस सड़क की तरफ़ मुड़ जाती है, बॉडी का नुकसान कम होता है।\nये आकार अमेरिका के न्यू जर्सी में 1959 में तय हुआ।",
+ "tags": [
+  "new jersey barrier",
+  "highway divider",
+  "concrete barrier",
+  "median barrier",
+  "crash barrier",
+  "why highway dividers are slanted",
+  "road safety engineering",
+  "डिवाइडर",
+  "हाईवे",
+  "सड़क सुरक्षा",
+  "engineering facts",
+  "hindi facts"
+ ],
+ "why_viral": "Daily-life sight on every Indian highway and expressway (concrete median dividers) that people see but cannot explain. Saturation check 2026-12-27 (Zapier YouTube search, region IN, hi, short): 'सड़क डिवाइडर नीचे से तिरछा क्यों होता है' -> only 1 Hindi Short asks it (FACT FACTORY) + 1 English (Drople); 'highway divider tircha kyon new jersey barrier hindi' -> 0. Dropped this run for saturation: helicopter autorotation 'engine band ho jaye to' (20+ Hindi Shorts this month).",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Eng Fact animation - car drifts into a sloped concrete divider, the tyre rides up and the car is turned back (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c1.mp4",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "commons": "File:Eng Fact animation - blueprint of the New Jersey barrier profile (81 cm, 55 and 84 degrees)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c2.mp4"
+  },
+  {
+   "id": "c3",
+   "commons": "File:Eng Fact animation - top view: a drifting car is turned back parallel to the barrier (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c3.mp4",
+   "representative": true
+  },
+  {
+   "id": "c4",
+   "commons": "File:Eng Fact animation - the same drift into a plain vertical wall: the body hits (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c4.mp4",
+   "representative": true
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "हाईवे के डिवाइडर नीचे से तिरछे क्यों होते हैं?",
+   "cap": "ये ढलान गाड़ी को उठा देती है!",
+   "shot": "c1",
+   "arrows": [
+    [
+     0.88,
+     0.765,
+     190
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "इसे न्यू जर्सी बैरियर कहते हैं, भारत के सड़क नियमों में भी।",
+   "cap": "नाम: न्यू जर्सी बैरियर",
+   "shot": "c2",
+   "clip_from": 0.3
+  },
+  {
+   "id": 3,
+   "spoken": "इसकी स्टैंडर्ड ऊँचाई सिर्फ़ इक्यासी सेंटीमीटर है।",
+   "cap": "सिर्फ़ 81 सेमी ऊँचा",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 81,
+    "unit": "सेमी",
+    "label": "स्टैंडर्ड ऊँचाई",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "नीचे पचपन डिग्री की ढलान, ऊपर चौरासी डिग्री की लगभग सीधी दीवार।",
+   "cap": "नीचे 55°, ऊपर 84°",
+   "shot": "c2",
+   "clip_from": 4.6
+  },
+  {
+   "id": 5,
+   "spoken": "गाड़ी तिरछी होकर टकराए, तो पहिया इसी ढलान पर चढ़ जाता है।",
+   "cap": "पहिया ढलान पर चढ़ा",
+   "shot": "c1",
+   "clip_from": 0.6
+  },
+  {
+   "id": 6,
+   "spoken": "गाड़ी थोड़ी उठती है, और वापस सड़क की तरफ़ मुड़ जाती है।",
+   "cap": "उठी और वापस मुड़ी",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "पहिया ढलान पर",
+     "गाड़ी थोड़ी उठी",
+     "वापस लेन में"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "सीधी दीवार हो, तो गाड़ी की बॉडी सीधे टकराती है, नुकसान ज़्यादा।",
+   "cap": "सीधी दीवार = ज़्यादा नुकसान",
+   "shot": "c4",
+   "clip_from": 0.6
+  },
+  {
+   "id": 8,
+   "spoken": "तो डिवाइडर तिरछा इसलिए है, ताकि गाड़ी वापस सड़क पर आ जाए। ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "ढलान = वापस सड़क पर!",
+   "shot": "c3",
+   "clip_from": 0.2
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 0.3,
+  "zoom": 1.35,
+  "center": [
+   0.68,
+   0.75
+  ],
+  "top": "सड़क का राज़",
+  "main": [
+   "डिवाइडर नीचे से",
+   "तिरछा क्यों?!"
+  ],
+  "big": "55° की ढलान!",
+  "big_xy": [
+   0.5,
+   0.69
+  ],
+  "arrows": [
+   [
+    0.72,
+    0.55,
+    160
+   ]
+  ]
+ },
+ "sources": [
+  "https://www.inventionandtech.com/node/86644 (Invention & Technology 2006, 'The Jersey Barrier': standard 32-inch height with 24-inch base in 1959; 3-in reveal, 10-in lower face at 55 deg, upper face at 84 deg; front tire rides up the lower angled face, vehicle back on the roadway with minimal damage; vertical barriers: damage often greater)",
+  "https://www.ferrovial.com/blog/en/?p=31974 (Ferrovial 2019: 81 cm high, 60 cm wide; two slopes at 84 and 55 degrees; raising the vehicle)",
+  "https://en.wikipedia.org/wiki/Jersey_barrier (lead only: 32 in / 81 cm; tires ride up the lower sloped face; developed in the 1950s, current form 1959)",
+  "https://roadstothefuture.com/Jersey_Barrier.html (55 deg lower face, 84 deg upper; wheels ride upward; purpose is to redirect a vehicle)",
+  "https://99percentinvisible.org/article/the-highway-state-how-jersey-barriers-came-to-divide-american-roadways/ (wheels run up the base, limiting structural damage)",
+  "https://law.resource.org/pub/in/bis/irc/irc.gov.in.119.2015.pdf (IRC:119-2015 clause 2: rigid median barriers are popularly known as the New Jersey concrete barrier; 5.3.6 rigid concrete barrier preferred for high speed, high volume expressways)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
