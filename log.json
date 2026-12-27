@@ -754,18 +754,19 @@
   "slot": 3,
   "topic": "Why rockets throw away their nose (payload fairing / heat shield): it protects the satellite from aerodynamic pressure and heating during ascent (NASA); ISRO LVM3 5 m fairing separates at ~115 km (LVM3-M6: 174 s, 115.99 km; M4: 195 s, 114.8 km), about 13x Everest, after which it is dead weight",
   "title": "Why Rockets Drop Their Nose Cone 🚀 | रॉकेट अपनी नाक क्यों फेंकता है? #shorts",
-  "status": "POSTED on Instagram + Facebook; YouTube pending (Zapier YouTube upload at 16:00 IST answered 'This action has been throttled without retry'; not retried per runbook)",
+  "status": "POSTED on YouTube (uploaded from pending on 2026-12-27 16:02 IST), Instagram and Facebook",
   "length_s": 37.7,
   "visuals": "4 Commons clips: PSLV-C51 lift-off (ISRO, GODL-India, representative), LVM3-M4 onboard camera (ISRO, GODL-India; cropped to remove burned-in label), Roman Space Telescope encapsulation (NASA KSC, PD, representative), Falcon 9 fairing separation test (SpaceX, CC0, representative; slowed 1.4x, text-free part) + 2 INFO graphics (compare Everest 8.8 vs 115 km; steps)",
   "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 249 credits (~21,756 left); take 37.7 s so lines sped up 4.5% (atempo 1.045)",
-  "youtube": null,
-  "youtube_pending": true,
+  "youtube": "https://www.youtube.com/shorts/vouKMV3gmOU",
+  "youtube_pending": false,
   "youtube_attempts_ist": [
    "2026-12-19 16:00",
-   "2026-12-27 07:47"
+   "2026-12-27 07:47",
+   "2026-12-27 16:02"
   ],
-  "youtube_error": "youtube_upload_video answered 429 Too Many Requests at 2026-12-27 07:47 IST (24-h count before it was 2). Still pending.",
-  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
+  "youtube_error": null,
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA), verified",
   "instagram": "https://www.instagram.com/reel/DhIHp5lzlMf/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_)",
   "ig_media_id": "17960001192292036",
   "facebook": "engfact Page video 30188888867464145",
@@ -1250,5 +1251,37 @@
    "https://www.jstage.jst.go.jp/article/jime/46/3/46_350/_article (Marine Engineering 46(3) 2011: PBCF recovers energy loss at the propeller hub vortex; ~5% fuel at constant speed)"
   ],
   "sheet": "Not updated: Claude Docs answered 'access' (doc not reachable from this scheduled run) at 2026-12-27 07:56 IST; same as 2026-12-26-s3."
+ },
+ {
+  "date": "2026-12-27",
+  "time_ist": "16:03",
+  "run": "2026-12-27-s3",
+  "slot": 3,
+  "topic": "Why concrete highway dividers slope at the bottom (New Jersey barrier): standard 32 in (81 cm) high, ~24 in (60 cm) base, 3 in vertical reveal, lower face at 55 deg, upper face at 84 deg (Invention & Technology 2006; Ferrovial 2019); in shallow-angle hits the tyre rides up the lower face, the car lifts a little and is turned back to the road with minimal damage, a vertical wall means greater damage (I&T, 99PI); shape set in New Jersey in 1959; IRC:119-2015 cl. 2 calls rigid median barriers the New Jersey concrete barrier",
+  "title": "Why Highway Dividers Slope at the Bottom 🛣️ | डिवाइडर नीचे से तिरछा क्यों?! #shorts",
+  "status": "POSTED on YouTube (Eng Fact), Instagram and Facebook",
+  "length_s": 37.7,
+  "visuals": "4 original Eng Fact animations (rear view: tyre rides up the sloped divider, representative; blueprint of the NJ profile 81 cm / 55 / 84 deg; top view: drifting car turned back, representative; vertical wall comparison, representative; script runs/2026-12-27-s3/anim.py) + 2 INFO graphics (counter 81 cm; steps). No usable Commons clip of a Jersey barrier (searches 'jersey barrier', 'concrete barrier crash test', 'crash test' empty/rate-limited).",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 246 credits (~13,780 left); take 37.6 s so lines sped up 4% (atempo 1.04)",
+  "youtube": "https://www.youtube.com/shorts/uKfdhrudfBg",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2026-12-27 16:03"
+  ],
+  "youtube_note": "Budget before the calls: 1 attempt in last 24 h (07:47). Pending 2026-12-19-s3 uploaded first (vouKMV3gmOU), then this Short. Both verified channelId UCK588er8Y9ms6PUUXMvuHcA (Eng Fact). Custom thumbnail refused ('doesn't have permissions to upload and set custom video thumbnails'); cover = first frame.",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA), verified",
+  "instagram": "https://www.instagram.com/reel/DhcuE0UBiME/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "17965601634080205",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1224125360548144",
+  "why_viral": "Daily-life sight on every Indian highway and expressway (concrete median dividers) that people see but cannot explain. Saturation check 2026-12-27 (Zapier YouTube search, region IN, hi, short): 'सड़क डिवाइडर नीचे से तिरछा क्यों होता है' -> only 1 Hindi Short asks it (FACT FACTORY) + 1 English (Drople); 'highway divider tircha kyon new jersey barrier hindi' -> 0. Dropped this run for saturation: helicopter autorotation 'engine band ho jaye to' (20+ Hindi Shorts this month).",
+  "sources": [
+   "https://www.inventionandtech.com/node/86644 (Invention & Technology 2006, 'The Jersey Barrier': standard 32-inch height with 24-inch base in 1959; 3-in reveal, 10-in lower face at 55 deg, upper face at 84 deg; front tire rides up the lower angled face, vehicle back on the roadway with minimal damage; vertical barriers: damage often greater)",
+   "https://www.ferrovial.com/blog/en/?p=31974 (Ferrovial 2019: 81 cm high, 60 cm wide; two slopes at 84 and 55 degrees; raising the vehicle)",
+   "https://en.wikipedia.org/wiki/Jersey_barrier (lead only: 32 in / 81 cm; tires ride up the lower sloped face; developed in the 1950s, current form 1959)",
+   "https://roadstothefuture.com/Jersey_Barrier.html (55 deg lower face, 84 deg upper; wheels ride upward; purpose is to redirect a vehicle)",
+   "https://99percentinvisible.org/article/the-highway-state-how-jersey-barriers-came-to-divide-american-roadways/ (wheels run up the base, limiting structural damage)",
+   "https://law.resource.org/pub/in/bis/irc/irc.gov.in.119.2015.pdf (IRC:119-2015 clause 2: rigid median barriers are popularly known as the New Jersey concrete barrier; 5.3.6 rigid concrete barrier preferred for high speed, high volume expressways)"
+  ],
+  "sheet": "Not updated: Claude Docs answered verdict deny / 'access' for the Sheet from this scheduled run (same as earlier runs). Rows still to add: 2026-12-27-s3 (uKfdhrudfBg) and 2026-12-19-s3 (vouKMV3gmOU); Shaam row should read Live."
  }
 ]
