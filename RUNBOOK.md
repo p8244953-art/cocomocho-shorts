@@ -40,7 +40,21 @@ moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed re
 
 1. **Setup.** `bash setup.sh` (must print SETUP_OK).
 2. **Pick a VIRAL topic.** Read `log.json`. Never repeat a topic or a near-duplicate already logged.
-   Find what is going viral right now before choosing:
+   - **FIRST: follow OUR OWN winners (owner, 28 Dec 2026: "jo video jyada achhi perform kari, aise hi topic pe
+     reel banana").** Before anything else, read our own numbers: Zapier `youtube_make_api_get_request` GET
+     https://youtubeanalytics.googleapis.com/v2/reports with ids=channel==MINE, startDate = 21 days ago,
+     endDate = yesterday, metrics=views,averageViewPercentage, dimensions=video, sort=-views, maxResults=8,
+     and match the video ids to titles in log.json. Take the top 5 (ignore videos under 48 h old and the
+     Chenab documentary). The new topic MUST be in the same family as one of them: same kind of object
+     (ship / train / plane / road / ropeway...) or the same question style, but a NEW thing, never a repeat.
+     Log `"based_on": "<winner title> (<views> views)"`.
+     Winners as of 28 Dec 2026 (views): Trucks on Train Konkan RoRo 2310, Sacrificial Zinc Anode on ship hull
+     1478, Ship Bow Thruster 1375, Banker Engine Kasara Ghat 1360, Airplane De-icing 1257, Static Wicks on wings
+     1244, Railway bridge guard rails 1243, Kashi Ropeway 1216. The pattern that wins: "a strange part you SEE on a
+     train / ship / plane / ropeway - why is it there?", India-first where possible. Examples in that family:
+     ship bulbous bow, train coupler / CBC, aircraft winglets, pantograph, railway expansion joints, ship plimsoll
+     line, ghat section catch sidings. Avoid what flopped: tunnel lights, runway grooves, dam spillway (under 80 views).
+   Then check what is going viral right now (only to pick WITHIN that family):
    - Zapier `youtube_find_video` with order=viewCount, published_after = 30 days ago, region_code IN,
      relevance_language hi, video_duration short, for 3 to 5 niche queries (e.g. "कैसे बना", "engineering",
      "train", "ship", "machine", "bridge", "kyon hota hai"). Note the topics with the most views.
