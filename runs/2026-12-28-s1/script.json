@@ -1,0 +1,177 @@
+{
+ "title": "Why Orange Balls on Power Lines 🔴 | बिजली के तारों पर गेंदें क्यों?! #shorts",
+ "hook_text": "तारों पर गेंदें क्यों?!",
+ "description": "Why big orange balls hang on high-voltage power lines (aerial marker balls / aircraft warning spheres) | बिजली के तारों पर बड़ी नारंगी गेंदें क्यों लगी होती हैं?\n\nये मार्कर बॉल हैं: नीचे उड़ते हवाई जहाज़ और हेलीकॉप्टर के पायलट को पतले तार लगभग दिखते ही नहीं, इसलिए नदी, घाटी और एयरपोर्ट के पास की लाइनों पर ये लगाई जाती हैं।\nबड़ी क्रॉसिंग पर FAA के नियम में कम से कम 91 सेमी (36 इंच) की गेंद, रंग नारंगी, सफ़ेद या पीला। प्लास्टिक/फ़ाइबरग्लास के दो हिस्से तार पर बोल्ट होते हैं, वज़न 4.5 से 11 किलो।",
+ "tags": [
+  "marker balls",
+  "power line balls",
+  "aircraft warning sphere",
+  "aerial marker",
+  "why balls on power lines",
+  "high voltage line",
+  "बिजली के तार",
+  "गेंद",
+  "पायलट",
+  "engineering facts",
+  "hindi facts",
+  "aviation safety"
+ ],
+ "why_viral": "Daily-life sight over rivers, valleys and highways across India that everyone notices but few can explain. Saturation check 2026-12-28 (Zapier YouTube search, region IN, hi, short): 'बिजली के तारों पर लाल गेंद क्यों लगी होती है' -> only 3 Hindi Shorts ask it (Awesome Gyan 2020, Kuldeep Bijli Thekedar Nov 2026, B Visitor 2023). Dropped for saturation this run: train neutral section 'lights go off' (8+ Hindi Shorts, 4 in Dec 2026), runaway truck ramp (6+ Hindi Shorts in the last 2 weeks). Tunnel jet fans had ~2 but India facts were thin.",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Eng Fact animation - high-voltage line across a river valley with orange and white marker balls (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c1.mp4",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "commons": "File:Eng Fact animation - pilot's view: the thin wire is almost invisible, then marker balls show it (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c2.mp4",
+   "representative": true
+  },
+  {
+   "id": "c3",
+   "commons": "File:Eng Fact animation - two halves of a marker ball bolted around the wire (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c3.mp4",
+   "representative": true
+  }
+ ],
+ "photos": [],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "बिजली के तारों पर बड़ी नारंगी गेंदें क्यों लटकी होती हैं?",
+   "cap": "ये पायलटों के लिए हैं!",
+   "shot": "c1",
+   "clip_from": 1.0,
+   "arrows": [
+    [
+     0.5,
+     0.395,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "उड़ते पायलट को पतले तार लगभग दिखते नहीं।",
+   "cap": "आसमान से तार गायब!",
+   "shot": "c2",
+   "clip_from": 0.5
+  },
+  {
+   "id": 3,
+   "spoken": "इसलिए नदी, घाटी और एयरपोर्ट के पास लगती हैं।",
+   "cap": "नदी • घाटी • एयरपोर्ट",
+   "shot": "c1",
+   "clip_from": 4.0
+  },
+  {
+   "id": 4,
+   "spoken": "बड़ी लाइनों पर ये कम से कम इक्यानवे सेंटीमीटर चौड़ी।",
+   "cap": "कम से कम 91 सेमी!",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "क्रिकेट बॉल",
+     7
+    ],
+    "b": [
+     "मार्कर बॉल",
+     91
+    ],
+    "unit": "सेमी"
+   }
+  },
+  {
+   "id": 5,
+   "spoken": "दो हिस्से तार पर कसकर बोल्ट किए जाते हैं।",
+   "cap": "दो हिस्से, नट-बोल्ट से",
+   "shot": "c3",
+   "clip_from": 0.3
+  },
+  {
+   "id": 6,
+   "spoken": "एक गेंद का वज़न ग्यारह किलो तक!",
+   "cap": "वज़न 11 किलो तक",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 11,
+    "unit": "किलो",
+    "label": "एक गेंद का वज़न, अधिकतम",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "ये सजावट नहीं, पायलटों की जान बचाने वाली गेंदें हैं! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "पायलट की जान बचाती हैं!",
+   "shot": "c2",
+   "clip_from": 4.3
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 6.0,
+  "zoom": 1.5,
+  "center": [
+   0.5,
+   0.42
+  ],
+  "top": "बिजली का राज़",
+  "main": [
+   "तारों पर ये",
+   "गेंदें क्यों?!"
+  ],
+  "big": "91 सेमी की गेंद!",
+  "big_xy": [
+   0.5,
+   0.66
+  ],
+  "arrows": [
+   [
+    0.565,
+    0.505,
+    180
+   ]
+  ]
+ },
+ "sources": [
+  "https://www.snopes.com/articles/388945/red-balls-power-lines/ (purpose: make conductor crossings visible to aircraft; FAA AC 70/7460-1L: markers on extensive catenary wires crossing canyons, lakes, rivers not less than 36 in (91 cm); 20 in smaller; aviation orange, white or yellow; about 17 lb each)",
+  "https://www.popsci.com/technology/what-are-those-orange-balls-on-some-power-lines/ (help pilots see power lines; hard to see when flying low; 2-3 ft (0.6-1 m) across; 10-25 lb (4.5-11 kg); plastic or fiberglass; two halves clamp around the wire and bolt together; near rivers, valleys, airports, helicopter routes)",
+  "https://van.physics.illinois.edu/ask/listing/575 (warn airplanes; power lines thin, hard to see even for low-flying aircraft; canyon/ravine crossings)",
+  "https://www.faa.gov/documentLibrary/media/Advisory_Circular/Advisory_Circular_70_7460_1M.pdf (FAA obstruction marking and lighting, spherical markers chapter)",
+  "Cricket ball diameter ~7.1-7.2 cm (MCC Laws of Cricket, Law 4: circumference 22.4-22.9 cm)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
