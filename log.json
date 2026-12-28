@@ -1173,8 +1173,8 @@
   "length_s": 37.5,
   "visuals": "graphics-only (Commons 429): Commons API answered 429 from ~07:44 IST through 07:58 IST and later; 4 original Eng Fact animations (pilot's-eye night approach with running flashers - representative, plan view of the ALS with 15 sequenced flashers and 730 m ruler, same approach in fog - representative, jet landing over the lights - representative; script runs/2026-12-26-s1/anim.py) + 2 INFO graphics (compare Qutub Minar 73 m vs 730 m; steps)",
   "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 273 credits (~14,490 left); take 40.5 s so lines sped up 13% (atempo 1.13)",
-  "youtube": null,
-  "youtube_pending": true,
+  "youtube": "skipped (stale backlog, owner 27 Dec 2026)",
+  "youtube_pending": false,
   "youtube_attempts_ist": [],
   "youtube_error": "Not attempted: the YouTube connector answered 429 Too Many Requests at 2026-12-26 07:40 IST on the pending 2026-12-19-s1 upload (24-h count before it was 2). Upload text ready in script.json (title, description, tags).",
   "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
@@ -1314,5 +1314,34 @@
    "Cricket ball diameter ~7.1-7.2 cm (MCC Laws of Cricket, Law 4: circumference 22.4-22.9 cm)"
   ],
   "sheet": "Not updated: Claude Docs answered verdict deny / 'access' for the Sheet from this scheduled run (same as earlier runs). Rows still to add include 2026-12-28-s1 (IG/FB only; YT pending); Subah row should read Fail (YouTube 429), rows 3-5 not reset."
+ },
+ {
+  "date": "2026-12-28",
+  "time_ist": "15:52",
+  "run": "2026-12-28-s3",
+  "slot": 3,
+  "topic": "Why some helicopters have blades on the roof and under the nose: Wire Strike Protection System (WSPS): thin wires are hard for low-flying pilots to see; upper cutter, lower cutter and windshield deflector; passive, no moving parts, the helicopter's own momentum drives the wire into wedge cutters; design objective 3/8 in (9.5 mm) steel cable over 10,000 lb (~4.5 t) tensile; Bristol Aerospace design qualified 1979, now Magellan Aerospace",
+  "title": "Helicopter Wire Cutter Explained 🚁 | हेलीकॉप्टर के सिर पर चाकू क्यों?! #shorts",
+  "status": "POSTED on YouTube (Eng Fact), Instagram and Facebook",
+  "length_s": 30.8,
+  "visuals": "3 original Eng Fact animations (front view: wire guided into roof cutter and snaps; side view: wires into upper and lower cutters; pilot's view: thin wire nearly invisible; runs/2026-12-28-s3/anim.py) + 2 INFO graphics (counter 4.5 t; steps). Commons API answered 429 to every search this run.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 191 credits (~13,400 left); take 29.9 s",
+  "youtube": "https://www.youtube.com/shorts/fu3Cn_F2BDc",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2026-12-28 15:52"
+  ],
+  "youtube_note": "Budget before the call: 2 attempts in last 24 h (12-27 16:03, 12-28 07:50); last successful upload 12-27 16:03 (>3 h). Upload OK. Custom thumbnail failed: 'authenticated user doesn't have permissions to upload and set custom video thumbnails' (channel not phone-verified); cover is the video's first frame.",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) verified via videos.list snippet",
+  "instagram": "https://www.instagram.com/reel/DhfR0C_IpXc/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18120931589595546",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1604885728247061",
+  "why_viral": "Striking, little-known detail (blades on the roof and chin of many helicopters) tied to a sight everyone knows: low wires. Saturation check 2026-12-28 15:50 IST (Zapier YouTube search, region IN, hi, short): 'हेलीकॉप्टर के आगे ये ब्लेड क्यों होते हैं wire cutter' -> 0 Hindi Shorts on the topic (results were RC toys etc.). Dropped this run for saturation: disc insulators on poles (8+), W/L whistle board (20+), train OHE zigzag (20+, mostly Dec 2026), loco VCD 'driver so jaye' (15+), Marine Drive tetrapods (20+), tower crane climbing (20+), loco sanders (15+), catch siding (8+), Kalpakkam PFBR breeder (in the news, but 20+ Hindi Shorts incl. 3 in the last 2 days).",
+  "sources": [
+   "https://magellan.aero/product/wire-strike-protection-system-wsps/ (Magellan Aerospace makes WSPS; basic system = upper cutter, lower cutter, windshield deflector; guides wires into high tensile steel cutting blades)",
+   "https://verticalmag.com/features/pilots-who-ask-why-hidden-wire-threat/ (June 2026: wires remain extremely difficult to see; many pilots never saw the wire before impact; cutters = upper cutter, lower cutter, windshield deflector; system guides the wire to a cutter where it is severed)",
+   "https://apps.dtic.mil/sti/pdfs/ADA123188.pdf (US Army TR-82-D-36, 1982: WSPS is passive, no moving parts; helicopter momentum deflects the wire into wedge-shaped cutters; design objective a 3/8-in seven-strand steel cable with tensile strength over 10,000 lb (about 4.5 t); Bristol Aerospace design qualified May 1979)",
+   "https://en.wikipedia.org/wiki/Wire_strike_protection_system (lead only: roof cutter, lower cutter, windshield deflector; designed to cut 3/8-inch (9.5 mm) steel cable with 12,000 lb breaking strength)"
+  ]
  }
 ]
