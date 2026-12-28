@@ -1,0 +1,172 @@
+{
+ "title": "Helicopter Wire Cutter Explained 🚁 | हेलीकॉप्टर के सिर पर चाकू क्यों?! #shorts",
+ "hook_text": "हेलीकॉप्टर पर चाकू क्यों?!",
+ "description": "Why some helicopters have blades on the roof and under the nose: the Wire Strike Protection System (WSPS) | हेलीकॉप्टर के ऊपर और नीचे लगे कटर (वायर स्ट्राइक प्रोटेक्शन सिस्टम) क्यों होते हैं?\n\nनीचे उड़ते हेलीकॉप्टर के लिए बिजली के पतले तार सबसे छिपा ख़तरा हैं, पायलट को अक्सर दिखते ही नहीं।\nइसलिए कई हेलीकॉप्टर पर ऊपर कटर, नीचे कटर और शीशे पर गाइड लगी होती है। तार टकराते ही गाइड उसे कटर के जबड़े में ले जाती है।\nकोई मोटर नहीं: हेलीकॉप्टर की अपनी रफ़्तार ही ~9.5 मिमी (3/8 इंच) की, साढ़े चार टन से ज़्यादा ताकत वाली स्टील केबल तक काट देती है।",
+ "tags": [
+  "wire strike protection system",
+  "helicopter wire cutter",
+  "WSPS",
+  "helicopter facts",
+  "helicopter engineering",
+  "aviation facts",
+  "हेलीकॉप्टर",
+  "हेलीकॉप्टर कटर",
+  "बिजली के तार",
+  "engineering facts",
+  "hindi facts",
+  "aviation hindi"
+ ],
+ "why_viral": "Striking, little-known detail (blades on the roof and chin of many helicopters) tied to a sight everyone knows: low wires. Saturation check 2026-12-28 15:50 IST (Zapier YouTube search, region IN, hi, short): 'हेलीकॉप्टर के आगे ये ब्लेड क्यों होते हैं wire cutter' -> 0 Hindi Shorts on the topic (results were RC toys etc.). Dropped this run for saturation: disc insulators on poles (8+), W/L whistle board (20+), train OHE zigzag (20+, mostly Dec 2026), loco VCD 'driver so jaye' (15+), Marine Drive tetrapods (20+), tower crane climbing (20+), loco sanders (15+), catch siding (8+), Kalpakkam PFBR breeder (in the news, but 20+ Hindi Shorts incl. 3 in the last 2 days).",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Eng Fact animation - front view: a helicopter's windshield guide leads a wire into the roof cutter and it snaps (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c1.mp4",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "commons": "File:Eng Fact animation - side view: wires slide into the upper and lower cutters and break (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c2.mp4",
+   "representative": true
+  },
+  {
+   "id": "c3",
+   "commons": "File:Eng Fact animation - pilot's view low over fields: the thin power line is nearly invisible (illustration)",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c3.mp4",
+   "representative": true
+  }
+ ],
+ "photos": [],
+ "thumb": {
+  "shot": "c1",
+  "t": 1.7,
+  "zoom": 1.1,
+  "center": [
+   0.5,
+   0.3
+  ],
+  "top": "उड़ान का राज़",
+  "main": [
+   "हेलीकॉप्टर के सिर",
+   "पर चाकू क्यों?!"
+  ],
+  "big": "4.5 टन की केबल कटे!",
+  "big_xy": [
+   0.5,
+   0.72
+  ],
+  "arrows": [
+   [
+    0.54,
+    0.55,
+    180
+   ]
+  ]
+ },
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "कुछ हेलीकॉप्टर के सिर पर ये चाकू क्यों होता है?",
+   "cap": "ये स्टील की केबल काट देता है!",
+   "shot": "c1",
+   "clip_from": 0.6,
+   "arrows": [
+    [
+     0.57,
+     0.36,
+     180
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "नीचे उड़ते पायलट को पतले तार अक्सर दिखते ही नहीं।",
+   "cap": "पतले तार दिखते नहीं!",
+   "shot": "c3",
+   "clip_from": 1.5
+  },
+  {
+   "id": 3,
+   "spoken": "ये कटर साढ़े चार टन वाली स्टील केबल भी काटता है।",
+   "cap": "4.5 टन वाली केबल भी कटे!",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 4.5,
+    "unit": "टन",
+    "label": "स्टील केबल की ताकत",
+    "decimals": 1
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "नाम है वायर स्ट्राइक प्रोटेक्शन, ऊपर और नीचे दो कटर।",
+   "cap": "ऊपर + नीचे, दो कटर",
+   "shot": "c2",
+   "clip_from": 0.2
+  },
+  {
+   "id": 5,
+   "spoken": "तार टकराते ही शीशे की गाइड उसे कटर तक फिसलाती है।",
+   "cap": "गाइड से कटर के जबड़े तक",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "तार टकराया",
+     "गाइड पर फिसला",
+     "कटर में कटा"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "न मोटर, न बटन, हेलीकॉप्टर की रफ़्तार ही तार तोड़ देती है।",
+   "cap": "कोई मोटर नहीं!",
+   "shot": "c2",
+   "clip_from": 4.6
+  },
+  {
+   "id": 7,
+   "spoken": "ये चाकू है, तारों से बचाने वाला कवच! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "तारों से बचाने वाला कवच!",
+   "shot": "c1",
+   "clip_from": 0.3
+  }
+ ],
+ "sources": [
+  "https://magellan.aero/product/wire-strike-protection-system-wsps/ (Magellan Aerospace makes WSPS; basic system = upper cutter, lower cutter, windshield deflector; guides wires into high tensile steel cutting blades)",
+  "https://verticalmag.com/features/pilots-who-ask-why-hidden-wire-threat/ (June 2026: wires remain extremely difficult to see; many pilots never saw the wire before impact; cutters = upper cutter, lower cutter, windshield deflector; system guides the wire to a cutter where it is severed)",
+  "https://apps.dtic.mil/sti/pdfs/ADA123188.pdf (US Army TR-82-D-36, 1982: WSPS is passive, no moving parts; helicopter momentum deflects the wire into wedge-shaped cutters; design objective a 3/8-in seven-strand steel cable with tensile strength over 10,000 lb (about 4.5 t); Bristol Aerospace design qualified May 1979)",
+  "https://en.wikipedia.org/wiki/Wire_strike_protection_system (lead only: roof cutter, lower cutter, windshield deflector; designed to cut 3/8-inch (9.5 mm) steel cable with 12,000 lb breaking strength)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
