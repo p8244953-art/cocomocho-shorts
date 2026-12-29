@@ -22,7 +22,7 @@ moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed re
   which is what the Shorts feed rewards. Cut every line that does not move the story.
 - NO separate end card. The last line is the payoff on a clip, said in a way that leads back into the first line
   (a loop: e.g. the first line asks "...कैसे?", the last line gives the answer) so viewers rewatch, and then closes
-  with "ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!".
+  with "रोज़ ऐसे दो अजीब राज़ खोलते हैं, अगला मिस न हो, अभी फ़ॉलो करो!".
   The engine shows a small "ENG FACT • सब्सक्राइब" sticker over the last line by itself. Do not add an END shot.
 
 ## Hook rules for virality
@@ -31,8 +31,8 @@ moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed re
   striking photo and an arrow already on screen.
 - Hook text 3 to 6 words, ends with ?!
 - A big number appears within the first 10 seconds.
-- No intro, no "नमस्ते दोस्तों". The owner wants EVERY video to end with this spoken line, as the last words of
-  the last line, after the payoff: "ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!" (same audio goes to YouTube, Instagram and
+- No intro, no "नमस्ते दोस्तों". The owner wants EVERY video to end with this spoken line (changed 29 Dec 2026 to a stronger, honest follow line: we really post 2 a day), as the last words of
+  the last line, after the payoff: "रोज़ ऐसे दो अजीब राज़ खोलते हैं, अगला मिस न हो, अभी फ़ॉलो करो!" (same audio goes to YouTube, Instagram and
   Facebook, so it says फ़ॉलो on all three). Keep the whole video within 24 to 30 seconds including it.
 - The caption under line 1 must NOT repeat the hook text on top: put the most surprising fact or number there.
 
@@ -109,7 +109,7 @@ moved to Eng Fact because cocomocho's old foreign audience killed Shorts-feed re
    - A clip or photo of a similar machine/place is fine with `"representative": true` (shows "प्रतीकात्मक तस्वीर").
 5. **Write** `runs/<YYYY-MM-DD>-s<slot>/script.json` (slot 1 to 4 from your task; if that folder already exists, add `-b`, never overwrite an existing run) (schema at the top of `engine/short.py`).
    Line 1 = the hook question spoken. No END shot: the last line is a normal clip shot whose `spoken` ends with the
-   payoff and then "ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!" (see Channel style).
+   payoff and then "रोज़ ऐसे दो अजीब राज़ खोलते हैं, अगला मिस न हो, अभी फ़ॉलो करो!" (see Channel style).
    **Thumbnail / cover (`thumb` in script.json).** The owner wants strong thumbnails. The engine makes `thumb.jpg`
    AND uses it as the first 0.3 s of the video, so Instagram, Facebook and the Shorts feed pick it as the cover.
    `"thumb": {"shot": "<clip or photo id>", "t": <sec in that clip>, "zoom": 1.0-1.6, "center": [x, y],
