@@ -1357,12 +1357,13 @@
   "length_s": 30.6,
   "visuals": "2 original Eng Fact animations (rat climbs mooring rope, stopped by the guard, falls into the water; two halves of a guard bolted around a rope; runs/2026-12-29-s1/anim.py) + 2 public-domain US Navy/DoD photos of real rat guards + 2 INFO graphics (steps; counter 91 cm). Commons video search returned nothing / 429 rate limits.",
   "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 195 credits (~13,200 left); take 29.2 s",
-  "youtube": null,
-  "youtube_pending": true,
+  "youtube": "https://www.youtube.com/shorts/esFgUbTvI1w",
+  "youtube_pending": false,
   "youtube_attempts_ist": [
-   "2026-12-29 07:49"
+   "2026-12-29 07:49",
+   "2026-12-29 19:05"
   ],
-  "youtube_note": "Budget before the call: 2 attempts in last 24 h (12-28 07:50, 15:52); last successful upload 12-28 15:52 (>3 h). youtube_upload_video answered 'throttled without retry'; not retried per runbook. Stale backlog 2026-12-27-s1 marked skipped (>48 h).",
+  "youtube_note": "uploaded manually on owner request 19:05 IST (Eng Fact verified)",
   "channel": "n/a (not uploaded)",
   "instagram": "https://www.instagram.com/reel/Dhg_QzzuGE8/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
   "ig_media_id": "18106098305423491",
