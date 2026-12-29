@@ -1232,8 +1232,8 @@
   "length_s": 33.9,
   "visuals": "graphics-only (Commons 429): Commons API answered 429 'rate limited' on every search 07:40-07:43 IST; 4 original Eng Fact animations (front view bronze propeller with boss cap fins - representative, side view hub vortex without fins, side view fins breaking the vortex with thrust arrows, container ship at sea - representative; script runs/2026-12-27-s1/anim.py) + 2 INFO graphics (steps; counter 5%)",
   "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 211 credits (~14,026 left), 32.8 s take",
-  "youtube": null,
-  "youtube_pending": true,
+  "youtube": "skipped (stale backlog, owner 27 Dec 2026)",
+  "youtube_pending": false,
   "youtube_attempts_ist": [],
   "youtube_error": "Not attempted: the YouTube connector answered 429 Too Many Requests at 2026-12-27 07:47 IST on the pending 2026-12-19-s3 upload (24-h count before it was 2). Upload text ready in script.json (title, description, tags).",
   "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) - not uploaded yet",
@@ -1345,5 +1345,37 @@
   ],
   "sheet": "Not updated: Claude Docs answered verdict deny / 'access' for the Sheet from this scheduled run (same as earlier runs). Row to add: 2026-12-28-s3 Dopahar/Shaam (fu3Cn_F2BDc, IG DhfR0C_IpXc, FB 1604885728247061); its 'Aaj ke Shorts' row should read Live.",
   "youtube_thumbnail": "failed: no permission to set custom thumbnails (channel phone verification needed)"
+ },
+ {
+  "date": "2026-12-29",
+  "time_ist": "07:49",
+  "run": "2026-12-29-s1",
+  "slot": 1,
+  "topic": "Why ships put round metal discs on mooring ropes (rat guards): port rats climb mooring lines into ships and travel to other countries (plague historically spread with ship rats); smooth sloped disc/cone rats cannot grip; Portland City Code 19.16.320: at least 18 in of metal from centre to rim (~91 cm across); ASTM F1099M Type III guard = two half discs + sleeves bolted around the line",
+  "title": "Rat Guard on Ship Ropes Explained 🚢 | जहाज़ की रस्सी पर थाली क्यों?! #shorts",
+  "status": "Instagram and Facebook posted; YouTube upload throttled ('This action has been throttled without retry') - pending",
+  "length_s": 30.6,
+  "visuals": "2 original Eng Fact animations (rat climbs mooring rope, stopped by the guard, falls into the water; two halves of a guard bolted around a rope; runs/2026-12-29-s1/anim.py) + 2 public-domain US Navy/DoD photos of real rat guards + 2 INFO graphics (steps; counter 91 cm). Commons video search returned nothing / 429 rate limits.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 195 credits (~13,200 left); take 29.2 s",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [
+   "2026-12-29 07:49"
+  ],
+  "youtube_note": "Budget before the call: 2 attempts in last 24 h (12-28 07:50, 15:52); last successful upload 12-28 15:52 (>3 h). youtube_upload_video answered 'throttled without retry'; not retried per runbook. Stale backlog 2026-12-27-s1 marked skipped (>48 h).",
+  "channel": "n/a (not uploaded)",
+  "instagram": "https://www.instagram.com/reel/Dhg_QzzuGE8/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18106098305423491",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1942953897076814",
+  "based_on": "Sacrificial Zinc Anode on ship hull (1478 views) / Ship Bow Thruster (1375 views)",
+  "why_viral": "Same family as our ship winners (Sacrificial zinc anode 1478 views, Bow thruster 1375): a strange part you SEE on a ship, why is it there? Saturation check 2026-12-29 07:45 IST (Zapier YouTube search, region IN, hi, short): 'जहाज की रस्सी पर गोल प्लेट क्यों rat guard ship' -> 0 Hindi Shorts on rat guards (results were unrelated rope/ship videos). Dropped for saturation: aircraft winglets (20+ Hindi Shorts, 8 in Dec 2026).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rat_guard (lead: device to stop rats boarding ships via mooring ropes; conical or disc-shaped smooth sloped surface rats cannot grip; steel, aluminium or plastic; cites Skotnes-Brown 2023, 'Scurrying seafarers: shipboard rats, plague, and the land/sea border', Journal of Global History)",
+   "https://www.portland.gov/code/19/16/320 (Portland City Code 19.16.320: every hawser or rope of an ocean-going vessel made fast to a dock must have at least one metal disc or rat guard; not less than 18 inches of metal from the centre to the rim, i.e. at least ~91 cm across)",
+   "https://cdn.standards.iteh.ai/samples/13503/e3cc8a141ffd44a899f502daf72d534f/ASTM-F1099M-98.pdf (ASTM F1099M Rat Guards, Ship's: Type III conical guard of two half discs and two half sleeves closed around the mooring line with a hinge bolt; galvanized steel or aluminium)",
+   "https://blog.ansi.org/ansi/rats-global-species-ships/ (rat guards prevent rats boarding ships by way of mooring lines; rats have travelled as stowaways on ships for thousands of years)",
+   "https://gov.gs/wp-content/uploads/2026/06/02_SOP_vessles.pdf (South Georgia SOP: rat guards must be deployed at all times when vessels are alongside; rodent introduction would severely harm biodiversity)",
+   "https://www.eurosul.com/wp-content/themes/eurosul20/pdf/download/EUROSUL-en-rat-guard-for-mooring-rope-diameter-40-to-44mm-galvanized-iron.pdf (commercial rat guard: 600 mm diameter, galvanized iron)"
+  ]
  }
 ]
