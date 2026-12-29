@@ -1,0 +1,184 @@
+{
+ "title": "Rat Guard on Ship Ropes Explained 🚢 | जहाज़ की रस्सी पर थाली क्यों?! #shorts",
+ "hook_text": "रस्सी पर थाली क्यों?!",
+ "description": "Why ships put round metal discs (rat guards) on their mooring ropes | जहाज़ की रस्सियों पर लगी गोल प्लेट (रैट गार्ड) क्यों होती है?\n\nबंदरगाह के चूहे मोटी रस्सियों पर चढ़कर जहाज़ में घुस जाते हैं और दूसरे देशों तक पहुँच जाते हैं। इतिहास में जहाज़ के चूहों के साथ प्लेग जैसी बीमारियाँ फैली हैं।\nइसलिए रस्सी पर ढलान वाली चिकनी धातु की प्लेट लगाई जाती है, जिस पर चूहे के पंजे पकड़ नहीं पाते। अमेरिका के पोर्टलैंड बंदरगाह के नियम में यह कम से कम 18 इंच (केंद्र से किनारे तक), यानी लगभग 91 सेमी चौड़ी।",
+ "tags": [
+  "rat guard",
+  "ship rat guard",
+  "mooring line",
+  "ship facts",
+  "port facts",
+  "marine engineering",
+  "जहाज़",
+  "जहाज़ की रस्सी",
+  "चूहे",
+  "engineering facts",
+  "hindi facts",
+  "ship hindi"
+ ],
+ "why_viral": "Same family as our ship winners (Sacrificial zinc anode 1478 views, Bow thruster 1375): a strange part you SEE on a ship, why is it there? Saturation check 2026-12-29 07:45 IST (Zapier YouTube search, region IN, hi, short): 'जहाज की रस्सी पर गोल प्लेट क्यों rat guard ship' -> 0 Hindi Shorts on rat guards (results were unrelated rope/ship videos). Dropped for saturation: aircraft winglets (20+ Hindi Shorts, 8 in Dec 2026).",
+ "based_on": "Sacrificial Zinc Anode on ship hull (1478 views) / Ship Bow Thruster (1375 views)",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Eng Fact animation - a rat climbs a ship's mooring rope, hits the rat guard and falls into the water (illustration)",
+   "start": 0,
+   "dur": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c1.mp4",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "commons": "File:Eng Fact animation - two halves of a rat guard close around a rope and are bolted (illustration)",
+   "start": 0,
+   "dur": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c2.mp4",
+   "representative": true
+  }
+ ],
+ "photos": [
+  {
+   "id": "p1",
+   "commons": "File:US Navy 040423-N-3228G-009 Seaman Jesse L. Miller, left, and Seaman Stephen Hopwood install a rat guard on a bow mooring line.jpg",
+   "focus": [
+    0.4,
+    0.7
+   ],
+   "file": "photos/p1.jpg",
+   "license": "Public domain",
+   "credit": "U.S. Navy photo by Photographer's Mate 1st Class William R. Goodwin.",
+   "source": "https://commons.wikimedia.org/wiki/File:US_Navy_040423-N-3228G-009_Seaman_Jesse_L._Miller,_left,_and_Seaman_Stephen_Hopwood_install_a_rat_guard_on_a_bow_mooring_line.jpg"
+  },
+  {
+   "id": "p2",
+   "commons": "File:A view of a rat guard mounted on the mooring line of a United States warship - DPLA - 78671947df07a4b6bec1d5ade80dac29.jpeg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "photos/p2.jpg",
+   "license": "Public domain",
+   "credit": "Department of Defense. American Forces Information Service. Defense Visual Infor",
+   "source": "https://commons.wikimedia.org/wiki/File:A_view_of_a_rat_guard_mounted_on_the_mooring_line_of_a_United_States_warship_-_DPLA_-_78671947df07a4b6bec1d5ade80dac29.jpeg"
+  }
+ ],
+ "thumb": {
+  "shot": "c1",
+  "t": 3.2,
+  "zoom": 1.3,
+  "center": [
+   0.47,
+   0.4
+  ],
+  "top": "जहाज़ का राज़",
+  "main": [
+   "जहाज़ की रस्सी पर",
+   "ये थाली क्यों?!"
+  ],
+  "big": "91 सेमी चौड़ी!",
+  "big_xy": [
+   0.5,
+   0.74
+  ],
+  "arrows": [
+   [
+    0.62,
+    0.57,
+    180
+   ]
+  ]
+ },
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "जहाज़ की रस्सियों पर ये गोल थाली क्यों लगाते हैं?",
+   "cap": "ये एक जानवर को रोकती है!",
+   "shot": "c1",
+   "clip_from": 0.3,
+   "arrows": [
+    [
+     0.5,
+     0.45,
+     180
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "इसे रैट गार्ड कहते हैं, यानी चूहों का पहरेदार।",
+   "cap": "नाम: रैट गार्ड",
+   "shot": "p1"
+  },
+  {
+   "id": 3,
+   "spoken": "बंदरगाह के चूहे रस्सी पर चढ़कर जहाज़ में घुस जाते हैं।",
+   "cap": "चूहे रस्सी से चढ़ते हैं!",
+   "shot": "c1",
+   "clip_from": 0.0
+  },
+  {
+   "id": 4,
+   "spoken": "फिर दूसरे देशों तक पहुँचते हैं, प्लेग भी ऐसे फैला था।",
+   "cap": "देश से देश तक बीमारी",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "रस्सी पर चूहा",
+     "जहाज़ के अंदर",
+     "नया बंदरगाह",
+     "बीमारी फैली"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "spoken": "चिकनी ढलान पर चूहे के पंजे टिकते ही नहीं।",
+   "cap": "चिकनी ढलान, नो ग्रिप!",
+   "shot": "p2"
+  },
+  {
+   "id": 6,
+   "spoken": "पोर्टलैंड के नियम में ये कम से कम इक्यानवे सेंटीमीटर चौड़ी।",
+   "cap": "पोर्टलैंड का नियम",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 91,
+    "unit": "सेमी",
+    "label": "कम से कम चौड़ाई",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "तो ये थाली नहीं, चूहों का नो एंट्री बोर्ड है! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "चूहों की नो एंट्री!",
+   "shot": "c2",
+   "clip_from": 0.0
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rat_guard (lead: device to stop rats boarding ships via mooring ropes; conical or disc-shaped smooth sloped surface rats cannot grip; steel, aluminium or plastic; cites Skotnes-Brown 2023, 'Scurrying seafarers: shipboard rats, plague, and the land/sea border', Journal of Global History)",
+  "https://www.portland.gov/code/19/16/320 (Portland City Code 19.16.320: every hawser or rope of an ocean-going vessel made fast to a dock must have at least one metal disc or rat guard; not less than 18 inches of metal from the centre to the rim, i.e. at least ~91 cm across)",
+  "https://cdn.standards.iteh.ai/samples/13503/e3cc8a141ffd44a899f502daf72d534f/ASTM-F1099M-98.pdf (ASTM F1099M Rat Guards, Ship's: Type III conical guard of two half discs and two half sleeves closed around the mooring line with a hinge bolt; galvanized steel or aluminium)",
+  "https://blog.ansi.org/ansi/rats-global-species-ships/ (rat guards prevent rats boarding ships by way of mooring lines; rats have travelled as stowaways on ships for thousands of years)",
+  "https://gov.gs/wp-content/uploads/2026/06/02_SOP_vessles.pdf (South Georgia SOP: rat guards must be deployed at all times when vessels are alongside; rodent introduction would severely harm biodiversity)",
+  "https://www.eurosul.com/wp-content/themes/eurosul20/pdf/download/EUROSUL-en-rat-guard-for-mooring-rope-diameter-40-to-44mm-galvanized-iron.pdf (commercial rat guard: 600 mm diameter, galvanized iron)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
