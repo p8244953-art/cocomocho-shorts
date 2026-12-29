@@ -1,0 +1,181 @@
+{
+ "title": "Ship Draft Marks Explained 🚢 | जहाज़ पर ये नंबर क्यों?! #shorts",
+ "hook_text": "जहाज़ पर ये नंबर क्यों?!",
+ "description": "Why ships have numbers painted on the bow and stern (draft marks / draught marks) | जहाज़ के आगे-पीछे लिखे नंबर (ड्राफ्ट मार्क) क्या बताते हैं?\n\nये नंबर बताते हैं कि जहाज़ पानी में कितना डूबा है। मीट्रिक मार्क में हर नंबर 10 सेमी ऊँचा होता है और नंबरों के बीच 10 सेमी गैप; पानी जिस नंबर के नीचे वाले किनारे को छूता है, वही ड्राफ्ट है।\nजहाज़ के दोनों तरफ़ आगे, बीच और पीछे, छह जगह पढ़कर, लोडिंग से पहले और बाद का फ़र्क निकालते हैं: इसे ड्राफ्ट सर्वे कहते हैं, जिससे माल का वज़न पता चलता है।",
+ "tags": [
+  "draft marks",
+  "draught marks",
+  "ship draft",
+  "draft survey",
+  "ship facts",
+  "marine engineering",
+  "merchant navy",
+  "जहाज़",
+  "जहाज़ के नंबर",
+  "engineering facts",
+  "hindi facts",
+  "ship hindi"
+ ],
+ "why_viral": "Same family as our ship winners (Sacrificial zinc anode 1478 views, Bow thruster 1375): a strange thing you SEE on every ship (the ladder of numbers on the bow), why is it there? Saturation check 2026-12-29 15:45 IST (Zapier YouTube search, region IN, hi, short): 'जहाज पर नंबर क्यों लिखे होते हैं draft marks ship' -> 0 Hindi Shorts on draft marks (results unrelated). Dropped for saturation: car-carrier trains (~7-8 Hindi Shorts, close), double-stack container trains DFC (20+), aircraft ram air turbine (8+, incl. FACT RADAR). Vortex generators had only 3 but are harder to show without footage (Commons 429).",
+ "based_on": "Sacrificial Zinc Anode on ship hull (1478 views) / Ship Bow Thruster (1375 views)",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Eng Fact animation - ship bow with metric draft marks, waves at the waterline (illustration)",
+   "start": 0,
+   "dur": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c1.mp4",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "commons": "File:Eng Fact animation - bulk carrier loading, ship settles and water climbs the draft marks (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c2.mp4",
+   "representative": true
+  },
+  {
+   "id": "c3",
+   "commons": "File:Eng Fact animation - six draft readings, forward, midships and aft on both sides (illustration)",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c3.mp4",
+   "representative": true
+  }
+ ],
+ "photos": [],
+ "thumb": {
+  "shot": "c1",
+  "t": 2.0,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.42
+  ],
+  "top": "ड्राफ्ट मार्क",
+  "main": [
+   "जहाज़ पर ये",
+   "नंबर क्यों?!"
+  ],
+  "big": "10 सेमी के नंबर!",
+  "big_xy": [
+   0.5,
+   0.7
+  ],
+  "arrows": [
+   [
+    0.62,
+    0.55,
+    180
+   ]
+  ]
+ },
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "जहाज़ के आगे ये सीढ़ी जैसे नंबर क्यों होते हैं?",
+   "cap": "ये जहाज़ का तराज़ू है!",
+   "shot": "c1",
+   "clip_from": 0.3,
+   "arrows": [
+    [
+     0.62,
+     0.4,
+     180
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "इन्हें ड्राफ्ट मार्क कहते हैं, यानी जहाज़ कितना डूबा है।",
+   "cap": "नाम: ड्राफ्ट मार्क",
+   "shot": "c3",
+   "clip_from": 0.0
+  },
+  {
+   "id": 3,
+   "spoken": "हर नंबर दस सेंटीमीटर ऊँचा, और बीच में दस सेंटीमीटर गैप।",
+   "cap": "10 सेमी नंबर, 10 सेमी गैप",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 10,
+    "unit": "सेमी",
+    "label": "हर नंबर की ऊँचाई",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "पानी जिस नंबर के नीचे वाले किनारे को छुए, वही गहराई।",
+   "cap": "नीचे का किनारा = गहराई",
+   "shot": "c1",
+   "clip_from": 5.4,
+   "arrows": [
+    [
+     0.62,
+     0.56,
+     180
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "spoken": "आगे, बीच, पीछे, दोनों तरफ़, छह जगह पढ़ते हैं।",
+   "cap": "6 जगह पढ़ाई",
+   "shot": "c3",
+   "clip_from": 0.4
+  },
+  {
+   "id": 6,
+   "spoken": "लोडिंग से पहले और बाद का फ़र्क, माल का वज़न बताता है।",
+   "cap": "इसे कहते हैं ड्राफ्ट सर्वे",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "लोडिंग से पहले पढ़ो",
+     "माल लादो",
+     "फिर से पढ़ो",
+     "फ़र्क = माल का वज़न"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "यानी ये नंबर जहाज़ का तराज़ू हैं! ऐसी ही वीडियो के लिए हमें फ़ॉलो करो!",
+   "cap": "नंबर = जहाज़ का तराज़ू!",
+   "shot": "c2",
+   "clip_from": 0.6
+  }
+ ],
+ "sources": [
+  "https://www.ukpandi.com/fileadmin/uploads/ukpandi/Documents/uk-p-i-club/carefully-to-carry/2023/UKPI_Carefully_to_Carry_2023_16.pdf (UK P&I Club, Carefully to Carry 2023 ch.16: 'Metric marks are 10 cm high and are placed 10 cm apart'; imperial 6 in high, 6 in apart; drafts read on both sides forward, amidships and aft; the difference between the two weights (before/after) is the weight of the cargo; well-conducted survey can reach ±0.5%)",
+  "https://www.amspecgroup.com/wp-content/uploads/2014/06/amspectechtalk-draft_surveys.pdf (AmSpec Technical Note 029: metric marks numbered every 20 cm, each 10 cm high, space between also 10 cm; most ships have 6 draft marks, 3 down each side forward, mid, aft; cargo weight = difference between opening and closing survey with corrections for bunkers and ballast)",
+  "https://www.law.cornell.edu/cfr/text/46/97.40-10 (46 CFR 97.40-10(a): the bottom of each mark must indicate the draft; marks on the stem and sternpost)",
+  "https://www.wartsila.com/encyclopedia/term/draught-marks (Wartsila Encyclopedia: number markers on each side at bow, stern and amidships; distance from the lower edge of the number to the bottom of the keel)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
