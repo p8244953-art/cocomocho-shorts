@@ -1443,5 +1443,37 @@
    "https://theautopian.com/these-roller-road-barriers-are-designed-to-deflect-your-car-without-destroying-it (The Autopian, 2025: barrels deform and spin about the vertical axis, turning impact energy into rotational energy)"
   ],
   "sheet": "not updated: Claude Docs connector denied access to the Sheet from this scheduled run (same as earlier runs)"
+ },
+ {
+  "date": "2026-12-30",
+  "time_ist": "15:53",
+  "run": "2026-12-30-s3",
+  "slot": 3,
+  "topic": "Why tugboats/ships hang old tyres on their sides (fenders): a tug pushes and turns big ships; steel on steel would damage both hulls; tyres squash, absorb and spread the impact (SlashGear, Wikipedia Tugboat); often heavy-equipment or aircraft tyres (Wikipedia, SlashGear); ports use air-filled pneumatic rubber fenders up to 4.5 m x 12 m (Yokohama catalogue), about a 12 m bus",
+  "title": "Why Tugboats Have Tyres 🚢 | जहाज़ों पर टायर क्यों लटकाते हैं?! #shorts",
+  "status": "POSTED on YouTube (Eng Fact), Instagram and Facebook",
+  "length_s": 29.9,
+  "visuals": "graphics-only: 3 original Eng Fact animations (side view: tug with tyres pushes a ship hull; top view: two tugs turn a container ship; steel-on-steel dent vs tyres squash; runs/2026-12-30-s3/anim.py) + 2 INFO graphics (steps; compare bus 12 m vs fender 12 m). Commons API answered 429 'too busy'/robot policy from ~15:45 to 15:52+ IST (clip downloads refused), so no Commons footage.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 187 credits (~117,500 left); take 29.8 s, sped up 5% (atempo 1.05) to 29.9 s video",
+  "youtube": "https://www.youtube.com/shorts/I6jWOooUkxo",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2026-12-30 15:53"
+  ],
+  "youtube_note": "Budget before the call: 3 attempts in last 24 h (12-29 15:53, 19:05, 12-30 07:54); last successful upload 07:54 (>3 h). Upload OK, public. Custom thumbnail set OK via youtube_update_video_thumbnail.",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) verified via videos.list snippet",
+  "instagram": "https://www.instagram.com/reel/Dhkbn1kzoWX/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18111401156355706",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1648895103204319",
+  "based_on": "Sacrificial Zinc Anode on ship hull (1478 views)",
+  "why_viral": "Same family as our ship winners 'Sacrificial Zinc Anode on ship hull' (1478 views) and 'Ship Bow Thruster' (1375): a strange thing you SEE on a ship, why is it there? Saturation check 2026-12-30 15:40 IST (Zapier YouTube search, region IN, hi, short): 'जहाज़ पर टायर क्यों लटकाते हैं' -> 0 Hindi Shorts on ship/boat tyres (results were about plane tyres, camel carts); 'boat tyre kyu lagate hai tugboat tyres' -> 0 relevant. Dropped: rear pantograph question (a direct Hindi Short exists + facts only on forums).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tugboat (fenders: high-abrasion rubber; cut vehicle tyres strung together; on the sides large heavy-equipment tyres hung from the gunwale)",
+   "https://www.slashgear.com/1832362/tugboats-tires-on-side-use-explained-what-for (tyres absorb and distribute impact energy, prevent damage to both the tug and the vessel; aircraft tyres are the tyre of choice for many operators)",
+   "https://professionalmariner.com/article/often-overlooked-tugboat-fenders-are-more-than-just-a-bumper/ (tractor tyres on tugs provide cushion and grip)",
+   "https://www.y-yokohama.com/global/product/mb/fenders/floating/ (Yokohama pneumatic fenders up to 4500 x 12000 mm; protect ships and mooring facilities)",
+   "https://www.european-rubber-journal.com/article/2066191/yokohama-develops-world-largest-floating-fender (Yokohama world's largest floating fender, 6 m diameter, 2018)"
+  ],
+  "sheet": "not updated: Claude Docs connector denied access to the Sheet from this scheduled run (same as earlier runs)"
  }
 ]
