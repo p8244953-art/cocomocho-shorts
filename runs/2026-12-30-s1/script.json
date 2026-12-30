@@ -1,0 +1,184 @@
+{
+ "title": "Rolling Barrier on Hill Roads Explained 🛣️ | रेलिंग पर ये पीले रोलर क्यों?! #shorts",
+ "hook_text": "रेलिंग पर ये रोलर क्यों?!",
+ "description": "Rolling barrier (roller crash barrier) on hill roads, India's first on NH 907A Nahan-Kumarhatti, Himachal Pradesh | पहाड़ी सड़क की रेलिंग पर घूमने वाले पीले रोलर (रोलिंग बैरियर) क्यों लगाते हैं?\n\nटक्कर होते ही ये रोलर घूमते हैं और टक्कर की ताक़त को घुमाव में बदल देते हैं, जिससे गाड़ी रुकने या खाई में गिरने के बजाय वापस अपनी लेन में मुड़ जाती है।\nभारत में पहली बार 2022 में हिमाचल प्रदेश के नाहन-कुमारहट्टी सेक्शन (NH 907A) पर पायलट प्रोजेक्ट के तौर पर लगे। रोलर झटका सोखने वाले EVA (एथिलीन-विनाइल एसीटेट) के बने होते हैं, ऊपर रिफ्लेक्टिव पट्टी।",
+ "tags": [
+  "rolling barrier",
+  "roller crash barrier",
+  "rolling guardrail",
+  "road safety",
+  "hill road",
+  "Himachal highway",
+  "NH 907A",
+  "engineering facts",
+  "hindi facts",
+  "सड़क सुरक्षा",
+  "पहाड़ी सड़क",
+  "रोलिंग बैरियर"
+ ],
+ "why_viral": "Same family as our road winner 'Why Highway Dividers Slope at the Bottom' (1727 views, 65.6% viewed, our #2) and the 'strange thing you SEE - why is it there?' pattern; India-first (India's first rolling barrier, NH 907A Himachal, 2022). Saturation check 2026-12-30 07:55 IST (Zapier YouTube search, region IN, hi, short): 'सड़क किनारे पीले रोलर क्यों roller crash barrier' -> 0 Hindi Shorts on rolling barriers (results unrelated); 'हाईवे की रेलिंग लहरदार क्यों W beam' -> 0 results. Dropped for saturation: truck lift axle (15+ Hindi Shorts), ghat catch siding (10+), locomotive sand box (20+). Vortex generators had ~2 but no footage (Commons 429 at the start).",
+ "based_on": "Why Highway Dividers Slope at the Bottom (1727 views)",
+ "clips": [
+  {
+   "id": "c1",
+   "commons": "File:Eng Fact animation - rolling barrier close-up, yellow EVA rollers spin as a car slides along (illustration)",
+   "start": 0,
+   "dur": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c1.mp4",
+   "representative": true
+  },
+  {
+   "id": "c2",
+   "commons": "File:Eng Fact animation - top view, car hits a plain steel railing on a hill curve and stops (illustration)",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c2.mp4",
+   "representative": true
+  },
+  {
+   "id": "c3",
+   "commons": "File:Eng Fact animation - top view, rollers spin and steer the car back into its lane (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/c3.mp4",
+   "representative": true
+  },
+  {
+   "id": "c4",
+   "commons": "File:Roadside view near Sundarnagar, Himachal Pradesh, India.webm",
+   "start": 1,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "representative": true,
+   "license": "CC BY-SA 4.0",
+   "credit": "Rajani Gairshail",
+   "source": "https://commons.wikimedia.org/wiki/File:Roadside_view_near_Sundarnagar,_Himachal_Pradesh,_India.webm"
+  }
+ ],
+ "photos": [],
+ "thumb": {
+  "shot": "c1",
+  "t": 2.0,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.5
+  ],
+  "top": "पहाड़ी सड़क",
+  "main": [
+   "रेलिंग पर ये",
+   "पीले रोलर क्यों?!"
+  ],
+  "big": "2022 में पहली बार!",
+  "big_xy": [
+   0.5,
+   0.7
+  ],
+  "arrows": [
+   [
+    0.66,
+    0.58,
+    180
+   ]
+  ]
+ },
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "पहाड़ी सड़क की रेलिंग पर ये पीले रोलर क्यों लगाते हैं?",
+   "cap": "ये रेलिंग गाड़ी को मोड़ देती है!",
+   "shot": "c1",
+   "clip_from": 0.2,
+   "arrows": [
+    [
+     0.5,
+     0.52,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "भारत में पहली बार ये हिमाचल प्रदेश के हाईवे पर लगे,",
+   "cap": "भारत में पहली बार: हिमाचल",
+   "shot": "c4",
+   "clip_from": 0.0
+  },
+  {
+   "id": 3,
+   "spoken": "दो हज़ार बाईस में, नेशनल हाईवे नौ सौ सात ए पर।",
+   "cap": "2022, नाहन-कुमारहट्टी",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 907,
+    "suffix": "A",
+    "unit": "हाईवे",
+    "label": "भारत का पहला रोलिंग बैरियर",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "सीधी रेलिंग हिलती नहीं, टक्कर का पूरा झटका गाड़ी ही झेलती है।",
+   "cap": "सीधी रेलिंग = पूरा झटका",
+   "shot": "c2",
+   "clip_from": 0.8
+  },
+  {
+   "id": 5,
+   "spoken": "पर ये रोलर घूम जाते हैं, टक्कर की ताक़त घुमाव में बदलती है।",
+   "cap": "टक्कर की ताक़त = घुमाव",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "गाड़ी टकराई",
+     "रोलर घूमे",
+     "ताक़त बनी घुमाव",
+     "गाड़ी वापस लेन में"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "इसलिए गाड़ी रुकती नहीं, रोलर उसे वापस सड़क पर मोड़ देते हैं! रोज़ ऐसे दो अजीब राज़ खोलते हैं, अगला मिस न हो, अभी फ़ॉलो करो!",
+   "cap": "रोलर = गाड़ी वापस सड़क पर!",
+   "shot": "c3",
+   "clip_from": 1.6
+  }
+ ],
+ "sources": [
+  "https://indiatvnews.com/news/india/nitin-gadkari-shares-video-of-india-s-first-rolling-barrier-guardrail-system-in-himachal-to-prevent-fatal-injuries-in-hilly-areas-2022-03-30-766713 (India TV, 30 Mar 2022: India's first rolling barrier 'installed on the Nahan to Kumarhatti section of NH 907A in Himachal Pradesh as a pilot project'; 'converting the shock energy into rotational energy through spinning rollers'; 'can even lead a vehicle back onto the road')",
+  "https://zeenews.india.com/auto/highway-in-himachal-pradesh-gets-india-s-1st-rolling-barrier-guardrail-system-2449100.html (Zee News, Mar 2022: installed for the first time on Nahan-Kumarhatti section of NH 907A, Himachal Pradesh, pilot project; Gadkari post of 28 Mar 2022)",
+  "https://highways.today/2016/12/03/korean-guardrail-safety-barrier-system-roll-safety/ (Highways Today: rollers made from ethylene-vinyl acetate (EVA) with excellent shock absorption; covered in high-intensity reflective sheeting; converts energy into rotational energy which propels the vehicle back into its lane)",
+  "https://interestingengineering.com/this-new-korean-rolling-barrier-system-could-save-millions-of-lives (Interesting Engineering: rotating barrel made of EVA; converts impact energy into rotational energy rather than breaking through an immovable barrier; reflective sheeting)",
+  "https://www.worldhighways.com/wh11/products/new-roller-barrier-korean-firm-eti (World Highways: EVA rollers, highly shock absorbent; standard colour yellow; suited to curves)",
+  "https://theautopian.com/these-roller-road-barriers-are-designed-to-deflect-your-car-without-destroying-it (The Autopian, 2025: barrels deform and spin about the vertical axis, turning impact energy into rotational energy)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
