@@ -1295,8 +1295,8 @@
   "length_s": 30.0,
   "visuals": "3 original Eng Fact animations (valley line crossing with marker balls; pilot's view wire invisible then balls; two halves bolted on the wire; runs/2026-12-28-s1/anim.py) + 2 INFO graphics (compare cricket ball 7 cm vs marker ball 91 cm; counter 11 kg). Commons video searches ('marker balls power line', 'aircraft warning marker', 'power line helicopter', 'high voltage line crossing river', 'overhead power line') returned nothing / heavily rate-limited.",
   "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 180 credits (~13,600 left); take 28.2 s",
-  "youtube": null,
-  "youtube_pending": true,
+  "youtube": "skipped (stale backlog, owner 27 Dec 2026)",
+  "youtube_pending": false,
   "youtube_attempts_ist": [
    "2026-12-28 07:50"
   ],
@@ -1410,5 +1410,37 @@
    "https://www.wartsila.com/encyclopedia/term/draught-marks (Wartsila Encyclopedia: number markers on each side at bow, stern and amidships; distance from the lower edge of the number to the bottom of the keel)"
   ],
   "sheet": "not updated: Claude Docs read of the owner's Sheet answered 'access' (not reachable from this scheduled run), same as 2026-12-29-s1"
+ },
+ {
+  "date": "2026-12-30",
+  "time_ist": "07:55",
+  "run": "2026-12-30-s1",
+  "slot": 1,
+  "topic": "Why yellow rollers on hill-road crash barriers (rolling barrier): India's first on NH 907A Nahan-Kumarhatti, Himachal Pradesh, pilot, March 2022 (India TV, Zee News); spinning EVA rollers convert impact energy into rotational energy and steer the vehicle back into its lane (Highways Today, Interesting Engineering, World Highways, The Autopian); reflective sheeting",
+  "title": "Rolling Barrier on Hill Roads Explained 🛣️ | रेलिंग पर ये पीले रोलर क्यों?! #shorts",
+  "status": "POSTED on YouTube (Eng Fact), Instagram and Facebook",
+  "length_s": 30.5,
+  "visuals": "3 original Eng Fact animations (close-up of spinning yellow rollers as a car slides along; top view: car hits plain steel railing and stops; top view: rollers spin and steer the car back; runs/2026-12-30-s1/anim.py) + 1 Commons clip (Sundarnagar HP roadside, CC BY-SA 4.0) + 2 INFO graphics (counter NH 907A; steps). Commons answered 429 for most searches; no rolling-barrier footage/photos on Commons.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 219 credits (~128,400 left); take 35.0 s: dropped the EVA line (6) and sped up 7% (atempo 1.07) to fit 30.5 s",
+  "youtube": "https://www.youtube.com/shorts/YyA8ybp8Vf8",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2026-12-30 07:54"
+  ],
+  "youtube_note": "Budget before the call: 3 attempts in last 24 h (12-29 07:49, 15:53, 19:05); last successful upload 12-29 19:05 (>3 h). Upload OK. Custom thumbnail failed: 'authenticated user doesn't have permissions to upload and set custom video thumbnails' (channel not phone-verified); cover is the video's first frame. 2026-12-28-s1 pending entry now >48 h: marked stale.",
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) verified via videos.list snippet",
+  "instagram": "https://www.instagram.com/reel/DhjkvLYBlTK/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "17982503357932438",
+  "facebook": "Posted on Page engfact (1522858324241633), id 2282678172298495",
+  "based_on": "Why Highway Dividers Slope at the Bottom (1727 views)",
+  "why_viral": "Same family as our road winner 'Why Highway Dividers Slope at the Bottom' (1727 views, 65.6% viewed, our #2) and the 'strange thing you SEE - why is it there?' pattern; India-first (India's first rolling barrier, NH 907A Himachal, 2022). Saturation check 2026-12-30 07:55 IST (Zapier YouTube search, region IN, hi, short): 'सड़क किनारे पीले रोलर क्यों roller crash barrier' -> 0 Hindi Shorts on rolling barriers (results unrelated); 'हाईवे की रेलिंग लहरदार क्यों W beam' -> 0 results. Dropped for saturation: truck lift axle (15+ Hindi Shorts), ghat catch siding (10+), locomotive sand box (20+). Vortex generators had ~2 but no footage (Commons 429 at the start).",
+  "sources": [
+   "https://indiatvnews.com/news/india/nitin-gadkari-shares-video-of-india-s-first-rolling-barrier-guardrail-system-in-himachal-to-prevent-fatal-injuries-in-hilly-areas-2022-03-30-766713 (India TV, 30 Mar 2022: India's first rolling barrier 'installed on the Nahan to Kumarhatti section of NH 907A in Himachal Pradesh as a pilot project'; 'converting the shock energy into rotational energy through spinning rollers'; 'can even lead a vehicle back onto the road')",
+   "https://zeenews.india.com/auto/highway-in-himachal-pradesh-gets-india-s-1st-rolling-barrier-guardrail-system-2449100.html (Zee News, Mar 2022: installed for the first time on Nahan-Kumarhatti section of NH 907A, Himachal Pradesh, pilot project; Gadkari post of 28 Mar 2022)",
+   "https://highways.today/2016/12/03/korean-guardrail-safety-barrier-system-roll-safety/ (Highways Today: rollers made from ethylene-vinyl acetate (EVA) with excellent shock absorption; covered in high-intensity reflective sheeting; converts energy into rotational energy which propels the vehicle back into its lane)",
+   "https://interestingengineering.com/this-new-korean-rolling-barrier-system-could-save-millions-of-lives (Interesting Engineering: rotating barrel made of EVA; converts impact energy into rotational energy rather than breaking through an immovable barrier; reflective sheeting)",
+   "https://www.worldhighways.com/wh11/products/new-roller-barrier-korean-firm-eti (World Highways: EVA rollers, highly shock absorbent; standard colour yellow; suited to curves)",
+   "https://theautopian.com/these-roller-road-barriers-are-designed-to-deflect-your-car-without-destroying-it (The Autopian, 2025: barrels deform and spin about the vertical axis, turning impact energy into rotational energy)"
+  ]
  }
 ]
