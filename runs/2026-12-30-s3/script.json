@@ -1,0 +1,187 @@
+{
+ "title": "Why Tugboats Have Tyres 🚢 | जहाज़ों पर टायर क्यों लटकाते हैं?! #shorts",
+ "hook_text": "जहाज़ों पर टायर क्यों?!",
+ "description": "Why tugboats and ships hang old tyres on their sides: tug fenders, and the giant pneumatic (Yokohama) fenders at ports | जहाज़ों और टग बोट पर पुराने टायर क्यों लटकाते हैं?\n\nटग बोट बड़े जहाज़ों को धक्का देकर मोड़ती और किनारे लगाती है। स्टील से स्टील टकराए तो दोनों की बॉडी बिगड़ सकती है, इसलिए किनारों पर पुराने टायर (फेंडर) लटकते हैं: वे दबकर झटका सोखते हैं और ज़ोर को बड़े हिस्से में फैला देते हैं।\nअक्सर ये भारी मशीनों या हवाई जहाज़ के पुराने टायर होते हैं। बंदरगाहों पर हवा भरे रबर फेंडर लगते हैं, जो 4.5 मीटर मोटे और 12 मीटर तक लंबे होते हैं, यानी एक बस जितने।",
+ "tags": [
+  "tugboat tyres",
+  "tugboat tires",
+  "why tugboats have tires",
+  "ship fender",
+  "boat fender",
+  "pneumatic fender",
+  "Yokohama fender",
+  "ship facts",
+  "engineering facts",
+  "hindi facts",
+  "टग बोट",
+  "जहाज़ के टायर"
+ ],
+ "why_viral": "Same family as our ship winners 'Sacrificial Zinc Anode on ship hull' (1478 views) and 'Ship Bow Thruster' (1375): a strange thing you SEE on a ship, why is it there? Saturation check 2026-12-30 15:40 IST (Zapier YouTube search, region IN, hi, short): 'जहाज़ पर टायर क्यों लटकाते हैं' -> 0 Hindi Shorts on ship/boat tyres (results were about plane tyres, camel carts); 'boat tyre kyu lagate hai tugboat tyres' -> 0 relevant. Dropped: rear pantograph question (a direct Hindi Short exists + facts only on forums).",
+ "based_on": "Sacrificial Zinc Anode on ship hull (1478 views)",
+ "photos": [],
+ "clips": [
+  {
+   "id": "a1",
+   "commons": "File:Eng Fact animation - side view, red tugboat with tyres hung on its side pushes a ship hull, bow tyres squash (illustration)",
+   "start": 0,
+   "dur": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a1.mp4",
+   "representative": true
+  },
+  {
+   "id": "a2",
+   "commons": "File:Eng Fact animation - top view, two tugboats with tyre fenders turn a container ship (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a2.mp4",
+   "representative": true
+  },
+  {
+   "id": "a3",
+   "commons": "File:Eng Fact animation - steel bow hits steel hull and dents it, then tyres squash and protect it (illustration)",
+   "start": 0,
+   "dur": 7,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a3.mp4",
+   "representative": true
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "जहाज़ों पर ये पुराने टायर क्यों लटकाते हैं?",
+   "cap": "बंदरगाह पर 12 मीटर के फेंडर!",
+   "shot": "a1",
+   "clip_from": 0.2,
+   "arrows": [
+    [
+     0.56,
+     0.56,
+     200
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये टग बोट बड़े जहाज़ों को धक्का देकर मोड़ती है,",
+   "cap": "टग बोट = जहाज़ को धक्का",
+   "shot": "a2",
+   "clip_from": 0.5
+  },
+  {
+   "id": 3,
+   "spoken": "और स्टील से स्टील टकराए, तो बॉडी बिगड़ सकती है।",
+   "cap": "स्टील vs स्टील = नुकसान",
+   "shot": "a3",
+   "clip_from": 0.0
+  },
+  {
+   "id": 4,
+   "spoken": "टायर दबकर सारा झटका सोख लेता है।",
+   "cap": "टायर = झटका सोखे",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "जहाज़ टकराया",
+     "टायर दबा",
+     "झटका सोखा",
+     "ज़ोर फैला"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "spoken": "अक्सर ये भारी मशीनों या हवाई जहाज़ के टायर होते हैं।",
+   "cap": "हवाई जहाज़ के पुराने टायर",
+   "shot": "a3",
+   "clip_from": 3.5,
+   "arrows": [
+    [
+     0.64,
+     0.55,
+     200
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "spoken": "बंदरगाहों पर तो बस जितने लंबे रबर फेंडर लगते हैं!",
+   "cap": "12 मीटर लंबा फेंडर!",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "बस",
+     12
+    ],
+    "b": [
+     "फेंडर",
+     12
+    ],
+    "unit": "मीटर"
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "यानी ये कचरा नहीं, जहाज़ का कवच है! रोज़ ऐसे दो अजीब राज़ खोलते हैं, अगला मिस न हो, अभी फ़ॉलो करो!",
+   "cap": "टायर = जहाज़ का कवच!",
+   "shot": "a1",
+   "clip_from": 3.0
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tugboat (fenders: high-abrasion rubber; cut vehicle tyres strung together; on the sides large heavy-equipment tyres hung from the gunwale)",
+  "https://www.slashgear.com/1832362/tugboats-tires-on-side-use-explained-what-for (tyres absorb and distribute impact energy, prevent damage to both the tug and the vessel; aircraft tyres are the tyre of choice for many operators)",
+  "https://professionalmariner.com/article/often-overlooked-tugboat-fenders-are-more-than-just-a-bumper/ (tractor tyres on tugs provide cushion and grip)",
+  "https://www.y-yokohama.com/global/product/mb/fenders/floating/ (Yokohama pneumatic fenders up to 4500 x 12000 mm; protect ships and mooring facilities)",
+  "https://www.european-rubber-journal.com/article/2066191/yokohama-develops-world-largest-floating-fender (Yokohama world's largest floating fender, 6 m diameter, 2018)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "thumb": {
+  "shot": "a1",
+  "t": 4.0,
+  "zoom": 1.25,
+  "center": [
+   0.4,
+   0.66
+  ],
+  "top": "टग बोट",
+  "main": [
+   "जहाज़ों पर ये",
+   "टायर क्यों?!"
+  ],
+  "big": "12 मीटर के फेंडर!",
+  "big_xy": [
+   0.5,
+   0.71
+  ],
+  "arrows": [
+   [
+    0.62,
+    0.52,
+    200
+   ]
+  ]
+ }
+}
