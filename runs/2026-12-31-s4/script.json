@@ -1,0 +1,180 @@
+{
+ "title": "Gabion Wall Hill Road Secret 🏔️ | पत्थरों के ये जाल क्यों?! #shorts",
+ "hook_text": "पत्थरों के ये जाल क्यों?!",
+ "description": "Gabion walls on Indian hill roads and highways explained: why stone-filled steel wire mesh boxes hold the slope | पहाड़ी सड़कों पर पत्थरों से भरे जाल (गेबियन) क्यों लगाते हैं?\n\nये गेबियन हैं: डबल-ट्विस्ट षट्कोण (hexagonal) स्टील जाली के डिब्बे, जिनमें पत्थर भरे जाते हैं। एक 2 x 1 x 1 मीटर डिब्बा, करीब 35% खाली जगह के साथ भी, 3 टन से भारी होता है, और यही वज़न मिट्टी को रोकता है।\nपत्थरों के बीच की खाली जगह से बारिश का पानी निकल जाता है, तो दीवार के पीछे पानी का दबाव नहीं बनता। ज़मीन धँसे तो गेबियन झुक जाता है, कंक्रीट दीवार की तरह टूटता नहीं (IRC:SP:116-2018)।",
+ "tags": [
+  "gabion wall",
+  "gabion",
+  "retaining wall",
+  "hill road",
+  "landslide protection",
+  "civil engineering",
+  "IRC SP 116",
+  "engineering facts",
+  "hindi facts",
+  "गेबियन",
+  "पहाड़ी सड़क",
+  "इंजीनियरिंग"
+ ],
+ "why_viral": "Same family as our #1 winner 'concrete highway dividers slope at the bottom (New Jersey barrier)' (4143 views, 75% avg viewed, 21-day analytics 2026-12-10..30): a strange thing you SEE beside Indian roads - why is it there? Gabion walls line Himalayan / ghat roads (Uttarakhand, Himachal, Mumbai-Pune Expressway). Saturation check 2026-12-31 22:45 IST (Zapier YouTube search, region IN, hi, short): 'पहाड़ी सड़क पत्थर भरी जाली gabion wall क्यों' -> 1 Hindi Short (Civil Zone). Dropped: bamboo crash barrier (20+ Hindi Shorts), road studs / cat's eyes (20+), OHE zig-zag wire (18+), bridge bearings (5+, plus Fact_Toon 28 Dec), Marine Drive tetrapods (10+).",
+ "based_on": "Concrete highway dividers slope at the bottom / New Jersey barrier (4143 views)",
+ "photos": [],
+ "clips": [
+  {
+   "id": "a1",
+   "commons": "File:Eng Fact animation - hill road, a stepped gabion wall holds the slope while a car and a truck drive past (illustration)",
+   "start": 0,
+   "dur": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a1.mp4",
+   "representative": true
+  },
+  {
+   "id": "a2",
+   "commons": "File:Eng Fact animation - one gabion box: an empty hexagonal steel-mesh cage fills with stones and the lid closes (illustration)",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a2.mp4",
+   "representative": true
+  },
+  {
+   "id": "a3",
+   "commons": "File:Eng Fact animation - cross-section in rain, water runs through the gaps between the stones and out to the drain (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a3.mp4",
+   "representative": true
+  },
+  {
+   "id": "a4",
+   "commons": "File:Eng Fact animation - ground sinks under a concrete wall (it cracks) and a gabion wall (it bends, stays whole) (illustration)",
+   "start": 0,
+   "dur": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a4.mp4",
+   "representative": true
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "पहाड़ी सड़कों पर पत्थरों के ये जाल क्यों?",
+   "cap": "हर डिब्बा 3 टन से भारी!",
+   "shot": "a1",
+   "clip_from": 0.0,
+   "arrows": [
+    [
+     0.5,
+     0.6,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये गेबियन हैं, स्टील की जाली में भरे पत्थर।",
+   "cap": "गेबियन = पत्थरों का पिंजरा",
+   "shot": "a2",
+   "clip_from": 0.6
+  },
+  {
+   "id": 3,
+   "spoken": "एक डिब्बा तीन टन से भारी, यही वज़न मिट्टी रोकता है।",
+   "cap": "वज़न से मिट्टी रोकता है",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 3.4,
+    "unit": "टन",
+    "label": "एक 2×1×1 मीटर डिब्बा",
+    "decimals": 1
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "और पत्थरों के बीच से बारिश का पानी निकल जाता है,",
+   "cap": "30-40% जगह खाली!",
+   "shot": "a3",
+   "clip_from": 1.0
+  },
+  {
+   "id": 5,
+   "spoken": "तो पीछे पानी का दबाव बनता ही नहीं।",
+   "cap": "पानी का दबाव = ज़ीरो",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "बारिश का पानी",
+     "पत्थरों के बीच से",
+     "बाहर निकल गया",
+     "दबाव नहीं बना"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "ज़मीन धँसे, तो ये झुकती है, टूटती नहीं! रोज़ ऐसे राज़ खोलते हैं, वीडियो को लाइक करो, कमेंट में बताओ अगला राज़ किसका खोलें, और अभी फ़ॉलो करो!",
+   "cap": "झुकती है, टूटती नहीं!",
+   "shot": "a4",
+   "clip_from": 0.8
+  }
+ ],
+ "thumb": {
+  "shot": "a1",
+  "t": 6.0,
+  "zoom": 1.35,
+  "center": [
+   0.5,
+   0.62
+  ],
+  "top": "पहाड़ी सड़क",
+  "main": [
+   "पत्थरों के ये जाल",
+   "क्यों लगाते हैं?!"
+  ],
+  "big": "हर डिब्बा 3 टन+!",
+  "big_xy": [
+   0.5,
+   0.66
+  ],
+  "arrows": [
+   [
+    0.62,
+    0.535,
+    180
+   ]
+  ]
+ },
+ "sources": [
+  "https://law.resource.org/pub/in/bis/irc/irc.gov.in.sp.116.2018.pdf (IRC:SP:116-2018, Indian Roads Congress, Guidelines for Design and Installation of Gabion Structures: 'rectangular box made from mechanically woven double twisted hexagonal mesh filled with rock or stones'; box sizes incl. 2x1x1 m; 'simple gravity retaining structure, which retains soil with its weight'; 'The porosity of gabions prevents the pore-water pressure development behind the walls'; porosity of filled box 'around 30-40%'; 'Assuming 35% porosity the density of gabion = 16.9 kN/cum' -> 2 m3 x 16.9 kN = 33.8 kN = about 3.4 t; more flexible than RCC wall, 'can tolerate high differential settlements without losing integrity'; mesh wire 2.7 mm zinc / Zn-Al coated)",
+  "https://iitg.ac.in/arindam.dey/Invited%20Presentations/2025/Dey,%20CE504_IIT%20Mandi,%202025%20(Gabion).pdf (Dr Arindam Dey, IIT Guwahati, 2025: gabion = wire mesh box filled with crushed rock and cobbles; 'Advantageous for flexibility and material transportation to remote areas'; good at absorbing impact energy, used as rock fall barriers)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
