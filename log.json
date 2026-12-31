@@ -1538,5 +1538,34 @@
    "https://theweek.com/articles/470610/johnfitch19172012 (racing driver John Fitch invented the arrangement of sand-filled barrels seen on exit ramps)"
   ],
   "sheet": "Not updated: Claude Docs answered 'access denied' for Sheet 3cea1b09 from this scheduled session (readSheets refused)."
+ },
+ {
+  "date": "2026-12-31",
+  "time_ist": "15:55",
+  "run": "2026-12-31-s3",
+  "slot": 3,
+  "topic": "What closed freight trains carry: new cars in auto-carrier rakes (Maruti Suzuki flexi-deck BCACBM rakes on Indian Railways): around 260 vehicles per trip, height-adjustable middle deck fits vehicles of multiple dimensions; Maruti dispatched over 5.85 lakh vehicles by rail in 2025, ~26% of dispatches vs 5.1% in 2016 (Maruti Suzuki Feb 2026 + Mar 2014 releases, Business Today, PTI)",
+  "title": "Car Carrier Train India 🚆 | बंद डिब्बों में क्या जाता है?! #shorts",
+  "status": "Instagram and Facebook POSTED; YouTube waiting for the 24-h upload budget (4 attempts in the last 24 h at 15:55 IST)",
+  "length_s": 29.2,
+  "visuals": "2 original Eng Fact animations (side view: closed auto-carrier train, walls turn see-through to show new cars on two levels; cutaway: middle deck rises, taller car drives in below; runs/2026-12-31-s3/anim.py) + 2 INFO graphics (counter 260 cars; compare 5% 2016 vs 26% 2025). Commons search answered 'too busy'/429 from 15:41 IST on.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 206 credits (~116,000 left); take 32.2 s, so the 'roof closed + lock' line was cut from the video (no speed change)",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_attempts_ist": [],
+  "channel": "n/a yet",
+  "instagram": "https://www.instagram.com/reel/DhnAF4OhbYV/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "17943422007125737",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1745479163768582",
+  "based_on": "Trucks on Train Konkan RoRo (2551 views)",
+  "why_viral": "Same family as our #2 winner 'Trucks on Train Konkan RoRo' (2551 views, 84% avg viewed, 21-day analytics 2026-12-10..30): vehicles riding on an Indian train, a strange thing you SEE (closed freight wagons) - what is inside? India-first (Maruti Suzuki + Indian Railways, record 5.85 lakh cars by rail in 2025, Manesar siding = India's largest automobile in-plant siding). Saturation check 2026-12-31 15:40 IST (Zapier YouTube search, region IN, hi, short): 'मालगाड़ी में कारें कैसे जाती हैं double decker car train' -> 0 Hindi explainer Shorts (only railfan clips). Dropped: catch siding (10+ Hindi Shorts this quarter), runaway truck ramp (15+ in Dec), loco sand box (20+), ram air turbine (10+), red ship bottom (20+).",
+  "sources": [
+   "https://www.marutisuzuki.com/corporate/media/press-releases/2026/february/maruti-suzuki-achieves-record-rail-dispatch (over 5.85 lakh vehicles by rail in CY2025, +18%; rail share ~26% in 2025 vs 5.1% in 2016; over 45 flexi deck rakes, each carrying around 260 vehicles per trip; 87,904 t CO2e and 68.7 million litres fuel saved)",
+   "https://www.businesstoday.in/amp/auto/story/maruti-suzuki-dispatches-record-585-lakh-vehicles-by-rail-in-2025-515304-2026-02-09 (confirms 5.85 lakh in 2025, 5.1% -> ~26%, 45 flexi deck rakes ~260 vehicles per trip)",
+   "https://www.marutisuzuki.com/corporate/media/press-releases/2014/march/indian-railways-and-maruti-suzuki-flag-off-indias-first-flexi-deck-auto-wagon-rake (flexi-deck BCACBM rake: 'height adjustable middle-deck', vehicles of multiple dimensions; covered roof, lockable doors, tamper-proof; 27 wagons)",
+   "https://www.business-standard.com/article/pti-stories/high-capacity-rake-to-transport-more-cars-114030501181_1.html (PTI: height adjustable middle-deck)",
+   "https://www.marutisuzuki.com/corporate/media/press-releases/2026/may/maruti-suzuki-crosses-3-million-cumulative-vehicle-dispatches-through-railways (3 million cumulative by rail; 26.5% of FY2025-26 dispatches)",
+   "https://www.autocarpro.in/news/maruti-suzuki-opens-indias-largest-automobile-railway-siding-at-manesar-plant-127037 (Manesar: India's largest automobile in-plant siding, 4.5 lakh vehicles/yr)"
+  ]
  }
 ]
