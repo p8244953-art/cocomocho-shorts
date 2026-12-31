@@ -1505,5 +1505,36 @@
    "2026-12-30 20:32"
   ],
   "channel": "UCK588er8Y9ms6PUUXMvuHcA"
+ },
+ {
+  "date": "2026-12-31",
+  "time_ist": "07:55",
+  "run": "2026-12-31-s1",
+  "slot": 1,
+  "topic": "Why yellow sand barrels stand in front of highway pillars (sand barrel crash cushion / inertial barrier, Fitch barrier): barrels filled with sand, lightest in front (200 lb ~90 kg) and progressively heavier to the back (up to 2,100 lb ~950 kg) (AZDOT, Iowa DOT 8C-5, NYSDOT Big Sandy/CrashGard); the car is slowed and stopped by transfer of momentum to the masses of sand (Iowa DOT); frangible barrels break and disperse the sand (NYSDOT Big Sandy); tested at TL-3, 100 km/h (Big Sandy); invented by racing driver John Fitch (The Week)",
+  "title": "Highway Sand Barrels Crash Cushion 🛣️ | खंभे के आगे पीले ड्रम क्यों?! #shorts",
+  "status": "Instagram and Facebook POSTED; YouTube upload THROTTLED by Zapier (not retried), pending",
+  "length_s": 29.7,
+  "visuals": "graphics-only: 3 original Eng Fact animations (side view: car hits yellow sand barrels before a flyover pillar, barrels burst, car stops; cutaway: barrels fill 90 -> 950 kg; top view: car ploughs through rows, speed gauge 100 -> 0; runs/2026-12-31-s1/anim.py) + 2 INFO graphics (compare 90 vs 950 kg; steps). Commons search answered 429 'too busy' 07:45-07:50+ IST.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 185 credits (~116,500 left); take 28.6 s, no speed change",
+  "youtube": "",
+  "youtube_pending": true,
+  "youtube_attempts_ist": [
+   "2026-12-31 07:55"
+  ],
+  "youtube_note": "Budget before the call: 3 attempts in last 24 h (12-30 15:53, 17:29, 20:32; 07:54 had just aged out); last successful upload 20:32 (>3 h). youtube_upload_video answered \"This action has been throttled without retry.\" Not retried (one YouTube call per run). Channel check and custom thumbnail skipped (no video).",
+  "channel": "n/a (no YouTube video)",
+  "instagram": "https://www.instagram.com/reel/DhmJlYdKVes/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "17965662900341253",
+  "facebook": "Posted on Page engfact (1522858324241633), id 2312977576304331",
+  "based_on": "Why Highway Dividers Slope at the Bottom (4143 views)",
+  "why_viral": "Same family as our #1 winner 'Why Highway Dividers Slope at the Bottom' (4143 views, 75% avg viewed, 21-day analytics 2026-12-10..30): a strange road-safety object you SEE on the highway, why is it there? Saturation check 2026-12-31 07:50 IST (Zapier YouTube search, region IN, hi, short): 'highway yellow drums sand barrels kyu crash cushion' -> only 1 Hindi Short on the drums. Dropped: plants on dividers (25+ Hindi Shorts), road camber (15+), road studs/cat's eyes (15+), rockfall nets (8+), concrete road cuts (3 recent, two this month).",
+  "sources": [
+   "https://iowadot.gov/design-manual/chapter-8-roadside-safety/8c-5-crash-cushions (sand barrel system 'slows and stops an impacting vehicle through the transfer of momentum to masses of sand contained in plastic barrels'; weights increase with the heaviest barrels at the rear; gore areas; repairs usually = replacement of damaged units)",
+   "https://azdot.gov/blog-article/sand-barrel-crash-cushions-designed-take-impact ('The lightest barrels are placed in front and they get progressively heavier'; 200, 400, 700 or 1,400 lb; placed in front of fixed objects like signs and poles)",
+   "https://dot.ny.gov/document/inertial-barrier-modules-big-sandy-installation-procedure-manual-22720 (Big Sandy barrels: 200, 400, 700, 1400, 2100 lb of sand; 'gradually increasing weights of sand'; frangible modules break on impact and disperse the sand; tested at TL-3, 100 km/h)",
+   "https://dot.ny.gov/document/inertial-barrier-modules-crashgard-sand-barrel-system-product-guide-122718 (CrashGard fill marks 200, 400, 700, 1,400 and 2,100 lb; stop the vehicle in a short distance and at a controlled rate)",
+   "https://theweek.com/articles/470610/johnfitch19172012 (racing driver John Fitch invented the arrangement of sand-filled barrels seen on exit ramps)"
+  ]
  }
 ]
