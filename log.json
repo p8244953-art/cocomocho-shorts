@@ -1517,12 +1517,13 @@
   "length_s": 29.7,
   "visuals": "graphics-only: 3 original Eng Fact animations (side view: car hits yellow sand barrels before a flyover pillar, barrels burst, car stops; cutaway: barrels fill 90 -> 950 kg; top view: car ploughs through rows, speed gauge 100 -> 0; runs/2026-12-31-s1/anim.py) + 2 INFO graphics (compare 90 vs 950 kg; steps). Commons search answered 429 'too busy' 07:45-07:50+ IST.",
   "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 185 credits (~116,500 left); take 28.6 s, no speed change",
-  "youtube": "",
-  "youtube_pending": true,
+  "youtube": "https://www.youtube.com/shorts/eiWigKKJjfs",
+  "youtube_pending": false,
   "youtube_attempts_ist": [
-   "2026-12-31 07:55"
+   "2026-12-31 07:55",
+   "2026-12-31 12:18"
   ],
-  "youtube_note": "Budget before the call: 3 attempts in last 24 h (12-30 15:53, 17:29, 20:32; 07:54 had just aged out); last successful upload 20:32 (>3 h). youtube_upload_video answered \"This action has been throttled without retry.\" Not retried (one YouTube call per run). Channel check and custom thumbnail skipped (no video).",
+  "youtube_note": "uploaded on owner request 12:18 IST (Eng Fact verified)",
   "channel": "n/a (no YouTube video)",
   "instagram": "https://www.instagram.com/reel/DhmJlYdKVes/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
   "ig_media_id": "17965662900341253",
