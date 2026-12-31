@@ -1,0 +1,180 @@
+{
+ "title": "Highway Sand Barrels Crash Cushion 🛣️ | खंभे के आगे पीले ड्रम क्यों?! #shorts",
+ "hook_text": "ये पीले ड्रम क्यों?!",
+ "description": "Why yellow sand-filled barrels (sand barrel crash cushion / inertial barrier, Fitch barrier) stand in front of highway pillars and gore areas | सड़क पर खंभों के आगे पीले ड्रम क्यों रखते हैं?\n\nये ड्रम खाली नहीं होते, इनमें रेत भरी होती है: आगे वाले हल्के (करीब 90 किलो), पीछे वाले भारी (950 किलो तक)।\nगाड़ी टकराती है तो हर ड्रम टूटकर अपनी रेत को धक्का देता है, गाड़ी की रफ़्तार रेत में बँटती जाती है और वो खंभे से पहले धीरे से रुक जाती है। 100 km/h की टक्कर पर टेस्ट किए गए सिस्टम हैं।",
+ "tags": [
+  "sand barrels highway",
+  "crash cushion",
+  "sand barrel crash cushion",
+  "impact attenuator",
+  "Fitch barrier",
+  "inertial barrier",
+  "road safety",
+  "highway facts",
+  "engineering facts",
+  "hindi facts",
+  "सड़क के पीले ड्रम",
+  "हाईवे फैक्ट्स"
+ ],
+ "why_viral": "Same family as our #1 winner 'Why Highway Dividers Slope at the Bottom' (4143 views, 75% avg viewed, 21-day analytics 2026-12-10..30): a strange road-safety object you SEE on the highway, why is it there? Saturation check 2026-12-31 07:50 IST (Zapier YouTube search, region IN, hi, short): 'highway yellow drums sand barrels kyu crash cushion' -> only 1 Hindi Short on the drums. Dropped: plants on dividers (25+ Hindi Shorts), road camber (15+), road studs/cat's eyes (15+), rockfall nets (8+), concrete road cuts (3 recent, two this month).",
+ "based_on": "Why Highway Dividers Slope at the Bottom (4143 views)",
+ "photos": [],
+ "clips": [
+  {
+   "id": "a1",
+   "commons": "File:Eng Fact animation - side view, car hits a row of yellow sand barrels in front of a concrete pillar, barrels burst and the car stops (illustration)",
+   "start": 0,
+   "dur": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a1.mp4",
+   "representative": true
+  },
+  {
+   "id": "a2",
+   "commons": "File:Eng Fact animation - cutaway of sand barrels filling with sand, light in front and heavy at the back (illustration)",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a2.mp4",
+   "representative": true
+  },
+  {
+   "id": "a3",
+   "commons": "File:Eng Fact animation - top view, car ploughs through rows of sand barrels, each row bursts and the speed drops to zero (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a3.mp4",
+   "representative": true
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "खंभे के आगे ये पीले ड्रम क्यों रखते हैं?",
+   "cap": "अंदर 950 किलो तक रेत!",
+   "shot": "a1",
+   "clip_from": 1.0,
+   "arrows": [
+    [
+     0.62,
+     0.55,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये खाली नहीं, इनमें रेत भरी है,",
+   "cap": "हर ड्रम में रेत",
+   "shot": "a2",
+   "clip_from": 0.3
+  },
+  {
+   "id": 3,
+   "spoken": "आगे वाले में नब्बे किलो, पीछे वाले में साढ़े नौ सौ!",
+   "cap": "हल्का आगे, भारी पीछे",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "आगे का ड्रम",
+     90
+    ],
+    "b": [
+     "पीछे का ड्रम",
+     950
+    ],
+    "unit": "किलो"
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "गाड़ी टकराए, तो हर ड्रम फटकर रेत को धक्का देता है,",
+   "cap": "ड्रम फटा, रेत को धक्का",
+   "shot": "a3",
+   "clip_from": 0.8
+  },
+  {
+   "id": 5,
+   "spoken": "रफ़्तार रेत में बँटती जाती है, और गाड़ी धीरे से रुकती है।",
+   "cap": "रफ़्तार रेत में बँटी",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "ड्रम फटा",
+     "रेत को धक्का",
+     "रफ़्तार बँटी",
+     "गाड़ी रुकी"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "सौ की रफ़्तार पर भी ये टेस्ट हुआ है।",
+   "cap": "100 km/h पर टेस्ट",
+   "shot": "a3",
+   "clip_from": 4.5
+  },
+  {
+   "id": 7,
+   "spoken": "यानी ये कूड़ा नहीं, रेत का गद्दा है! रोज़ ऐसे दो अजीब राज़ खोलते हैं, अगला मिस न हो, अभी फ़ॉलो करो!",
+   "cap": "ड्रम = रेत का गद्दा!",
+   "shot": "a1",
+   "clip_from": 1.8
+  }
+ ],
+ "sources": [
+  "https://iowadot.gov/design-manual/chapter-8-roadside-safety/8c-5-crash-cushions (sand barrel system 'slows and stops an impacting vehicle through the transfer of momentum to masses of sand contained in plastic barrels'; weights increase with the heaviest barrels at the rear; gore areas; repairs usually = replacement of damaged units)",
+  "https://azdot.gov/blog-article/sand-barrel-crash-cushions-designed-take-impact ('The lightest barrels are placed in front and they get progressively heavier'; 200, 400, 700 or 1,400 lb; placed in front of fixed objects like signs and poles)",
+  "https://dot.ny.gov/document/inertial-barrier-modules-big-sandy-installation-procedure-manual-22720 (Big Sandy barrels: 200, 400, 700, 1400, 2100 lb of sand; 'gradually increasing weights of sand'; frangible modules break on impact and disperse the sand; tested at TL-3, 100 km/h)",
+  "https://dot.ny.gov/document/inertial-barrier-modules-crashgard-sand-barrel-system-product-guide-122718 (CrashGard fill marks 200, 400, 700, 1,400 and 2,100 lb; stop the vehicle in a short distance and at a controlled rate)",
+  "https://theweek.com/articles/470610/johnfitch19172012 (racing driver John Fitch invented the arrangement of sand-filled barrels seen on exit ramps)"
+ ],
+ "thumb": {
+  "shot": "a1",
+  "t": 1.7,
+  "zoom": 1.3,
+  "center": [
+   0.55,
+   0.58
+  ],
+  "top": "हाईवे",
+  "main": [
+   "खंभे के आगे",
+   "ये ड्रम क्यों?!"
+  ],
+  "big": "950 किलो रेत!",
+  "big_xy": [
+   0.5,
+   0.7
+  ],
+  "arrows": [
+   [
+    0.78,
+    0.55,
+    180
+   ]
+  ]
+ },
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
