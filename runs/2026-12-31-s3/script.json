@@ -1,0 +1,150 @@
+{
+ "title": "Car Carrier Train India 🚆 | बंद डिब्बों में क्या जाता है?! #shorts",
+ "hook_text": "इस ट्रेन में क्या है?!",
+ "description": "How new cars travel by train in India: Maruti Suzuki flexi-deck auto-carrier rakes on Indian Railways | बंद डिब्बों वाली मालगाड़ी अंदर क्या ले जाती है?\n\nइन बंद डिब्बों में बिल्कुल नई कारें होती हैं: एक ट्रेन (रेक) में करीब 260 गाड़ियाँ। डिब्बे की बीच वाली मंज़िल ऊपर-नीचे हो सकती है, इसलिए अलग-अलग साइज़ की कारें फिट हो जाती हैं।\n2025 में मारुति सुज़ुकी ने 5.85 लाख से ज़्यादा गाड़ियाँ ट्रेन से भेजीं, यानी कंपनी की करीब 26% डिस्पैच (2016 में 5.1%)।",
+ "tags": [
+  "car carrier train",
+  "car train india",
+  "Maruti Suzuki rail",
+  "flexi deck rake",
+  "auto carrier wagon",
+  "BCACBM",
+  "indian railways",
+  "freight train",
+  "engineering facts",
+  "hindi facts",
+  "कार वाली ट्रेन",
+  "मालगाड़ी"
+ ],
+ "why_viral": "Same family as our #2 winner 'Trucks on Train Konkan RoRo' (2551 views, 84% avg viewed, 21-day analytics 2026-12-10..30): vehicles riding on an Indian train, a strange thing you SEE (closed freight wagons) - what is inside? India-first (Maruti Suzuki + Indian Railways, record 5.85 lakh cars by rail in 2025, Manesar siding = India's largest automobile in-plant siding). Saturation check 2026-12-31 15:40 IST (Zapier YouTube search, region IN, hi, short): 'मालगाड़ी में कारें कैसे जाती हैं double decker car train' -> 0 Hindi explainer Shorts (only railfan clips). Dropped: catch siding (10+ Hindi Shorts this quarter), runaway truck ramp (15+ in Dec), loco sand box (20+), ram air turbine (10+), red ship bottom (20+).",
+ "based_on": "Trucks on Train Konkan RoRo (2551 views)",
+ "photos": [],
+ "clips": [
+  {
+   "id": "a1",
+   "commons": "File:Eng Fact animation - side view, closed auto-carrier freight train runs past hills, walls turn see-through to show new cars on two levels (illustration)",
+   "start": 0,
+   "dur": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a1.mp4",
+   "representative": true
+  },
+  {
+   "id": "a2",
+   "commons": "File:Eng Fact animation - cutaway of an auto-carrier wagon, the height-adjustable middle deck rises and a taller car drives in below (illustration)",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a2.mp4",
+   "representative": true
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "इन बंद डिब्बों वाली ट्रेन में आखिर क्या जाता है?",
+   "cap": "एक ट्रेन, 260 गाड़ियाँ!",
+   "shot": "a1",
+   "clip_from": 0.0,
+   "arrows": [
+    [
+     0.62,
+     0.31,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "अंदर हैं नई कारें, एक ट्रेन में करीब दो सौ साठ!",
+   "cap": "नई कारें, दो मंज़िल में",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 260,
+    "unit": "कारें",
+    "label": "एक ट्रेन में",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 3,
+   "spoken": "बीच वाली मंज़िल ऊपर-नीचे होती है, तो हर साइज़ की कार फिट।",
+   "cap": "बीच की मंज़िल ऊपर-नीचे",
+   "shot": "a2",
+   "clip_from": 0.6
+  },
+  {
+   "id": 5,
+   "spoken": "पिछले साल मारुति ने पाँच लाख पचासी हज़ार कारें ट्रेन से भेजीं!",
+   "cap": "5.85 लाख कारें, हर 4 में 1",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "2016",
+     5.1
+    ],
+    "b": [
+     "2025",
+     26
+    ],
+    "unit": "% ट्रेन से"
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "तो अगली बार सोचना, अंदर शायद आपकी कार हो! रोज़ ऐसे राज़ खोलते हैं, वीडियो को लाइक करो, कमेंट में बताओ अगला राज़ किसका खोलें, और अभी फ़ॉलो करो!",
+   "cap": "अंदर किसी की नई कार!",
+   "shot": "a1",
+   "clip_from": 3.0
+  }
+ ],
+ "thumb": {
+  "shot": "a1",
+  "t": 5.0,
+  "zoom": 1.5,
+  "center": [
+   0.5,
+   0.45
+  ],
+  "top": "भारतीय रेल",
+  "main": [
+   "बंद डिब्बों में",
+   "क्या जाता है?!"
+  ],
+  "big": "260 कारें!",
+  "big_xy": [
+   0.5,
+   0.68
+  ],
+  "arrows": [
+   [
+    0.11,
+    0.44,
+    90
+   ]
+  ]
+ },
+ "sources": [
+  "https://www.marutisuzuki.com/corporate/media/press-releases/2026/february/maruti-suzuki-achieves-record-rail-dispatch (over 5.85 lakh vehicles by rail in CY2025, +18%; rail share ~26% in 2025 vs 5.1% in 2016; over 45 flexi deck rakes, each carrying around 260 vehicles per trip; 87,904 t CO2e and 68.7 million litres fuel saved)",
+  "https://www.businesstoday.in/amp/auto/story/maruti-suzuki-dispatches-record-585-lakh-vehicles-by-rail-in-2025-515304-2026-02-09 (confirms 5.85 lakh in 2025, 5.1% -> ~26%, 45 flexi deck rakes ~260 vehicles per trip)",
+  "https://www.marutisuzuki.com/corporate/media/press-releases/2014/march/indian-railways-and-maruti-suzuki-flag-off-indias-first-flexi-deck-auto-wagon-rake (flexi-deck BCACBM rake: 'height adjustable middle-deck', vehicles of multiple dimensions; covered roof, lockable doors, tamper-proof; 27 wagons)",
+  "https://www.business-standard.com/article/pti-stories/high-capacity-rake-to-transport-more-cars-114030501181_1.html (PTI: height adjustable middle-deck)",
+  "https://www.marutisuzuki.com/corporate/media/press-releases/2026/may/maruti-suzuki-crosses-3-million-cumulative-vehicle-dispatches-through-railways (3 million cumulative by rail; 26.5% of FY2025-26 dispatches)",
+  "https://www.autocarpro.in/news/maruti-suzuki-opens-indias-largest-automobile-railway-siding-at-manesar-plant-127037 (Manesar: India's largest automobile in-plant siding, 4.5 lakh vehicles/yr)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
