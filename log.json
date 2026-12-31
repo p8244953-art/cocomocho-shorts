@@ -1598,6 +1598,7 @@
   "sources": [
    "https://law.resource.org/pub/in/bis/irc/irc.gov.in.sp.116.2018.pdf (IRC:SP:116-2018, Indian Roads Congress, Guidelines for Design and Installation of Gabion Structures: 'rectangular box made from mechanically woven double twisted hexagonal mesh filled with rock or stones'; box sizes incl. 2x1x1 m; 'simple gravity retaining structure, which retains soil with its weight'; 'The porosity of gabions prevents the pore-water pressure development behind the walls'; porosity of filled box 'around 30-40%'; 'Assuming 35% porosity the density of gabion = 16.9 kN/cum' -> 2 m3 x 16.9 kN = 33.8 kN = about 3.4 t; more flexible than RCC wall, 'can tolerate high differential settlements without losing integrity'; mesh wire 2.7 mm zinc / Zn-Al coated)",
    "https://iitg.ac.in/arindam.dey/Invited%20Presentations/2025/Dey,%20CE504_IIT%20Mandi,%202025%20(Gabion).pdf (Dr Arindam Dey, IIT Guwahati, 2025: gabion = wire mesh box filled with crushed rock and cobbles; 'Advantageous for flexibility and material transportation to remote areas'; good at absorbing impact energy, used as rock fall barriers)"
-  ]
+  ],
+  "sheet": "Not updated: Claude Docs answered 'access denied' for Sheet 3cea1b09 from this scheduled session (readSheets refused), same as earlier runs."
  }
 ]
