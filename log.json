@@ -1571,5 +1571,33 @@
   ],
   "youtube_note": "Upload waited from 15:55 to 17:31 IST for the 24-h budget (4 attempts in the window at 15:55, 3 at 17:30); custom thumbnail set",
   "sheet": "Not updated: Claude Docs answered 'access denied' for Sheet 3cea1b09 from this scheduled session (readSheets refused)."
+ },
+ {
+  "date": "2026-12-31",
+  "time_ist": "23:00",
+  "run": "2026-12-31-s4",
+  "slot": 4,
+  "topic": "Why hill roads have stone-filled steel wire cages (gabion walls): double-twisted hexagonal mesh boxes (e.g. 2x1x1 m) filled with stones; a gravity wall that holds soil by its weight (~3.4 t per 2 m3 box at 35% porosity, 16.9 kN/m3); 30-40% voids let rain water drain so no water pressure builds behind; flexible, tolerates settlement where an RCC wall cracks (IRC:SP:116-2018; IIT Guwahati 2025)",
+  "title": "Gabion Wall Hill Road Secret 🏔️ | पत्थरों के ये जाल क्यों?! #shorts",
+  "status": "POSTED on YouTube (Eng Fact), Instagram and Facebook",
+  "length_s": 30.0,
+  "visuals": "4 original Eng Fact animations (hill road with stepped gabion wall; box filling with stones; rain water passing through the stones; concrete wall cracks vs gabion bends; runs/2026-12-31-s4/anim.py) + 2 INFO graphics (counter 3.4 t; steps water drain). Commons API still answered 429 at 22:52 IST.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 181 credits (~109,700 left), take 28.6 s",
+  "youtube": "https://www.youtube.com/shorts/9tFB2yYpvLw",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2026-12-31 23:00"
+  ],
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) verified",
+  "thumbnail": "custom thumbnail set",
+  "instagram": "https://www.instagram.com/reel/DhnxX5dsdAl/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18123937232094095",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1940872770606381",
+  "based_on": "Concrete highway dividers slope at the bottom / New Jersey barrier (4143 views)",
+  "why_viral": "Same family as our #1 winner 'concrete highway dividers slope at the bottom (New Jersey barrier)' (4143 views, 75% avg viewed, 21-day analytics 2026-12-10..30): a strange thing you SEE beside Indian roads - why is it there? Gabion walls line Himalayan / ghat roads (Uttarakhand, Himachal, Mumbai-Pune Expressway). Saturation check 2026-12-31 22:45 IST (Zapier YouTube search, region IN, hi, short): 'पहाड़ी सड़क पत्थर भरी जाली gabion wall क्यों' -> 1 Hindi Short (Civil Zone). Dropped: bamboo crash barrier (20+ Hindi Shorts), road studs / cat's eyes (20+), OHE zig-zag wire (18+), bridge bearings (5+, plus Fact_Toon 28 Dec), Marine Drive tetrapods (10+).",
+  "sources": [
+   "https://law.resource.org/pub/in/bis/irc/irc.gov.in.sp.116.2018.pdf (IRC:SP:116-2018, Indian Roads Congress, Guidelines for Design and Installation of Gabion Structures: 'rectangular box made from mechanically woven double twisted hexagonal mesh filled with rock or stones'; box sizes incl. 2x1x1 m; 'simple gravity retaining structure, which retains soil with its weight'; 'The porosity of gabions prevents the pore-water pressure development behind the walls'; porosity of filled box 'around 30-40%'; 'Assuming 35% porosity the density of gabion = 16.9 kN/cum' -> 2 m3 x 16.9 kN = 33.8 kN = about 3.4 t; more flexible than RCC wall, 'can tolerate high differential settlements without losing integrity'; mesh wire 2.7 mm zinc / Zn-Al coated)",
+   "https://iitg.ac.in/arindam.dey/Invited%20Presentations/2025/Dey,%20CE504_IIT%20Mandi,%202025%20(Gabion).pdf (Dr Arindam Dey, IIT Guwahati, 2025: gabion = wire mesh box filled with crushed rock and cobbles; 'Advantageous for flexibility and material transportation to remote areas'; good at absorbing impact energy, used as rock fall barriers)"
+  ]
  }
 ]
