@@ -1546,14 +1546,16 @@
   "slot": 3,
   "topic": "What closed freight trains carry: new cars in auto-carrier rakes (Maruti Suzuki flexi-deck BCACBM rakes on Indian Railways): around 260 vehicles per trip, height-adjustable middle deck fits vehicles of multiple dimensions; Maruti dispatched over 5.85 lakh vehicles by rail in 2025, ~26% of dispatches vs 5.1% in 2016 (Maruti Suzuki Feb 2026 + Mar 2014 releases, Business Today, PTI)",
   "title": "Car Carrier Train India 🚆 | बंद डिब्बों में क्या जाता है?! #shorts",
-  "status": "Instagram and Facebook POSTED; YouTube waiting for the 24-h upload budget (4 attempts in the last 24 h at 15:55 IST)",
+  "status": "POSTED on YouTube (Eng Fact), Instagram and Facebook",
   "length_s": 29.2,
   "visuals": "2 original Eng Fact animations (side view: closed auto-carrier train, walls turn see-through to show new cars on two levels; cutaway: middle deck rises, taller car drives in below; runs/2026-12-31-s3/anim.py) + 2 INFO graphics (counter 260 cars; compare 5% 2016 vs 26% 2025). Commons search answered 'too busy'/429 from 15:41 IST on.",
   "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 206 credits (~116,000 left); take 32.2 s, so the 'roof closed + lock' line was cut from the video (no speed change)",
-  "youtube": null,
-  "youtube_pending": true,
-  "youtube_attempts_ist": [],
-  "channel": "n/a yet",
+  "youtube": "https://www.youtube.com/shorts/Idaq-tFYAPk",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2026-12-31 17:31"
+  ],
+  "channel": "Eng Fact (UCK588er8Y9ms6PUUXMvuHcA) verified",
   "instagram": "https://www.instagram.com/reel/DhnAF4OhbYV/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
   "ig_media_id": "17943422007125737",
   "facebook": "Posted on Page engfact (1522858324241633), id 1745479163768582",
@@ -1566,6 +1568,8 @@
    "https://www.business-standard.com/article/pti-stories/high-capacity-rake-to-transport-more-cars-114030501181_1.html (PTI: height adjustable middle-deck)",
    "https://www.marutisuzuki.com/corporate/media/press-releases/2026/may/maruti-suzuki-crosses-3-million-cumulative-vehicle-dispatches-through-railways (3 million cumulative by rail; 26.5% of FY2025-26 dispatches)",
    "https://www.autocarpro.in/news/maruti-suzuki-opens-indias-largest-automobile-railway-siding-at-manesar-plant-127037 (Manesar: India's largest automobile in-plant siding, 4.5 lakh vehicles/yr)"
-  ]
+  ],
+  "youtube_note": "Upload waited from 15:55 to 17:31 IST for the 24-h budget (4 attempts in the window at 15:55, 3 at 17:30); custom thumbnail set",
+  "sheet": "Not updated: Claude Docs answered 'access denied' for Sheet 3cea1b09 from this scheduled session (readSheets refused)."
  }
 ]
