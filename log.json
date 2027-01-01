@@ -1600,5 +1600,37 @@
    "https://iitg.ac.in/arindam.dey/Invited%20Presentations/2025/Dey,%20CE504_IIT%20Mandi,%202025%20(Gabion).pdf (Dr Arindam Dey, IIT Guwahati, 2025: gabion = wire mesh box filled with crushed rock and cobbles; 'Advantageous for flexibility and material transportation to remote areas'; good at absorbing impact energy, used as rock fall barriers)"
   ],
   "sheet": "Not updated: Claude Docs answered 'access denied' for Sheet 3cea1b09 from this scheduled session (readSheets refused), same as earlier runs."
+ },
+ {
+  "date": "2027-01-01",
+  "time_ist": "08:02",
+  "run": "2027-01-01-s1",
+  "slot": 1,
+  "topic": "Why highway steel crash barriers are wavy (W-beam / metal beam crash barrier): 3 mm W-beam rail, 700 mm above ground, posts 1100 mm below ground at 2 m c/c (IRC:119-2015); semi-rigid: rail bends, posts move in the soil absorbing energy, vehicle redirected along the road (IRC, FHWA); corrugations add stiffness (Iowa DOT: thrie-beam with 3 corrugations is stiffer than W-beam)",
+  "title": "W Beam Crash Barrier Highway Secret 🛣️ | सड़क की रेलिंग लहरदार क्यों?! #shorts",
+  "status": "POSTED on Instagram and Facebook; YouTube upload throttled by Zapier (pending)",
+  "length_s": 29.7,
+  "visuals": "3 original Eng Fact animations (top view: car hits W-beam barrier and is steered back; 3D W-beam whose W cross-section lights up; cross-section: post tilts in soil, ravine behind; runs/2027-01-01-s1/anim.py) + 2 INFO graphics (compare 70 cm vs 110 cm; steps). Commons API answered 429 / empty to every search this morning.",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 415 credits (~109,340 left), take 31.3 s sped up 1.10x to fit 30 s",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_error": "youtube_upload_video: 'This action has been throttled without retry.' (Zapier) at 08:02 IST; not retried per runbook. Attempts in the prior 24 h were 3 (2026-12-31 12:18, 17:31, 23:00).",
+  "youtube_attempts_ist": [
+   "2027-01-01 08:02"
+  ],
+  "channel": "not checked (no upload)",
+  "thumbnail": "not set (no upload)",
+  "instagram": "https://www.instagram.com/reel/DhovPFlhBTR/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18104885189420648",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1916189172865082",
+  "based_on": "Why Highway Dividers Slope at the Bottom / New Jersey barrier (4424 views)",
+  "why_viral": "Same family as our #1 winner 'Why highway dividers slope at the bottom (New Jersey barrier)' (4424 views, 75% avg viewed, 21-day analytics 2026-12-11..31): a strange thing you SEE beside every Indian highway - why is it that shape? Saturation check 2027-01-01 07:50 IST (Zapier YouTube search, region IN, hi, short): 'हाईवे की लोहे की रेलिंग W shape क्यों होती है crash barrier' -> 0 Hindi explainer Shorts; 'सड़क किनारे लोहे की रेलिंग लहरदार क्यों' -> 0. Dropped: container twist locks (20+ Hindi Shorts in Dec), divider plants / anti-glare (20+).",
+  "sources": [
+   "https://law.resource.org/pub/in/bis/irc/irc.gov.in.119.2015.pdf (IRC:119-2015, Indian Roads Congress, Guidelines for Traffic Safety Barriers: 'Traffic Safety Barriers, also known as Crash Barriers'; classes Flexible / Semi-rigid [Steel beam type] / Rigid; blocked-out W beam: 'a 3 mm thick W beam rail element', 'The rail shall be 700 mm above the ground and 1100 mm below the ground, and shall be spaced at 2 m centre to centre'; semi-rigid: 'absorbing energy as the posts move in the ground upon impact', 'the errant vehicle is redirected along the travel path')",
+   "https://www.fhwa.dot.gov/guardrailsafety/guardrail101.pdf (US FHWA Guardrail 101: the guardrail face's 'function is always to redirect the vehicle back onto the roadway')",
+   "https://highways.dot.gov/safety/rwd/reduce-crash-severity/faqs-barriers-terminals-transitions-attenuators-and-bridge-railings (FHWA: strong-post W-beam acceptable from 27-3/4 in to 30 in above ground, i.e. about 70-76 cm; 12 gage W-beam)",
+   "https://iowadot.gov/design-manual/chapter-8-roadside-safety/8c-2-steel-beam-guardrail (Iowa DOT: 'semi-rigid barrier system consisting of connected lengths of corrugated steel rail', 'it still deflects (moves backwards) when impacted'; 'W-beam has two corrugations. Thrie-beam has three, making it the stiffer of the two types'; posts at 6 ft 3 in = 1.9 m)"
+  ],
+  "sheet": "Not updated: Claude Docs answered 'access denied' for Sheet 3cea1b09 from this scheduled session (readSheets refused), same as earlier runs."
  }
 ]
