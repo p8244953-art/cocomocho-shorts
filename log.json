@@ -1664,6 +1664,7 @@
    "https://nauticalknowhow.mysailingcourse.com/irpcs-international-rules-for-the-prevention-of-collisions-at-sea/annex-i-positioning-and-technical-details-of-lights-and-shapes (Annex I: 'Shapes shall be black'; 'a ball shall have a diameter of not less than 0.6 m'; vertical distance at least 1.5 m)",
    "https://en.wikipedia.org/wiki/Day_shapes (lead: day shapes signal a vessel's status by daylight; ball = anchored, 2 balls = not under command, 3 balls = aground)"
   ],
-  "note": "s1 (W-beam, youtube_pending) left pending: runbook rule (c) uploads a pending entry only in a run whose own Short could not be made."
+  "note": "s1 (W-beam, youtube_pending) left pending: runbook rule (c) uploads a pending entry only in a run whose own Short could not be made.",
+  "sheet": "Not updated: Claude Docs answered 'access denied' for Sheet 3cea1b09 from this scheduled session (readSheets refused), same as the s1 run"
  }
 ]
