@@ -1,0 +1,179 @@
+{
+ "title": "Bullet Train Noise Barrier Walls 🚄 | बुलेट ट्रेन के पुल पर दीवारें क्यों?! #shorts",
+ "hook_text": "बुलेट ट्रेन पुल पर दीवार क्यों?!",
+ "description": "Why the Mumbai-Ahmedabad bullet train viaduct has long concrete walls: noise barriers | बुलेट ट्रेन के पुल पर ये लंबी दीवारें क्यों लगी हैं?\n\nये नॉइज़ बैरियर हैं: हर पैनल 2 मीटर ऊँचा, 1 मीटर चौड़ा और करीब 830-840 किलो का कंक्रीट पैनल है।\nये पहियों और पटरी की आवाज़ और ट्रेन के हवा वाले (aerodynamic) शोर को रोकते हैं। शहरों के पास दीवार 3 मीटर है: 2 मीटर कंक्रीट के ऊपर 1 मीटर पारदर्शी पॉलीकार्बोनेट पैनल, ताकि यात्रियों को नज़ारा दिखे।",
+ "tags": [
+  "bullet train",
+  "noise barrier",
+  "Mumbai Ahmedabad bullet train",
+  "MAHSR",
+  "NHSRCL",
+  "bullet train viaduct",
+  "high speed rail India",
+  "engineering facts",
+  "hindi facts",
+  "बुलेट ट्रेन",
+  "नॉइज़ बैरियर",
+  "इंजीनियरिंग"
+ ],
+ "based_on": "Concrete highway divider slope / New Jersey barrier (4424 views, 75% avg viewed) + Trucks on Train Konkan RoRo (2558 views, 84%): a strange thing you SEE on a road/train - why is it there?",
+ "why_viral": "Same 'why is this wall/barrier there?' family as our #1 New Jersey barrier (4424 views) and the train winner RoRo (2558). Bullet train is India's top engineering news (24 Dec 2026: 378 km viaduct done). Saturation check 2027-01-01 22:50 IST (Zapier YouTube search, region IN, hi, short): 'bullet train track par deewar kyon noise barrier' -> 1 Hindi Short (Sep 2026). Dropped (8+ Hindi Shorts each): divider plants (20+), rumble strips (20+), flyover rubber bearings (12+), weep holes (10+), truck lift axle (20+), train wire zig-zag (25+), 970 t full-span girder (20+).",
+ "visuals": "3 original Eng Fact animations (a1: side view, bullet train races behind a row of 1 m x 2 m concrete panels on the viaduct; a2: cross-section, sound rings from the wheels bounce off the walls, houses beside stay quiet; a3: city stretch, 2 m concrete + 1 m see-through panel, houses below (last line); runs/2027-01-01-s4/anim.py) + 2 INFO graphics (counter 830 kg; compare 2 m vs 3 m). Commons API answered 429 to every download 17:20-17:32 UTC.",
+ "photos": [],
+ "clips": [
+  {
+   "id": "a1",
+   "commons": "File:Eng Fact animation - bullet train racing along an elevated viaduct behind a row of 2 m concrete noise barrier panels (illustration)",
+   "start": 0,
+   "dur": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a1.mp4",
+   "representative": true
+  },
+  {
+   "id": "a2",
+   "commons": "File:Eng Fact animation - cross-section of a bullet train viaduct, sound waves from the wheels bounce back off the noise barrier walls (illustration)",
+   "start": 0,
+   "dur": 9,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a2.mp4",
+   "representative": true
+  },
+  {
+   "id": "a3",
+   "commons": "File:Eng Fact animation - bullet train viaduct in a city, concrete noise barrier with a see-through panel on top, houses below (illustration)",
+   "start": 0,
+   "dur": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a3.mp4",
+   "representative": true
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "बुलेट ट्रेन के पुल पर ये लंबी दीवारें क्यों लगी हैं?",
+   "cap": "2 लाख से ज़्यादा लग चुकीं!",
+   "shot": "a1",
+   "clip_from": 0.0,
+   "arrows": [
+    [
+     0.35,
+     0.6,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये शोर रोकने वाली दीवारें हैं, नॉइज़ बैरियर!",
+   "cap": "नाम: नॉइज़ बैरियर",
+   "shot": "a2",
+   "clip_from": 0.0,
+   "arrows": [
+    [
+     0.2,
+     0.44,
+     0
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "spoken": "हर पैनल दो मीटर ऊँचा, और करीब आठ सौ तीस किलो का!",
+   "cap": "2 मीटर ऊँचा, 1 मीटर चौड़ा",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 830,
+    "unit": "किलो",
+    "label": "एक कंक्रीट पैनल का वज़न",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "पहियों की आवाज़ और हवा का शोर, ये दीवार रोक देती है।",
+   "cap": "पहिए + हवा का शोर",
+   "shot": "a2",
+   "clip_from": 3.0
+  },
+  {
+   "id": 6,
+   "spoken": "शहर के पास दीवार तीन मीटर, ऊपर पारदर्शी, ताकि नज़ारा दिखे।",
+   "cap": "ऊपर 1 मीटर पारदर्शी",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "खुले इलाके में",
+     2
+    ],
+    "b": [
+     "शहर के पास",
+     3
+    ],
+    "unit": "मीटर"
+   }
+  },
+  {
+   "id": 7,
+   "spoken": "तो ये दीवार शोर रोकती है, नज़ारा नहीं! रोज़ ऐसे राज़ खोलते हैं, वीडियो को लाइक करो, कमेंट में बताओ अगला राज़ किसका खोलें, और अभी फ़ॉलो करो!",
+   "cap": "शोर रुका, नज़ारा नहीं!",
+   "shot": "a3",
+   "clip_from": 1.0
+  }
+ ],
+ "thumb": {
+  "shot": "a1",
+  "t": 0.2,
+  "zoom": 1.0,
+  "center": [
+   0.5,
+   0.55
+  ],
+  "top": "बुलेट ट्रेन",
+  "main": [
+   "पुल पर ये",
+   "दीवार क्यों?!"
+  ],
+  "big": "830 किलो का पैनल!",
+  "big_xy": [
+   0.5,
+   0.7
+  ],
+  "arrows": [
+   [
+    0.42,
+    0.56,
+    0
+   ]
+  ]
+ },
+ "sources": [
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=2087395 (PIB, 23 Dec 2024: 'Each barrier measures 2 metres in height and 1 metre in width'; 'approximately 830-840 kg'; mitigate 'aerodynamic noise' and 'the sound generated by the wheels running along the tracks'; 'taller noise barriers of 3 metres' in residential/urban areas with 'an additional 1-metre translucent polycarbonate panel above the 2-metre concrete barrier'; 206,000 barriers along 103 km of viaduct)",
+  "https://nhsrcl.in/en/media/press-release/200000-noise-barriers-installed-along-100-km-viaduct-mumbai-ahmedabad-bullet (NHSRCL: same figures; 200,000+ barriers installed)",
+  "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/mumbai-ahmedabad-bullet-train-175000-noise-barriers-installed/62252 (Construction World, Sep 2024: concrete panels 2 m tall from rail level, 1 m wide, 830-840 kg; 'around 2,000 noise barriers on both sides' per km; 1 m translucent polycarbonate on top in urban areas)",
+  "https://www.tribuneindia.com/news/business/200000-noise-barriers-installed-along-viaduct-of-mumbai-ahmedabad-bullet-train-corridor (Tribune: 200,000 noise barriers installed)",
+  "https://www.aninews.in/news/national/general-news/mumbai-ahmedabad-bullet-train-sees-378-km-of-viaduct-19-bridges-and-4-tunnels-completed-railway-minister-vaishnaw20261224084253/ (ANI, 24 Dec 2026: 378 km of viaduct completed; news hook)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
