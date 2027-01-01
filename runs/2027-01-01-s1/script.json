@@ -1,0 +1,180 @@
+{
+ "title": "W Beam Crash Barrier Highway Secret 🛣️ | सड़क की रेलिंग लहरदार क्यों?! #shorts",
+ "hook_text": "ये रेलिंग लहरदार क्यों?!",
+ "description": "Why highway steel crash barriers (W-beam / metal beam crash barrier, IRC:119-2015) have a wavy W shape | हाईवे की लोहे की रेलिंग लहरदार क्यों होती है?\n\nइसे डब्ल्यू-बीम कहते हैं: सिर्फ 3 मिमी मोटी स्टील, पर इसके मोड़ इसे सख़्त बनाते हैं। रेलिंग ज़मीन से करीब 70 सेमी ऊँची, खंभे हर 2 मीटर पर और ज़मीन में 1.1 मीटर गहरे।\nटक्कर में रेलिंग मुड़ती है, खंभे मिट्टी में खिसककर झटका सोखते हैं, और कार वापस सड़क की तरफ़ मुड़ जाती है।",
+ "tags": [
+  "W beam crash barrier",
+  "metal beam crash barrier",
+  "highway guardrail",
+  "crash barrier india",
+  "guard rail",
+  "road safety engineering",
+  "IRC 119",
+  "civil engineering",
+  "engineering facts",
+  "hindi facts",
+  "हाईवे रेलिंग",
+  "सड़क सुरक्षा"
+ ],
+ "why_viral": "Same family as our #1 winner 'Why highway dividers slope at the bottom (New Jersey barrier)' (4424 views, 75% avg viewed, 21-day analytics 2026-12-11..31): a strange thing you SEE beside every Indian highway - why is it that shape? Saturation check 2027-01-01 07:50 IST (Zapier YouTube search, region IN, hi, short): 'हाईवे की लोहे की रेलिंग W shape क्यों होती है crash barrier' -> 0 Hindi explainer Shorts; 'सड़क किनारे लोहे की रेलिंग लहरदार क्यों' -> 0. Dropped: container twist locks (20+ Hindi Shorts in Dec), divider plants / anti-glare (20+).",
+ "based_on": "Why Highway Dividers Slope at the Bottom / New Jersey barrier (4424 views)",
+ "visuals": "3 original Eng Fact animations (top view: car hits W-beam barrier and is steered back; 3D W-beam whose W cross-section lights up; cross-section: post tilts in soil, ravine behind; runs/2027-01-01-s1/anim.py) + 2 INFO graphics (compare 70 cm vs 110 cm; steps). Commons API answered 429 / empty to every search this morning.",
+ "photos": [],
+ "clips": [
+  {
+   "id": "a1",
+   "commons": "File:Eng Fact animation - top view, a car drifts into a W-beam highway crash barrier beside a ravine, the rail bends and steers it back onto the road (illustration)",
+   "start": 0,
+   "dur": 16,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a1.mp4",
+   "representative": true
+  },
+  {
+   "id": "a2",
+   "commons": "File:Eng Fact animation - 3D W-beam steel rail on a post, its W-shaped cross-section lights up (illustration)",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a2.mp4",
+   "representative": true
+  },
+  {
+   "id": "a3",
+   "commons": "File:Eng Fact animation - cross-section, a car slides into the barrier, the post tilts in the soil and the car is pushed back (illustration)",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a3.mp4",
+   "representative": true
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "हाईवे की ये लोहे की रेलिंग लहरदार क्यों होती है?",
+   "cap": "सिर्फ 3 मिमी मोटी स्टील!",
+   "shot": "a1",
+   "clip_from": 1.2,
+   "arrows": [
+    [
+     0.76,
+     0.33,
+     0
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "इसे डब्ल्यू बीम कहते हैं, ये मोड़ इसे सख़्त बनाते हैं।",
+   "cap": "W जैसे मोड़ = ताक़त",
+   "shot": "a2",
+   "clip_from": 1.4,
+   "arrows": [
+    [
+     0.23,
+     0.46,
+     180
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "spoken": "रेलिंग सत्तर सेंटीमीटर ऊँची, पर खंभा एक मीटर से गहरा!",
+   "cap": "हर 2 मीटर पर खंभा",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "ज़मीन के ऊपर",
+     70
+    ],
+    "b": [
+     "ज़मीन के अंदर",
+     110
+    ],
+    "unit": "सेमी"
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "कार टकराए तो रेलिंग मुड़ती है, टूटती नहीं, खंभे झटका सोखते हैं।",
+   "cap": "खंभा मिट्टी में खिसकता है",
+   "shot": "a3",
+   "clip_from": 1.0
+  },
+  {
+   "id": 5,
+   "spoken": "फिर ये कार को वापस सड़क पर मोड़ देती है।",
+   "cap": "रोकती नहीं, मोड़ती है",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "कार टकराई",
+     "रेलिंग मुड़ी",
+     "खंभे ने झटका सोखा",
+     "कार वापस सड़क पर"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "यही लहरदार रेलिंग कार को खाई में गिरने से बचाती है! रोज़ ऐसे राज़ खोलते हैं, वीडियो को लाइक करो, कमेंट में बताओ अगला राज़ किसका खोलें, और अभी फ़ॉलो करो!",
+   "cap": "लहर = खाई से बचाव!",
+   "shot": "a1",
+   "clip_from": 5.6
+  }
+ ],
+ "thumb": {
+  "shot": "a1",
+  "t": 4.4,
+  "zoom": 1.5,
+  "center": [
+   0.66,
+   0.62
+  ],
+  "top": "हाईवे का राज़",
+  "main": [
+   "ये रेलिंग",
+   "लहरदार क्यों?!"
+  ],
+  "big": "3 मिमी स्टील!",
+  "big_xy": [
+   0.5,
+   0.55
+  ],
+  "arrows": [
+   [
+    0.7,
+    0.67,
+    180
+   ]
+  ]
+ },
+ "sources": [
+  "https://law.resource.org/pub/in/bis/irc/irc.gov.in.119.2015.pdf (IRC:119-2015, Indian Roads Congress, Guidelines for Traffic Safety Barriers: 'Traffic Safety Barriers, also known as Crash Barriers'; classes Flexible / Semi-rigid [Steel beam type] / Rigid; blocked-out W beam: 'a 3 mm thick W beam rail element', 'The rail shall be 700 mm above the ground and 1100 mm below the ground, and shall be spaced at 2 m centre to centre'; semi-rigid: 'absorbing energy as the posts move in the ground upon impact', 'the errant vehicle is redirected along the travel path')",
+  "https://www.fhwa.dot.gov/guardrailsafety/guardrail101.pdf (US FHWA Guardrail 101: the guardrail face's 'function is always to redirect the vehicle back onto the roadway')",
+  "https://highways.dot.gov/safety/rwd/reduce-crash-severity/faqs-barriers-terminals-transitions-attenuators-and-bridge-railings (FHWA: strong-post W-beam acceptable from 27-3/4 in to 30 in above ground, i.e. about 70-76 cm; 12 gage W-beam)",
+  "https://iowadot.gov/design-manual/chapter-8-roadside-safety/8c-2-steel-beam-guardrail (Iowa DOT: 'semi-rigid barrier system consisting of connected lengths of corrugated steel rail', 'it still deflects (moves backwards) when impacted'; 'W-beam has two corrugations. Thrie-beam has three, making it the stiffer of the two types'; posts at 6 ft 3 in = 1.9 m)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
