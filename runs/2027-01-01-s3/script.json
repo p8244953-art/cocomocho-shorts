@@ -1,0 +1,168 @@
+{
+ "title": "Ship Black Ball Day Shape Meaning 🚢 | जहाज़ पर काला गोला क्यों?! #shorts",
+ "hook_text": "जहाज़ पर काला गोला क्यों?!",
+ "description": "Why ships hang black balls on the mast (COLREG day shapes: anchor ball, not under command, aground) | जहाज़ पर काला गोला क्यों लटकाते हैं?\n\nये समुद्री नियम (COLREG) का दिन का सिग्नल है: एक काला गोला = जहाज़ लंगर डालकर खड़ा है।\nदो गोले = जहाज़ अपने काबू में नहीं (इंजन/स्टीयरिंग खराब), तीन गोले = जहाज़ ज़मीन पर अटका है। गोला काला और कम से कम 0.6 मीटर का होता है।",
+ "tags": [
+  "ship day shapes",
+  "anchor ball",
+  "black ball on ship",
+  "COLREG",
+  "not under command",
+  "ship signals",
+  "merchant navy",
+  "marine engineering",
+  "engineering facts",
+  "hindi facts",
+  "जहाज़ का गोला",
+  "समुद्री नियम"
+ ],
+ "based_on": "Rat Guard on Ship Ropes Explained (1546 views, 70% avg viewed) / Sacrificial Zinc Anode on ship hull (1480 views)",
+ "why_viral": "Same family as our winners Rat Guard on ship ropes (1546 views, 70%) and Zinc anode on ship hull (1480): a strange thing you SEE on a ship - why is it there? Saturation check 2027-01-01 15:40 IST (Zapier YouTube search, region IN, hi, short): 'जहाज़ पर काले गोले क्यों लटकाते हैं' -> 0 Hindi Shorts on day shapes (results were unrelated). Dropped: train wheel sand (25+ Hindi Shorts, several this week); Azipod (1 Hindi Short, but no visuals without Commons).",
+ "visuals": "2 original Eng Fact animations (a1: cargo ship at anchor with one black ball on the foremast, anchor chain, waves; a2: same ship drifting with two black balls, a small boat turns away; runs/2027-01-01-s3/anim.py) + 2 INFO graphics (counter 60 cm; steps 1/2/3 balls). Commons API answered 429 to every request this afternoon (10:10-10:30 UTC).",
+ "photos": [],
+ "clips": [
+  {
+   "id": "a1",
+   "commons": "File:Eng Fact animation - cargo ship at anchor, one black ball hangs on the foremast, anchor chain from the bow (illustration)",
+   "start": 0,
+   "dur": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a1.mp4",
+   "representative": true
+  },
+  {
+   "id": "a2",
+   "commons": "File:Eng Fact animation - ship drifting with two black balls in a vertical line, a small boat turns away (illustration)",
+   "start": 0,
+   "dur": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a2.mp4",
+   "representative": true
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "समंदर में खड़े जहाज़ पर ये काला गोला क्यों लटकता है?",
+   "cap": "ये सजावट नहीं, सिग्नल है!",
+   "shot": "a1",
+   "clip_from": 0.0,
+   "arrows": [
+    [
+     0.37,
+     0.385,
+     180
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "एक गोला मतलब, जहाज़ ने लंगर डाला है।",
+   "cap": "1 गोला = लंगर डाला",
+   "shot": "a1",
+   "clip_from": 3.5,
+   "arrows": [
+    [
+     0.24,
+     0.6,
+     180
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "spoken": "नियम है, गोला काला और कम से कम साठ सेंटीमीटर चौड़ा!",
+   "cap": "दूर से दिखे, इसलिए काला",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 60,
+    "unit": "सेमी",
+    "label": "गोला कम से कम इतना चौड़ा",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "दो गोले? इंजन या स्टीयरिंग खराब, इससे दूर रहो!",
+   "cap": "2 गोले = जहाज़ बेकाबू",
+   "shot": "a2",
+   "clip_from": 0.5,
+   "arrows": [
+    [
+     0.37,
+     0.4,
+     180
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "spoken": "और तीन गोले, मतलब जहाज़ ज़मीन पर अटक गया है!",
+   "cap": "3 गोले = ज़मीन पर अटका",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "1 गोला = लंगर",
+     "2 गोले = बेकाबू",
+     "3 गोले = अटका"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "तो गोले गिनो, हाल समझो! रोज़ ऐसे राज़ खोलते हैं, वीडियो को लाइक करो, कमेंट में बताओ अगला राज़ किसका खोलें, और अभी फ़ॉलो करो!",
+   "cap": "गोले गिनो, हाल समझो!",
+   "shot": "a1",
+   "clip_from": 8.0
+  }
+ ],
+ "thumb": {
+  "shot": "a1",
+  "t": 1.0,
+  "zoom": 1.3,
+  "center": [
+   0.385,
+   0.342
+  ],
+  "top": "समुद्र का राज़",
+  "main": [
+   "जहाज़ पर",
+   "काला गोला क्यों?!"
+  ],
+  "big": "60 सेमी का गोला!",
+  "big_xy": [
+   0.5,
+   0.68
+  ],
+  "arrows": [
+   [
+    0.46,
+    0.55,
+    180
+   ]
+  ]
+ },
+ "sources": [
+  "https://www.govinfo.gov/content/pkg/USCODE-2007-title33/html/USCODE-2007-title33-chap34-subchapI-partC-sec2030.htm (Rule 30: at anchor 'in the fore part, an all-round white light or one ball'; aground 'three balls in a vertical line')",
+  "https://cultofsea.com/colregs/part-c-lights-and-shapes-rules-20-31/rule-30-anchored-vessels-and-vessels-aground (COLREG Rule 30: '(i) in the fore part, an all-round white light or one ball'; '(ii) three balls in a vertical line')",
+  "https://www.law.cornell.edu/cfr/text/33/83.27 (Rule 27 not under command: 'Two balls or similar shapes in a vertical line'; restricted in ability to manoeuvre: ball, diamond, ball)",
+  "https://nauticalknowhow.mysailingcourse.com/irpcs-international-rules-for-the-prevention-of-collisions-at-sea/rule-27-vessel-not-under-command-or-restricted-in-their-ability-to-manoeuvre/ (Rule 27 'two balls or similar shapes in a vertical line'; not under command = cannot manoeuvre due to e.g. engine or steerage failure)",
+  "https://nauticalknowhow.mysailingcourse.com/irpcs-international-rules-for-the-prevention-of-collisions-at-sea/annex-i-positioning-and-technical-details-of-lights-and-shapes (Annex I: 'Shapes shall be black'; 'a ball shall have a diameter of not less than 0.6 m'; vertical distance at least 1.5 m)",
+  "https://en.wikipedia.org/wiki/Day_shapes (lead: day shapes signal a vessel's status by daylight; ball = anchored, 2 balls = not under command, 3 balls = aground)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
