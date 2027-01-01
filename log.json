@@ -1632,5 +1632,38 @@
    "https://iowadot.gov/design-manual/chapter-8-roadside-safety/8c-2-steel-beam-guardrail (Iowa DOT: 'semi-rigid barrier system consisting of connected lengths of corrugated steel rail', 'it still deflects (moves backwards) when impacted'; 'W-beam has two corrugations. Thrie-beam has three, making it the stiffer of the two types'; posts at 6 ft 3 in = 1.9 m)"
   ],
   "sheet": "Not updated: Claude Docs answered 'access denied' for Sheet 3cea1b09 from this scheduled session (readSheets refused), same as earlier runs."
+ },
+ {
+  "date": "2027-01-01",
+  "time_ist": "15:50",
+  "run": "2027-01-01-s3",
+  "slot": 3,
+  "topic": "Why ships hang black balls on the mast (COLREG day shapes): one ball in the fore part = at anchor (Rule 30); two balls in a vertical line = not under command, e.g. engine or steering failure (Rule 27); three balls = aground (Rule 30); shapes black, ball at least 0.6 m diameter (Annex I)",
+  "title": "Ship Black Ball Day Shape Meaning 🚢 | जहाज़ पर काला गोला क्यों?! #shorts",
+  "status": "POSTED on YouTube (Eng Fact), Instagram and Facebook",
+  "length_s": 30.1,
+  "visuals": "2 original Eng Fact animations (a1: cargo ship at anchor with one black ball on the foremast, anchor chain, waves; a2: same ship drifting with two black balls, a small boat turns away; runs/2027-01-01-s3/anim.py) + 2 INFO graphics (counter 60 cm; steps 1/2/3 balls). Commons API answered 429 to every request this afternoon (10:10-10:30 UTC).",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 358 credits (~104,100 left), take 28.7 s, no speed change",
+  "youtube": "https://www.youtube.com/shorts/hG77-Df3i5I",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2027-01-01 15:49"
+  ],
+  "channel": "UCK588er8Y9ms6PUUXMvuHcA (Eng Fact) verified via videos.list snippet",
+  "thumbnail": "set (youtube_update_video_thumbnail OK)",
+  "instagram": "https://www.instagram.com/reel/DhpklfFNk9D/ (first try 'still processing', not on new_media after 2 min; second try posted; one Reel only; username eng_fact_ verified)",
+  "ig_media_id": "18397534753224371",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1211253164809412",
+  "based_on": "Rat Guard on Ship Ropes Explained (1546 views, 70% avg viewed) / Sacrificial Zinc Anode on ship hull (1480 views)",
+  "why_viral": "Same family as our winners Rat Guard on ship ropes (1546 views, 70%) and Zinc anode on ship hull (1480): a strange thing you SEE on a ship - why is it there? Saturation check 2027-01-01 15:40 IST (Zapier YouTube search, region IN, hi, short): 'जहाज़ पर काले गोले क्यों लटकाते हैं' -> 0 Hindi Shorts on day shapes (results were unrelated). Dropped: train wheel sand (25+ Hindi Shorts, several this week); Azipod (1 Hindi Short, but no visuals without Commons).",
+  "sources": [
+   "https://www.govinfo.gov/content/pkg/USCODE-2007-title33/html/USCODE-2007-title33-chap34-subchapI-partC-sec2030.htm (Rule 30: at anchor 'in the fore part, an all-round white light or one ball'; aground 'three balls in a vertical line')",
+   "https://cultofsea.com/colregs/part-c-lights-and-shapes-rules-20-31/rule-30-anchored-vessels-and-vessels-aground (COLREG Rule 30: '(i) in the fore part, an all-round white light or one ball'; '(ii) three balls in a vertical line')",
+   "https://www.law.cornell.edu/cfr/text/33/83.27 (Rule 27 not under command: 'Two balls or similar shapes in a vertical line'; restricted in ability to manoeuvre: ball, diamond, ball)",
+   "https://nauticalknowhow.mysailingcourse.com/irpcs-international-rules-for-the-prevention-of-collisions-at-sea/rule-27-vessel-not-under-command-or-restricted-in-their-ability-to-manoeuvre/ (Rule 27 'two balls or similar shapes in a vertical line'; not under command = cannot manoeuvre due to e.g. engine or steerage failure)",
+   "https://nauticalknowhow.mysailingcourse.com/irpcs-international-rules-for-the-prevention-of-collisions-at-sea/annex-i-positioning-and-technical-details-of-lights-and-shapes (Annex I: 'Shapes shall be black'; 'a ball shall have a diameter of not less than 0.6 m'; vertical distance at least 1.5 m)",
+   "https://en.wikipedia.org/wiki/Day_shapes (lead: day shapes signal a vessel's status by daylight; ball = anchored, 2 balls = not under command, 3 balls = aground)"
+  ],
+  "note": "s1 (W-beam, youtube_pending) left pending: runbook rule (c) uploads a pending entry only in a run whose own Short could not be made."
  }
 ]
