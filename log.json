@@ -1733,5 +1733,37 @@
    "https://www.marineinsight.com/shipping-news/worlds-largest-container-ship-docks-at-vizhinjam-port-in-historic-first/ (same: 399.9 m x 61.3 m, 24,346 TEU, docked 9 June 2025)"
   ],
   "sheet": "Not updated: Claude Docs answered 'access denied' for Sheet 3cea1b09 from this scheduled session (readSheets refused), same as earlier runs."
+ },
+ {
+  "date": "2027-01-02",
+  "time_ist": "15:59",
+  "run": "2027-01-02-s3",
+  "slot": 3,
+  "topic": "Why roads have small glowing 'buttons' (cat's eyes / road studs): Percy Shaw patented Catseyes in 1934 (Calderdale Museums; Wikipedia patents 436,290 and 457,536); rubber cushion closes like an eyelid over the glass when a tyre runs over it, keeping it clean with rainwater; they reflect the car's own headlights; NHAI fitting solar road studs on bridges, flyovers, median openings for fog (Deccan Herald, 21 Dec 2026)",
+  "title": "Cat's Eye Road Studs Explained 🛣️ | सड़क पर ये चमकते बटन क्यों?! #shorts",
+  "status": "POSTED on YouTube (Eng Fact), Instagram and Facebook",
+  "length_s": 29.8,
+  "visuals": "3 original Eng Fact animations (a1: night drive, rows of road studs light up in the headlights; a2: cut-away, tyre rolls over a cat's eye, rubber dome sinks and the glass is wiped clean; a3: headlight beam to the stud and straight back to the driver, then fog, solar studs blinking; runs/2027-01-02-s3/anim.py) + 2 INFO graphics (counter 1934; steps). Commons API answered 429 to every request this afternoon (10:20-10:40 UTC).",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 405 credits (~101,660 left), take 33.2 s sped up ~1.165x (atempo 1.12 then 1.04) to fit 30 s",
+  "youtube": "https://www.youtube.com/shorts/24_lgovtaWA",
+  "youtube_pending": false,
+  "youtube_attempts_ist": [
+   "2027-01-02 15:58"
+  ],
+  "channel": "UCK588er8Y9ms6PUUXMvuHcA (Eng Fact) verified via videos.list snippet",
+  "thumbnail": "set (youtube_update_video_thumbnail OK)",
+  "instagram": "https://www.instagram.com/reel/DhsKkGDhQPi/ (first try 'still processing', not on new_media after 2 min; second try posted; new_media shows it once, username eng_fact_)",
+  "ig_media_id": "18051718478843341",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1180233761383764",
+  "based_on": "Why highway dividers slope at the bottom (4545 views, 75% avg viewed, top video of 21-day analytics 2026-12-12..2027-01-01): a strange part you SEE on an Indian road - why is it there?",
+  "why_viral": "Same 'strange road part' family as our #1 video New Jersey barrier (4545 views) and the road-safety series. Fresh India news hook: NHAI fog drive, solar road studs being fitted on bridges, flyovers, median openings (Deccan Herald, 21 Dec 2026), peak fog season now. Saturation check 2027-01-02 15:45 IST (Zapier YouTube search, region IN, hi, short): 'सड़क पर चमकने वाले बटन क्यों road stud cat eye' -> 1 Hindi Short on cat's eyes; rumble strips query -> 0; anti-glare divider plants had 2 recent Shorts (kept for later).",
+  "sources": [
+   "https://museums.calderdale.gov.uk/explore/famous-figures/percy-shaw (Percy Shaw 'patented his invention as Catseyes in 1934'; rubber cushion 'closed like an eyelid over the glass stud when a car tyre ran over it'; 'the reflective stud was kept clean')",
+   "https://en.wikipedia.org/wiki/Cat%27s_eye_(road) (lead: 'In 1934, he patented his invention (patents Nos. 436,290 and 457,536)'; rubber wiper cleans the reflectors as they sink; base holds rainwater; valuable in fog)",
+   "https://www.deccanherald.com/india/nhai-launches-nationwide-drive-to-curb-fog-related-highway-accidents-4262332 (21 Dec 2026: 'Solar road studs are being fitted on bridges, flyovers, built-up areas, median openings' as per IRC guidelines)",
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=2204143 (MoRTH 15 Dec 2025 fog measures: 'reinstalling missing/damaged road signs and road studs')"
+  ],
+  "engine_change": "fmt_num: info counter with \"year\": true shows 1934, not 1,934",
+  "sheet": "Not updated: Claude Docs answered 'access denied' for Sheet 3cea1b09 from this scheduled session (readSheets refused), same as earlier runs."
  }
 ]
