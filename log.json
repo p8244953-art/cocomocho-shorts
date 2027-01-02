@@ -1765,5 +1765,36 @@
   ],
   "engine_change": "fmt_num: info counter with \"year\": true shows 1934, not 1,934",
   "sheet": "Not updated: Claude Docs answered 'access denied' for Sheet 3cea1b09 from this scheduled session (readSheets refused), same as earlier runs."
+ },
+ {
+  "date": "2027-01-02",
+  "time_ist": "22:58",
+  "run": "2027-01-02-s4",
+  "slot": 4,
+  "topic": "Why a ship's lifeboat hangs slanted, nose-down at the stern (free-fall lifeboat): hook releases, it slides down the angled ramp, enters bow-first and the headway carries it clear of the ship; seats face backward so the back takes the deceleration; mandatory on bulk carriers since 1 July 2006 (SOLAS III/31); Norsafe GES50 MKIII manned record drop 40 m with 10 people, 25 June 2015 (gCaptain, Maritime Executive)",
+  "title": "Free Fall Lifeboat Explained 🚢 | जहाज़ की ये नाव तिरछी क्यों?! #shorts",
+  "status": "YouTube throttled (pending); POSTED on Instagram and Facebook",
+  "length_s": 29.6,
+  "visuals": "2 original Eng Fact animations (a1: ship's stern, free-fall lifeboat on its slanted ramp slides, falls nose-first, splashes and motors away; a2: cut-away, backward-facing seats, the impact pushes people into the seat backs; runs/2027-01-02-s4/anim.py) + 2 INFO graphics (steps; counter 40 m). Commons API answered 429 to every request this evening (17:13-17:30 UTC).",
+  "voice": "ElevenLabs Samay (SgjhfihPlST9xrf1Z8gG, eleven_v4), 1 take, 411 credits (~101,250 left), take 32.7 s sped up ~1.16x (atempo 1.11 then 1.045) to fit 30 s",
+  "youtube": null,
+  "youtube_pending": true,
+  "youtube_error": "youtube_upload_video: 'This action has been throttled without retry.' (Zapier), 2027-01-02 22:52 IST; not retried per runbook",
+  "youtube_attempts_ist": [
+   "2027-01-02 22:52"
+  ],
+  "channel": "n/a (upload throttled)",
+  "instagram": "https://www.instagram.com/reel/Dhs6Ez5Mk5B/ (first try 'still processing', not on new_media after 2 min; second try posted; new_media shows it once, username eng_fact_)",
+  "ig_media_id": "18106680686391824",
+  "facebook": "Posted on Page engfact (1522858324241633), id 1022706883853875",
+  "based_on": "Why tugboats/ships hang old tyres on their sides (2263 views) and ship rat guards (1770 views), 21-day analytics 2026-12-12..2027-01-01: a strange part you SEE on a ship - why is it there?",
+  "why_viral": "Same 'strange ship part' family as our #3 and #4 videos (tyre fenders 2263, rat guards 1770). Everyone who sees a ship photo notices the orange boat hanging nose-down at the stern. Saturation check 2027-01-02 22:45 IST (Zapier YouTube search, region IN, hi, short): 'जहाज़ की लाइफबोट उल्टी क्यों freefall lifeboat' -> 1 Hindi result, not about free-fall; 'free fall lifeboat hindi' -> 2 Hindi Shorts asking the question (rest English/training clips). Tetrapods dropped: 20+ Hindi Shorts.",
+  "sources": [
+   "https://www.steamshipmutual.com/publications/articles/bulk_solasamends0606 (SOLAS III/31: free-fall lifeboats mandatory on bulk carriers from 1 July 2006)",
+   "https://casualnavigation.com/what-types-of-lifeboats-are-used-on-ships/ (release hook, gravity, angular rails give headway to run clear, land bow-first, seats face backwards so the back takes the deceleration)",
+   "https://www.wartsila.com/encyclopedia/term/free-fall-lifeboat (slides from a ramp, hits the water well away with a high positive forward motion)",
+   "https://gcaptain.com/watch-manned-free-fall-lifeboat-world-record-drop-40-meters-up (Norsafe GES50 MKIII, 40 m, 10 persons, 25 June 2015)",
+   "https://maritime-executive.com/article/world-record-drop-for-manned-lifeboat (same record, 40 m / 131 ft, 10 people)"
+  ]
  }
 ]
