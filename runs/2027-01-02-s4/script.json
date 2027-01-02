@@ -1,0 +1,160 @@
+{
+ "title": "Free Fall Lifeboat Explained 🚢 | जहाज़ की ये नाव तिरछी क्यों?! #shorts",
+ "hook_text": "ये नाव तिरछी क्यों?!",
+ "tags": [
+  "free fall lifeboat",
+  "freefall lifeboat",
+  "lifeboat",
+  "ship lifeboat",
+  "ship facts",
+  "merchant navy",
+  "SOLAS",
+  "Norsafe",
+  "engineering facts",
+  "hindi facts",
+  "जहाज़",
+  "लाइफबोट",
+  "इंजीनियरिंग"
+ ],
+ "based_on": "Why tugboats/ships hang old tyres on their sides (2263 views) and ship rat guards (1770 views), 21-day analytics 2026-12-12..2027-01-01: a strange part you SEE on a ship - why is it there?",
+ "why_viral": "Same 'strange ship part' family as our #3 and #4 videos (tyre fenders 2263, rat guards 1770). Everyone who sees a ship photo notices the orange boat hanging nose-down at the stern. Saturation check 2027-01-02 22:45 IST (Zapier YouTube search, region IN, hi, short): 'जहाज़ की लाइफबोट उल्टी क्यों freefall lifeboat' -> 1 Hindi result, not about free-fall; 'free fall lifeboat hindi' -> 2 Hindi Shorts asking the question (rest English/training clips). Tetrapods dropped: 20+ Hindi Shorts.",
+ "visuals": "2 original Eng Fact animations (a1: ship's stern, free-fall lifeboat on its slanted ramp slides, falls nose-first, splashes and motors away; a2: cut-away, backward-facing seats, the impact pushes people into the seat backs; runs/2027-01-02-s4/anim.py) + 2 INFO graphics (steps; counter 40 m). Commons API answered 429 to every request this evening (17:13-17:30 UTC).",
+ "photos": [],
+ "clips": [
+  {
+   "id": "a1",
+   "commons": "File:Eng Fact animation - ship's stern, free-fall lifeboat slides down its ramp, falls nose-first and motors away (illustration)",
+   "start": 0,
+   "dur": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a1.mp4",
+   "representative": true
+  },
+  {
+   "id": "a2",
+   "commons": "File:Eng Fact animation - cut-away of a free-fall lifeboat, backward-facing seats take the impact (illustration)",
+   "start": 0,
+   "dur": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a2.mp4",
+   "representative": true
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "जहाज़ की ये नाव तिरछी क्यों टंगी है?!",
+   "cap": "रस्सी नहीं, सीधा गिरती है!",
+   "shot": "a1",
+   "clip_from": 0.3,
+   "arrows": [
+    [
+     0.79,
+     0.37,
+     330
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "ये फ्री फॉल लाइफबोट है, इसे उतारते नहीं, गिराते हैं!",
+   "cap": "फ्री-फॉल लाइफबोट",
+   "shot": "a1",
+   "clip_from": 2.6
+  },
+  {
+   "id": 3,
+   "spoken": "हुक खुला, नाव फिसली, और नाक के बल पानी में!",
+   "cap": "सिर्फ़ गुरुत्व से",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "हुक खुला",
+     "ढलान पर फिसली",
+     "नाक के बल पानी में"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "ढलान की रफ़्तार इसे जहाज़ से दूर भगाती है।",
+   "cap": "जहाज़ से दूर!",
+   "shot": "a1",
+   "clip_from": 5.2
+  },
+  {
+   "id": 5,
+   "spoken": "दस लोगों के साथ, इसे चालीस मीटर से गिराया!",
+   "cap": "नॉरसेफ़ वर्ल्ड रिकॉर्ड, 2015",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 40,
+    "unit": "मीटर",
+    "label": "10 लोगों के साथ ड्रॉप",
+    "decimals": 0
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "अंदर सीटें पीछे की ओर, ताकि झटका पीठ सह ले।",
+   "cap": "झटका पीठ पर",
+   "shot": "a2",
+   "clip_from": 2.2
+  },
+  {
+   "id": 7,
+   "spoken": "इसीलिए तिरछी टंगी है, ताकि गिरते ही दूर भागे! रोज़ ऐसे राज़ खोलते हैं, वीडियो को लाइक करो, कमेंट में बताओ अगला राज़ किसका खोलें, और अभी फ़ॉलो करो!",
+   "cap": "गिरो, और दूर भागो!",
+   "shot": "a1",
+   "clip_from": 0.8
+  }
+ ],
+ "thumb": {
+  "shot": "a1",
+  "t": 0.6,
+  "zoom": 1.5,
+  "center": [
+   0.66,
+   0.31
+  ],
+  "top": "जहाज़ का राज़",
+  "main": [
+   "जहाज़ की ये नाव",
+   "तिरछी क्यों?!"
+  ],
+  "big": "40 मीटर से गिराते!",
+  "big_xy": [
+   0.5,
+   0.71
+  ],
+  "arrows": [
+   [
+    0.5,
+    0.62,
+    345
+   ]
+  ]
+ },
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer",
+ "sources": [
+  "https://www.steamshipmutual.com/publications/articles/bulk_solasamends0606 (SOLAS III/31: free-fall lifeboats mandatory on bulk carriers from 1 July 2006)",
+  "https://casualnavigation.com/what-types-of-lifeboats-are-used-on-ships/ (release hook, gravity, angular rails give headway to run clear, land bow-first, seats face backwards so the back takes the deceleration)",
+  "https://www.wartsila.com/encyclopedia/term/free-fall-lifeboat (slides from a ramp, hits the water well away with a high positive forward motion)",
+  "https://gcaptain.com/watch-manned-free-fall-lifeboat-world-record-drop-40-meters-up (Norsafe GES50 MKIII, 40 m, 10 persons, 25 June 2015)",
+  "https://maritime-executive.com/article/world-record-drop-for-manned-lifeboat (same record, 40 m / 131 ft, 10 people)"
+ ]
+}
