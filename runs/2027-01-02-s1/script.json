@@ -1,0 +1,181 @@
+{
+ "title": "Ship Bridge Wings Explained 🚢 | जहाज़ के केबिन के पंख क्यों?! #shorts",
+ "hook_text": "जहाज़ के पंख क्यों?!",
+ "description": "Why a ship's bridge has wings sticking out to both sides: bridge wings, SOLAS bridge visibility, MSC Irina at Vizhinjam | जहाज़ के केबिन के दोनों तरफ़ ये लंबे पंख क्यों होते हैं?\n\nये ब्रिज विंग हैं, जो आमतौर पर जहाज़ के बिल्कुल किनारे तक जाते हैं। विझिंजम पोर्ट आया MSC इरीना 61.3 मीटर चौड़ा है।\nSOLAS नियम (V/22): ब्रिज विंग से जहाज़ की साइड दिखनी ही चाहिए। यहीं से जहाज़ को किनारे लगाते, रस्सियाँ बाँधते और पायलट चढ़ाते वक्त चलाते हैं, और यहाँ थ्रस्टर के कंट्रोल भी होते हैं।",
+ "tags": [
+  "bridge wing",
+  "ship bridge",
+  "ship bridge wings",
+  "SOLAS bridge visibility",
+  "MSC Irina",
+  "Vizhinjam port",
+  "container ship",
+  "ship docking",
+  "merchant navy",
+  "engineering facts",
+  "hindi facts",
+  "जहाज़",
+  "इंजीनियरिंग"
+ ],
+ "based_on": "Why tugboats hang old tyres (fenders) (2263 views, 53% avg viewed) + Rat guards on ship ropes (1770 views, 71%): a strange part you SEE on a ship - why is it there?",
+ "why_viral": "Same 'strange part you see on a ship' family as our winners tugboat tyres (2263 views, 21-day analytics 2026-12-12..2027-01-01) and rat guards (1770). India hook: MSC Irina (399.9 m x 61.3 m, 24,346 TEU) at Vizhinjam. Saturation check 2027-01-02 07:45 IST (Zapier YouTube search, region IN, hi, short): 'जहाज़ का केबिन बाहर क्यों निकला होता है bridge wing' -> 0 Hindi Shorts on bridge wings (results unrelated). Dropped (8+ Hindi Shorts each): catch siding (10+), ship pilot boarding (8+), bulbous bow (20+, several this week), fuel tanker chain (20+), plane tail hole APU (10+).",
+ "visuals": "3 original Eng Fact animations (a1: front view of a container ship at sea, wheelhouse wings reach the hull edge and light up; a2: top view, ship slides sideways to the quay, sight cone from the wing tip down the ship's side, mooring rope; a3: close-up, officer on the wing tip, dashed line straight down the hull to the water; runs/2027-01-02-s1/anim.py) + 2 INFO graphics (compare 20 m pitch vs 61 m MSC Irina; steps). Commons API answered with an error page to every request this morning (02:20 UTC).",
+ "photos": [],
+ "clips": [
+  {
+   "id": "a1",
+   "commons": "File:Eng Fact animation - container ship seen from ahead, bridge wings reaching out to both sides of the hull (illustration)",
+   "start": 0,
+   "dur": 12,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a1.mp4",
+   "representative": true
+  },
+  {
+   "id": "a2",
+   "commons": "File:Eng Fact animation - top view of a ship berthing, the officer on the bridge wing sees the ship's side and the quay (illustration)",
+   "start": 0,
+   "dur": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a2.mp4",
+   "representative": true
+  },
+  {
+   "id": "a3",
+   "commons": "File:Eng Fact animation - officer on the bridge wing tip looking straight down the ship's side to the water (illustration)",
+   "start": 0,
+   "dur": 10,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a3.mp4",
+   "representative": true
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "जहाज़ के केबिन के दोनों तरफ़ ये लंबे पंख क्यों निकले होते हैं?",
+   "cap": "जहाज़ के बिल्कुल किनारे तक!",
+   "shot": "a1",
+   "clip_from": 0.4,
+   "arrows": [
+    [
+     0.17,
+     0.34,
+     90
+    ],
+    [
+     0.83,
+     0.34,
+     90
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "इन्हें ब्रिज विंग कहते हैं, ये जहाज़ के बिल्कुल किनारे तक जाते हैं।",
+   "cap": "नाम: ब्रिज विंग",
+   "shot": "a3",
+   "clip_from": 0.0
+  },
+  {
+   "id": 3,
+   "spoken": "विझिंजम आया एमएससी इरीना, इकसठ मीटर चौड़ा है!",
+   "cap": "तीन क्रिकेट पिच जितना चौड़ा!",
+   "shot": "INFO",
+   "info": {
+    "kind": "compare",
+    "a": [
+     "क्रिकेट पिच",
+     20
+    ],
+    "b": [
+     "MSC इरीना",
+     61.3
+    ],
+    "unit": "मीटर"
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "नियम है, ब्रिज विंग से जहाज़ की साइड दिखनी ही चाहिए।",
+   "cap": "SOLAS नियम V/22",
+   "shot": "a2",
+   "clip_from": 0.0
+  },
+  {
+   "id": 5,
+   "spoken": "यहीं से जहाज़ को किनारे लगाते, रस्सियाँ बाँधते, और पायलट चढ़ाते हैं।",
+   "cap": "थ्रस्टर के कंट्रोल भी यहीं",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "किनारे लगाना",
+     "रस्सी बाँधना",
+     "पायलट चढ़ाना"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "यानी ये पंख, जहाज़ की आँखें हैं! रोज़ ऐसे राज़ खोलते हैं, वीडियो को लाइक करो, कमेंट में बताओ अगला राज़ किसका खोलें, और अभी फ़ॉलो करो!",
+   "cap": "पंख = जहाज़ की आँखें!",
+   "shot": "a2",
+   "clip_from": 7.0
+  }
+ ],
+ "thumb": {
+  "shot": "a1",
+  "t": 1.0,
+  "zoom": 1.25,
+  "center": [
+   0.5,
+   0.36
+  ],
+  "top": "ब्रिज विंग",
+  "main": [
+   "जहाज़ के ये",
+   "पंख क्यों?!"
+  ],
+  "big": "61 मीटर चौड़ा!",
+  "big_xy": [
+   0.5,
+   0.72
+  ],
+  "arrows": [
+   [
+    0.13,
+    0.49,
+    270
+   ]
+  ]
+ },
+ "sources": [
+  "https://www.irishstatutebook.ie/2021/en/si/0280.html (SOLAS V bridge visibility, Rule 3: '(f) the ship's side shall be visible from the bridge wing'; bridge wing arc at least 225 deg)",
+  "https://legislation.gov.uk/uksi/1998/1419/made/data.html (UK Navigation Bridge Visibility Regs 1998: 'The ship's side shall be visible from the bridge wing.')",
+  "https://www.wartsila.com/encyclopedia/term/bridge-wings ('Those parts of the bridge on both sides of the ship wheelhouse that, in general, extend to the ship side'; Panama Canal: wings to the maximum beam)",
+  "https://www.wartsila.com/encyclopedia/term/bridge-wing-workstation ('Workstation from which the ship can be steered and operated during unmooring and mooring, lock passage, taking or dropping the pilot')",
+  "https://www.marineinsight.com/naval-architecture/bridge-of-a-ship-design-and-layout/ (wings increase visibility during port docking; house the bow and stern thruster controls)",
+  "https://www.adani.com/newsroom/media-releases/worlds-largest-container-ship-msc-irina-makes-historic-debut-at-vizhinjam-international-seaport (MSC Irina 399.9 m long, 61.3 m wide, 24,346 TEU, Vizhinjam 9 June 2025)",
+  "https://www.marineinsight.com/shipping-news/worlds-largest-container-ship-docks-at-vizhinjam-port-in-historic-first/ (same: 399.9 m x 61.3 m, 24,346 TEU, docked 9 June 2025)"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}
