@@ -1,0 +1,176 @@
+{
+ "title": "Cat's Eye Road Studs Explained 🛣️ | सड़क पर ये चमकते बटन क्यों?! #shorts",
+ "hook_text": "सड़क के ये बटन क्यों?!",
+ "description": "Why roads have small glowing studs (cat's eyes / road studs): Percy Shaw's 1934 invention, self-cleaning rubber, NHAI solar road studs for fog | रात में सड़क पर ये चमकते बटन क्यों होते हैं?\n\nइन्हें कैट्स आई कहते हैं। 1934 में इंग्लैंड के पर्सी शॉ ने इसका पेटेंट कराया। टायर चढ़ते ही रबर दबता है और बारिश के पानी से काँच साफ़ हो जाता है।\nकोहरे से बचाने के लिए NHAI अब पुलों, फ्लाईओवरों और मीडियन ओपनिंग पर सोलर रोड स्टड लगा रहा है।",
+ "tags": [
+  "cat's eye",
+  "road studs",
+  "cats eyes road",
+  "solar road studs",
+  "NHAI",
+  "Percy Shaw",
+  "road safety",
+  "fog driving",
+  "highway",
+  "engineering facts",
+  "hindi facts",
+  "सड़क",
+  "इंजीनियरिंग"
+ ],
+ "based_on": "Why highway dividers slope at the bottom (4545 views, 75% avg viewed, top video of 21-day analytics 2026-12-12..2027-01-01): a strange part you SEE on an Indian road - why is it there?",
+ "why_viral": "Same 'strange road part' family as our #1 video New Jersey barrier (4545 views) and the road-safety series. Fresh India news hook: NHAI fog drive, solar road studs being fitted on bridges, flyovers, median openings (Deccan Herald, 21 Dec 2026), peak fog season now. Saturation check 2027-01-02 15:45 IST (Zapier YouTube search, region IN, hi, short): 'सड़क पर चमकने वाले बटन क्यों road stud cat eye' -> 1 Hindi Short on cat's eyes; rumble strips query -> 0; anti-glare divider plants had 2 recent Shorts (kept for later).",
+ "visuals": "3 original Eng Fact animations (a1: night drive, rows of road studs light up in the headlights; a2: cut-away, tyre rolls over a cat's eye, rubber dome sinks and the glass is wiped clean; a3: headlight beam to the stud and straight back to the driver, then fog, solar studs blinking; runs/2027-01-02-s3/anim.py) + 2 INFO graphics (counter 1934; steps). Commons API answered 429 to every request this afternoon (10:20-10:40 UTC).",
+ "photos": [],
+ "clips": [
+  {
+   "id": "a1",
+   "commons": "File:Eng Fact animation - night drive, rows of road studs light up in the headlights (illustration)",
+   "start": 0,
+   "dur": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a1.mp4",
+   "representative": true
+  },
+  {
+   "id": "a2",
+   "commons": "File:Eng Fact animation - cut-away, tyre rolls over a cat's eye and the rubber wipes the glass (illustration)",
+   "start": 0,
+   "dur": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a2.mp4",
+   "representative": true
+  },
+  {
+   "id": "a3",
+   "commons": "File:Eng Fact animation - headlight beam to a road stud and straight back to the driver, then fog and solar studs (illustration)",
+   "start": 0,
+   "dur": 14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Eng Fact",
+   "license": "original animation",
+   "source": "",
+   "file": "clips/a3.mp4",
+   "representative": true
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "spoken": "रात में सड़क के ये चमकते बटन क्यों?!",
+   "cap": "बिजली नहीं, फिर भी चमकते!",
+   "shot": "a1",
+   "clip_from": 0.3,
+   "arrows": [
+    [
+     0.4,
+     0.5,
+     300
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "spoken": "नाम है कैट्स आई, यानी बिल्ली की आँख।",
+   "cap": "नाम: कैट्स आई",
+   "shot": "a2",
+   "clip_from": 0.0
+  },
+  {
+   "id": 3,
+   "spoken": "उन्नीस सौ चौंतीस में पर्सी शॉ ने इसका पेटेंट कराया।",
+   "cap": "पर्सी शॉ, इंग्लैंड",
+   "shot": "INFO",
+   "info": {
+    "kind": "counter",
+    "value": 1934,
+    "unit": "",
+    "label": "पेटेंट का साल",
+    "decimals": 0,
+    "year": true
+   }
+  },
+  {
+   "id": 4,
+   "spoken": "इनका काँच, रोशनी सीधे ड्राइवर को लौटाता है।",
+   "cap": "रोशनी वापस ड्राइवर तक",
+   "shot": "a3",
+   "clip_from": 0.5
+  },
+  {
+   "id": 5,
+   "spoken": "टायर चढ़ते ही रबर दबकर काँच पोंछ देता है।",
+   "cap": "खुद की सफ़ाई!",
+   "shot": "INFO",
+   "info": {
+    "kind": "steps",
+    "items": [
+     "टायर चढ़ा",
+     "रबर दबा",
+     "काँच साफ़"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "spoken": "कोहरे में अब एन एच ए आई, सोलर स्टड लगा रहा है।",
+   "cap": "NHAI: सोलर रोड स्टड",
+   "shot": "a3",
+   "clip_from": 7.5
+  },
+  {
+   "id": 7,
+   "spoken": "यानी ये खुद नहीं जलते, आपकी रोशनी लौटाते हैं! रोज़ ऐसे राज़ खोलते हैं, वीडियो को लाइक करो, कमेंट में बताओ अगला राज़ किसका खोलें, और अभी फ़ॉलो करो!",
+   "cap": "आपकी ही रोशनी!",
+   "shot": "a1",
+   "clip_from": 5.0
+  }
+ ],
+ "thumb": {
+  "shot": "a1",
+  "t": 2.0,
+  "zoom": 1.5,
+  "center": [
+   0.5,
+   0.52
+  ],
+  "top": "कैट्स आई",
+  "main": [
+   "सड़क के ये",
+   "बटन क्यों?!"
+  ],
+  "big": "1934 से!",
+  "big_xy": [
+   0.5,
+   0.71
+  ],
+  "arrows": [
+   [
+    0.475,
+    0.535,
+    315
+   ]
+  ]
+ },
+ "sources": [
+  "https://museums.calderdale.gov.uk/explore/famous-figures/percy-shaw (Percy Shaw 'patented his invention as Catseyes in 1934'; rubber cushion 'closed like an eyelid over the glass stud when a car tyre ran over it'; 'the reflective stud was kept clean')",
+  "https://en.wikipedia.org/wiki/Cat%27s_eye_(road) (lead: 'In 1934, he patented his invention (patents Nos. 436,290 and 457,536)'; rubber wiper cleans the reflectors as they sink; base holds rainwater; valuable in fog)",
+  "https://www.deccanherald.com/india/nhai-launches-nationwide-drive-to-curb-fog-related-highway-accidents-4262332 (21 Dec 2026: 'Solar road studs are being fitted on bridges, flyovers, built-up areas, median openings' as per IRC guidelines)",
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=2204143 (MoRTH 15 Dec 2025 fog measures: 'reinstalling missing/damaged road signs and road studs')"
+ ],
+ "voice": "ElevenLabs: Samay - Clear Social Media Explainer"
+}

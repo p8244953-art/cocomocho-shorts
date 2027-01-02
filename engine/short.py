@@ -386,8 +386,8 @@ def blueprint_bg():
 
 def mfont(): return MUKTA if os.path.exists(MUKTA) else POPB
 
-def fmt_num(v, dec):
-    s = ('{:,.%df}' % dec).format(v)
+def fmt_num(v, dec, sep=True):
+    s = (('{:,.%df}' if sep else '{:.%df}') % dec).format(v)
     return s
 
 def info_frame(cur, lt):
@@ -396,7 +396,7 @@ def info_frame(cur, lt):
     fr = bg[off:off + H, off:off + W].copy()
     if kind == 'counter':
         v = float(info.get('value', 0)); dec = int(info.get('decimals', 0)); k = ease_out((lt - 0.15) / 1.2)
-        num = fmt_num(v * k, dec) + info.get('suffix', '')
+        num = fmt_num(v * k, dec, not info.get('year')) + info.get('suffix', '')
         sp = fit(num, ANTON, 330, YEL, W - 80, 16)
         blend(fr, sp, W // 2 - sp.shape[1] // 2, int(H * 0.40) - sp.shape[0] // 2)
         if info.get('unit'):
